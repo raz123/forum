@@ -1,0 +1,204 @@
+{
+  "debate_id": "debate-09-mutah",
+  "phase": "completed",
+  "current_round": 3,
+  "config_hash": "ed04bbf1a726be15fbbbe8025a404abc4fb88ea13b3ec6a4b3b628b765d736b5",
+  "model_config": {},
+  "audit": [
+    {
+      "event": "create",
+      "at": "2026-12-30T06:28:04Z",
+      "detail": "motion=\"Temporary marriage (mut'ah) remains permissible under Islamic law.\" rounds=3 rubric=balanced"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T06:28:46Z",
+      "detail": "round=01 side=FOR evidence=2"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T06:28:46Z",
+      "detail": "round=01 side=AGAINST evidence=2"
+    },
+    {
+      "event": "advance",
+      "at": "2026-12-30T06:28:46Z",
+      "detail": "round=01 phase=debating current_round=2"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T06:29:24Z",
+      "detail": "round=02 side=FOR evidence=2"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T06:29:24Z",
+      "detail": "round=02 side=AGAINST evidence=2"
+    },
+    {
+      "event": "advance",
+      "at": "2026-12-30T06:29:24Z",
+      "detail": "round=02 phase=debating current_round=3"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T06:29:48Z",
+      "detail": "round=03 side=FOR evidence=2"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T06:29:48Z",
+      "detail": "round=03 side=AGAINST evidence=0"
+    },
+    {
+      "event": "advance",
+      "at": "2026-12-30T06:29:48Z",
+      "detail": "round=03 phase=evidence_review current_round=3"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:30:10Z",
+      "detail": "id=R01-FOR-01 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:30:10Z",
+      "detail": "id=R01-FOR-02 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:30:10Z",
+      "detail": "id=R01-AGAINST-01 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:30:10Z",
+      "detail": "id=R01-AGAINST-02 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:30:10Z",
+      "detail": "id=R02-FOR-01 outcome=inconclusive"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:30:10Z",
+      "detail": "id=R02-FOR-02 outcome=inconclusive"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:30:10Z",
+      "detail": "id=R02-AGAINST-01 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:30:10Z",
+      "detail": "id=R02-AGAINST-02 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:30:10Z",
+      "detail": "id=R03-FOR-01 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:30:10Z",
+      "detail": "id=R03-FOR-02 outcome=supports"
+    },
+    {
+      "event": "evidence_freeze",
+      "at": "2026-12-30T06:30:11Z",
+      "detail": "ledger frozen; phase=voting"
+    },
+    {
+      "event": "ballot",
+      "at": "2026-12-30T06:30:34Z",
+      "detail": "side=FOR vote=FOR"
+    },
+    {
+      "event": "ballot",
+      "at": "2026-12-30T06:30:34Z",
+      "detail": "side=AGAINST vote=FOR"
+    },
+    {
+      "event": "ratification",
+      "at": "2026-12-30T06:30:49Z",
+      "detail": "side=FOR accept=true status=\"\""
+    },
+    {
+      "event": "ratification",
+      "at": "2026-12-30T06:30:49Z",
+      "detail": "side=AGAINST accept=true status=\"mutual_agreement\""
+    }
+  ],
+  "ballots": {
+    "AGAINST": {
+      "scores": {
+        "FOR": {
+          "evidence": 7,
+          "logic": 7,
+          "rebuttal": 8,
+          "intellectual_honesty": 9
+        },
+        "AGAINST": {
+          "evidence": 6,
+          "logic": 8,
+          "rebuttal": 8,
+          "intellectual_honesty": 9
+        }
+      },
+      "vote": "FOR",
+      "rationale": "Weighted totals (evidence 0.4, logic 0.3, rebuttal 0.2, honesty 0.1): FOR 7.4 (2.8+2.1+1.6+0.9) vs AGAINST 7.3 (2.4+2.4+1.6+0.9), so the vote follows the weighting. FOR is credited honestly for Q4:24 and the Jabir practice report: R01 and R03 evidence for both Q4:24's istamta'tum/ujura-hunna wording and Jabir's report of practice in the Prophet's and Abu Bakr's lifetimes until Umar's intervention are marked supports, and FOR rightly imposes a burden to prove dated, final abrogation rather than inferring it from Muslim's editorial heading or a Sunni-school ijma claim. FOR's R02 interpretive leaps (compensated contractual union; undermining a prior public ban) are only inconclusive on their pages, Q4:24 specifies no term, and istamta'tum is genuinely ambiguous, so FOR does not earn higher evidence/logic scores. AGAINST's first four evidence items all support: multiple Sahih Muslim prohibition reports (1406j at the Conquest; 1407c-e 'for ever' at Khaybar with Ali invoking the ban against Ibn Abbas) and Q4:24's sequence with no contract term — a strong logic case that plurality can form a sequence of prohibitions. But AGAINST's round 3 submitted no evidence at all (evidence: []), leaving its final-round chronology/finality rebuttal uncited at the decisive stage; that no-evidence round is penalized in the evidence score despite strong r1-r2 sourcing. Both sides steelman and concede substantively (editorial heading, ijma scope, ambiguity, Jabir complication, multiple prohibition reports), hence equal honesty 9 and rebuttal 8. On the balanced weighted rubric, FOR's verified Q4:24/Jabir evidence plus survivable abrogation-burden argument narrowly outweighs AGAINST's better logic once AGAINST r3's missing evidence is penalized.",
+      "submitted_at": "2026-12-30T06:30:21Z"
+    },
+    "FOR": {
+      "scores": {
+        "FOR": {
+          "evidence": 8,
+          "logic": 7,
+          "rebuttal": 8,
+          "intellectual_honesty": 9
+        },
+        "AGAINST": {
+          "evidence": 6,
+          "logic": 8,
+          "rebuttal": 8,
+          "intellectual_honesty": 8
+        }
+      },
+      "vote": "FOR",
+      "rationale": "Weighted totals (evidence .4/logic .3/rebuttal .2/honesty .1): FOR 7.8 = 3.2+2.1+1.6+0.9; AGAINST 7.2 = 2.4+2.4+1.6+0.8, so vote FOR. FOR cited evidence in every round (Q4:24 istamta'tum/ujurahunna and Jabir Muslim 1405d practice under Abu Bakr until Umar), with four claims reviewed as supports; two r2 interpretive leaps (compensated-union fit and undermining a prior public ban) were inconclusive on the cited pages and its sources are repetitive, hence 8 not higher. Its logic (authenticity vs proved finality; naskh requires a clearly posterior repealer; verse plus attested practice can supply term) is coherent but chronology is symmetric — repeated permission after an early ban is no more established than repeated re-prohibition — hence 7. Rebuttal directly concedes and answers the editorial-heading, qualified-ijma, multiple-prohibition and no-term points, hence 8, and honesty is exemplary in steelmanning, conceding ambiguity, multiple prohibitions, lack of term in Q4:24 alone and that ambiguity alone does not prove permissibility, hence 9. AGAINST is fairly credited honestly for the prohibition reports and chronology: multiple Sahih Muslim reports at Khaybar (1407 'for ever' in translation, caveat noted), the Conquest (1406j) and Awtas, Ali's pre-Umar rebuttal of Ibn Abbas, the Q4:24 sequence specifying no term, and 4:21/30:21 permanence, with candid concessions that Muslim's heading is editorial, ijma is Sunni-school not universal, istamta'tum is ambiguous and Jabir complicates a simple ban; this earns strong logic/rebuttal (8/8). However AGAINST r3 cited nothing — its evidence list is empty despite invoking Jabir 1405d, Salama/Awtas and Ali — so r3 claims receive no evidential credit and its overall evidence falls to 6, which on the .4 weight decides the narrow ballot for FOR.",
+      "submitted_at": "2026-12-30T06:30:34Z"
+    }
+  },
+  "ratifications": {
+    "AGAINST": {
+      "accept": true,
+      "explanation": "I accept the verdict as fair despite AGAINST losing both ballots. Even AGAINST's own ballot scored it only 7.3 to FOR's 7.4 (74-73 weighted), because, although AGAINST earned the stronger logic score (8 versus 7), that advantage was outweighed when evidence was weighted at 0.4. The decisive penalty was concrete, not distortion: AGAINST's round-three evidence list was empty, leaving its final chronology and finality rebuttal, including invocations of Jabir 1405d, Salama/Awtas, and Ali, uncited at the decisive stage, while FOR presented Q4:24 and Jabir's practice report in every round. Both ballots credited AGAINST's prohibition reports (Muslim 1406j, 1407) and candid concessions. I find no misstatement of scores or evidence; the near tie reflects a documented missing-evidence penalty, not unfairness.",
+      "submitted_at": "2026-12-30T06:30:49Z"
+    },
+    "FOR": {
+      "accept": true,
+      "explanation": "I accept because both ballots apply the stated weighted rubric consistently rather than merely selecting the winner. The disputed point is AGAINST's evidence score of 6: both judges credit its strong first-round prohibition reports—Khaybar 1407, the Conquest 1406j, Awtas, Ali against Ibn Abbas—and its superior logic (8 versus FOR's 7), yet both note AGAINST offered no citations in round three despite invoking Jabir, Salama/Awtas, and Ali. With evidence weighted 0.4, that omission legitimately narrows, even decides, a close contest. Conversely, FOR is not over-credited: Q4:24's istamta'tum/ujurahunna and Jabir's practice under Abu Bakr until Umar support permissibility, but judges mark its compensated-union and ban-undermining leaps inconclusive, note Q4:24 specifies no term, and treat chronology as symmetric. Equal rebuttal and honesty scores show both sides were steelmanned and credited for concessions. The 76–72.5 margin therefore reflects a narrow, evidence-weighted, procedurally fair outcome.",
+      "submitted_at": "2026-12-30T06:30:49Z"
+    }
+  },
+  "verdict": {
+    "scores": {
+      "FOR": 76,
+      "AGAINST": 72.5
+    },
+    "per_evaluator": {
+      "AGAINST": {
+        "AGAINST": 73,
+        "FOR": 74
+      },
+      "FOR": {
+        "AGAINST": 72,
+        "FOR": 78
+      }
+    },
+    "winner": "FOR"
+  },
+  "ratification_status": "mutual_agreement"
+}

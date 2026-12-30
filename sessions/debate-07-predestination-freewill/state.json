@@ -1,0 +1,214 @@
+{
+  "debate_id": "debate-07-predestination-freewill",
+  "phase": "completed",
+  "current_round": 3,
+  "config_hash": "721cae4af5acdb05374541292212a53493a2fd36094c03cbf482e7a3e913a47b",
+  "model_config": {},
+  "audit": [
+    {
+      "event": "create",
+      "at": "2026-12-30T06:22:14Z",
+      "detail": "motion=\"Divine predestination is compatible with genuine human free will.\" rounds=3 rubric=balanced"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T06:22:54Z",
+      "detail": "round=01 side=FOR evidence=2"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T06:22:54Z",
+      "detail": "round=01 side=AGAINST evidence=2"
+    },
+    {
+      "event": "advance",
+      "at": "2026-12-30T06:22:54Z",
+      "detail": "round=01 phase=debating current_round=2"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T06:23:27Z",
+      "detail": "round=02 side=FOR evidence=2"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T06:23:27Z",
+      "detail": "round=02 side=AGAINST evidence=2"
+    },
+    {
+      "event": "advance",
+      "at": "2026-12-30T06:23:27Z",
+      "detail": "round=02 phase=debating current_round=3"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T06:24:00Z",
+      "detail": "round=03 side=FOR evidence=2"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T06:24:00Z",
+      "detail": "round=03 side=AGAINST evidence=2"
+    },
+    {
+      "event": "advance",
+      "at": "2026-12-30T06:24:00Z",
+      "detail": "round=03 phase=evidence_review current_round=3"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:24:30Z",
+      "detail": "id=R01-FOR-01 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:24:30Z",
+      "detail": "id=R01-FOR-02 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:24:30Z",
+      "detail": "id=R01-AGAINST-01 outcome=unreviewed"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:24:30Z",
+      "detail": "id=R01-AGAINST-02 outcome=unreviewed"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:24:30Z",
+      "detail": "id=R02-FOR-01 outcome=unreviewed"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:24:30Z",
+      "detail": "id=R02-FOR-02 outcome=unreviewed"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:24:30Z",
+      "detail": "id=R02-AGAINST-01 outcome=unreviewed"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:24:30Z",
+      "detail": "id=R02-AGAINST-02 outcome=unreviewed"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:24:30Z",
+      "detail": "id=R03-FOR-01 outcome=unreviewed"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:24:30Z",
+      "detail": "id=R03-FOR-02 outcome=unreviewed"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:24:30Z",
+      "detail": "id=R03-AGAINST-01 outcome=unreviewed"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:24:30Z",
+      "detail": "id=R03-AGAINST-02 outcome=unreviewed"
+    },
+    {
+      "event": "evidence_freeze",
+      "at": "2026-12-30T06:24:30Z",
+      "detail": "ledger frozen; phase=voting"
+    },
+    {
+      "event": "ballot",
+      "at": "2026-12-30T06:24:51Z",
+      "detail": "side=FOR vote=FOR"
+    },
+    {
+      "event": "ballot",
+      "at": "2026-12-30T06:24:51Z",
+      "detail": "side=AGAINST vote=AGAINST"
+    },
+    {
+      "event": "ratification",
+      "at": "2026-12-30T06:25:12Z",
+      "detail": "side=FOR accept=true status=\"\""
+    },
+    {
+      "event": "ratification",
+      "at": "2026-12-30T06:25:12Z",
+      "detail": "side=AGAINST accept=true status=\"mutual_agreement\""
+    }
+  ],
+  "ballots": {
+    "AGAINST": {
+      "scores": {
+        "FOR": {
+          "evidence": 6,
+          "logic": 6,
+          "rebuttal": 6,
+          "intellectual_honesty": 8
+        },
+        "AGAINST": {
+          "evidence": 4,
+          "logic": 8,
+          "rebuttal": 8,
+          "intellectual_honesty": 9
+        }
+      },
+      "vote": "AGAINST",
+      "rationale": "Weighted totals (evidence .4/logic .3/rebuttal .2/honesty .1): FOR 6.2 (evidence 6, logic 6, rebuttal 6, honesty 8) vs AGAINST 6.5 (evidence 4, logic 8, rebuttal 8, honesty 9), so AGAINST wins narrowly. Credit FOR honestly on evidence: its two R01 cited claims are the only reviewed supports in the ledger (SEP on theological fatalism premises and the Dergipark kasb study), and FOR makes strong concessions that uncreated ultimate sourcehood/leeway under an infallible efficacious decree is incompatible and early Ash'ari kasb without created efficacy risks metaphorical ownership. FOR's R02 relative-sourcehood and R03 naming of AGAINST's three points are substantive rebuttals. However AGAINST evidence scores only 4 (capped at \u003c=5): all six AGAINST claims are uncited/unreviewed inferences, so FOR clearly wins evidence. AGAINST wins overall on logic/rebuttal: it consistently distinguishes mere foreknowledge/Boethian timelessness and Ockhamist soft facts from an efficacious eternal decree creating act, reasons and concurrent power, confines Frankfurt cases to bypass-free proximate mechanism rather than originating sourcehood, and shows conditional ability varies what predestination fixes. FOR never dissolves that decree/manipulation objection—its own improvements admit the Frankfurt intervener analogy is imperfect, the secondary-cause analogy does not prove escape from the consequence argument, al-Juwayni textual support is asserted over demonstrated, and success depends entirely on adopting reasons-responsive compatibilism as 'genuine', risking begging the question against the stipulated 'not merely metaphorical' ownership. Both sides are highly honest (FOR 8, AGAINST 9): AGAINST candidly concedes knowledge is not compulsion, timelessness removes a past belief, chosen theft differs from Jabri trembling, uncreated sourcehood cannot be demanded, and admits it asserts rather than demonstrates that praise/blame require non-derivative sourcehood. That candour and the unanswered efficacious-decree dilemma outweigh FOR's evidence advantage under the weights.",
+      "submitted_at": "2026-12-30T06:30:00Z"
+    },
+    "FOR": {
+      "scores": {
+        "FOR": {
+          "evidence": 6,
+          "logic": 7,
+          "rebuttal": 7,
+          "intellectual_honesty": 8
+        },
+        "AGAINST": {
+          "evidence": 3,
+          "logic": 8,
+          "rebuttal": 8,
+          "intellectual_honesty": 8
+        }
+      },
+      "vote": "FOR",
+      "rationale": "Weighted totals (evidence .4/logic .3/rebuttal .2/honesty .1): FOR 6.7, AGAINST 6.0. FOR is the only side with verified supporting evidence: two cited round-1 claims reviewed as supports (SEP on theological fatalism and the Dergipark study of kasb), though its later Frankfurt/al-Juwayni claims are uncited, capping evidence at 6. AGAINST has no cited supports and all claims are uncited inferences, so its evidence is penalized to 3 (≤5 mandatory). That penalty is kept separate from logic: AGAINST is credited with the stronger logic and rebuttal (8 vs 7) for the efficacious-decree/sourcehood dilemma — Boethian/Ockhamist replies answer foreknowledge, not a decree creating act, reasons and power together, and Frankfurt cases show bypass-free deliberation rather than non-derivative origination. FOR nevertheless wins narrowly on the weighted rubric because its stipulated-scope compatibilist reply (genuine freedom as reasons-responsive attribution, not uncreated sourcehood, which no creature possesses; derivative/proximate causation via refined kasb) leaves the motion standing under the given careful definitions, and its verified evidence carries the largest weight. Both sides show strong intellectual honesty, with extensive candid concessions about sourcehood, early kasb, and uncited claims.",
+      "submitted_at": "2026-12-30T06:24:51Z"
+    }
+  },
+  "ratifications": {
+    "AGAINST": {
+      "accept": true,
+      "explanation": "I accept despite losing 64.5-62.5 because the FOR ballot is applied even-handedly and does not depend on a concrete distortion. I dispute AGAINST evidence at 3 rather than 4 on the AGAINST ballot: all AGAINST claims were uncited inferences, so the mandatory at-most-5 cap applies, but its internally structured dilemma arguments arguably merit 4; even at 4, AGAINST would reach 6.4 against FOR 6.7 on that ballot, so this alone does not manufacture the outcome. The FOR evaluator also credits AGAINST, not FOR, with stronger logic and rebuttal (8 to 7), recognizing that Boethian/Ockhamist replies address foreknowledge rather than an efficacious decree creating act, reasons and power together, and that Frankfurt cases show only bypass-free deliberation. FOR evidence 6 fairly credits only two verified cited supports while capping later uncited claims. The split reflects genuine judgment on whether stipulated reasons-responsive freedom satisfies the motion, not mis-scoring or misrepresentation.",
+      "submitted_at": "2026-12-30T06:25:12Z"
+    },
+    "FOR": {
+      "accept": true,
+      "explanation": "I accept because the verdict is fairly reached, not merely because FOR won. Both ballots apply the same weights correctly, cap AGAINST evidence at or below five for having no cited supports while capping FOR at six despite some uncited later claims, and cross-credit the opposing side: both give AGAINST logic and rebuttal eight, and both give FOR the evidence advantage. The principal disputed score is FOR logic and rebuttal, seven on the FOR ballot versus six on the AGAINST ballot. Six is arguably closer, because FOR concedes imperfect Frankfurt and secondary-cause analogies and never fully dissolves the efficacious-decree sourcehood dilemma. Seven is nevertheless within reasonable judgment, given FOR's substantive relative-sourcehood and refined-kasb replies under the stipulated compatibilist definition of genuine freedom. That transparent one-point disagreement, reflected in the narrow split, shows adjudication rather than bias, so the overall FOR win is ratifiable.",
+      "submitted_at": "2026-12-30T06:25:12Z"
+    }
+  },
+  "verdict": {
+    "scores": {
+      "FOR": 64.5,
+      "AGAINST": 62.5
+    },
+    "per_evaluator": {
+      "AGAINST": {
+        "AGAINST": 65,
+        "FOR": 62
+      },
+      "FOR": {
+        "AGAINST": 60,
+        "FOR": 67
+      }
+    },
+    "winner": "FOR"
+  },
+  "ratification_status": "mutual_agreement"
+}

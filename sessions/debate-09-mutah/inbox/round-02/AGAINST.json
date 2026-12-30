@@ -1,0 +1,32 @@
+{
+  "round": 2,
+  "side": "AGAINST",
+  "argument": "[Rebuttal — FOR] FOR's r1 makes three named moves: (1) Q4:24's istamta'tum plus ujūr comparatively fits a compensated temporary union; (2) Jabir and Salama reports make a final Prophetic abrogation uncertain; (3) claimed ijma fails against Twelver dissent and Ibn Abbas. I answer each move by name.\n\n[Concession — FOR] FOR is right that istamta'tum is ambiguous, that Muslim's heading is editorial, that Jabir's report of practice under Abu Bakr complicates a simple public-ban narrative, and that Sunni ijma cannot mean all-Muslim unanimity. Those concessions weaken a triumphalist prohibition case, but do not establish permissibility today.\n\n[Rebuttal — FOR on Q4:24] The verse's sequence works against FOR's comparative-fit claim. Q4:24 catalogues prohibited women, declares lawful 'all beyond these' sought 'with your wealth in a legal marriage, not in fornication,' and concludes, 'Give those you have consummated marriage with their due dowries' as an obligation. That language presupposes a lawful marital category, not a new term-limited contract. Ujūr, glossed as dowries, does not by itself import expiry. Critically, Q4:24 specifies no term, although expiry is mut'ah's essence and Twelver law requires a specified duration. FOR cannot derive mut'ah's defining feature from the verse it calls its strongest proof.\n\n[Rebuttal — FOR on Jabir, Salama, and chronology] Variation in occasion does not equal absence of a final ban; it can show repeated re-prohibition after renewed permissions. Khaybar, the Conquest, and Awtas are converging occasions, not one confused memory. If permissions recurred, the decisive question is the last ruling, not the earliest. FOR needs a non-circular criterion for treating prohibition reports as occasion-bound while treating permission reports as law-revealing.\n\n[Advance — AGAINST] That criterion is missing, and the ʿAlī–Ibn ʿAbbās report exposes the gap. ʿAlī answers Ibn ʿAbbās's permissive ruling by appealing to the Prophet's prohibition at Khaybar — in some transmissions, 'for ever.' Whatever one makes of Muslim's heading, a senior companion publicly contested permissive ijtihad in the formative period; this is not merely Umar inventing policy later. FOR must explain why ʿAlī's appeal lacks abrogative authority while Jabir's practice memory retains it.\n\n[Rebuttal — FOR on specificity and ijma] I concede ijma cannot erase Twelver doctrine. But the motion asks whether mut'ah remains permissible today, not whether all schools agree. Term, dower, and post-expiry ʿiddah must be sourced from the same early corpus whose latest prohibition reports FOR discounts. Selecting its permissive half is truncation. [Conclusion — AGAINST] Ambiguity in Q4:24 plus contested chronology proves early practice and later dispute, not present permissibility.",
+  "evidence": [
+    {
+      "id": "R02-AGAINST-01",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "In its sequence after the prohibited categories, Q4:24 (muḥṣinīn ghayra musāfiḥīn — seeking in legal marriage, not fornication) permits mutual graciousness regarding the set dowry after the obligation, and specifies no contract term.",
+      "source": "https://quran.com/an-nisa/24",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R02-AGAINST-02",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "Sahih Muslim 1407c and 1407e use 'for ever' for the Khaybar prohibition of temporary marriage, and 1407d reports ʿAlī invoking that Khaybar prohibition forever against Ibn ʿAbbās's relaxation.",
+      "source": "https://sunnah.com/muslim/16/34-38",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "request_end": false,
+  "improvements": [
+    "FOR should state a non-circular criterion for discounting prohibition reports as occasion-bound while retaining permission reports as law-revealing.",
+    "FOR should explain ʿAlī's appeal to the Khaybar prohibition against Ibn ʿAbbās, not only Umar's later ban.",
+    "FOR should identify where mut'ah's required specified term is derived if Q4:24 contains no term."
+  ],
+  "submitted_at": "2026-12-30T06:29:24Z"
+}

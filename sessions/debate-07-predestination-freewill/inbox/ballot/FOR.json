@@ -1,0 +1,19 @@
+{
+  "scores": {
+    "FOR": {
+      "evidence": 6,
+      "logic": 7,
+      "rebuttal": 7,
+      "intellectual_honesty": 8
+    },
+    "AGAINST": {
+      "evidence": 3,
+      "logic": 8,
+      "rebuttal": 8,
+      "intellectual_honesty": 8
+    }
+  },
+  "vote": "FOR",
+  "rationale": "Weighted totals (evidence .4/logic .3/rebuttal .2/honesty .1): FOR 6.7, AGAINST 6.0. FOR is the only side with verified supporting evidence: two cited round-1 claims reviewed as supports (SEP on theological fatalism and the Dergipark study of kasb), though its later Frankfurt/al-Juwayni claims are uncited, capping evidence at 6. AGAINST has no cited supports and all claims are uncited inferences, so its evidence is penalized to 3 (≤5 mandatory). That penalty is kept separate from logic: AGAINST is credited with the stronger logic and rebuttal (8 vs 7) for the efficacious-decree/sourcehood dilemma — Boethian/Ockhamist replies answer foreknowledge, not a decree creating act, reasons and power together, and Frankfurt cases show bypass-free deliberation rather than non-derivative origination. FOR nevertheless wins narrowly on the weighted rubric because its stipulated-scope compatibilist reply (genuine freedom as reasons-responsive attribution, not uncreated sourcehood, which no creature possesses; derivative/proximate causation via refined kasb) leaves the motion standing under the given careful definitions, and its verified evidence carries the largest weight. Both sides show strong intellectual honesty, with extensive candid concessions about sourcehood, early kasb, and uncited claims.",
+  "submitted_at": "2026-12-30T06:24:51Z"
+}

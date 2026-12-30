@@ -1,0 +1,19 @@
+{
+  "scores": {
+    "FOR": {
+      "evidence": 6,
+      "logic": 7,
+      "rebuttal": 7,
+      "intellectual_honesty": 8
+    },
+    "AGAINST": {
+      "evidence": 6,
+      "logic": 6,
+      "rebuttal": 7,
+      "intellectual_honesty": 8
+    }
+  },
+  "vote": "FOR",
+  "rationale": "Weighted totals: FOR 6.7 (0.4*6 evidence + 0.3*7 logic + 0.2*7 rebuttal + 0.1*8 honesty) vs AGAINST 6.4 (0.4*6 + 0.3*6 + 0.2*7 + 0.1*8), so vote FOR narrowly. Evidence is thin on both sides after round 1: each side has one supports and one inconclusive cited item in round 1, and post-r1 claims are 4 unreviewed inference items per side (R02x2 + R03x2), so neither earns high evidence credit. FOR wins narrowly on logic and cumulative explanation: the awla preamble immediately before the mawla declaration, universal wording, public staging, and equating loyalty to Ali with loyalty to the Prophet together make transferred guardianship the better contextual reading, and FOR rightly notes designation need not use later khalifa vocabulary and non-implementation at Saqifa shows contested reception not original meaning. AGAINST deserves fair credit: it states the Shi'i reading strongly, distinguishes religious walaya from political succession/bay'a, presses the conspicuous absence of 'after me'/obedience language, and honestly concedes Ghadir was momentous, not a trivial compliment. But AGAINST largely deflates each cue separately without explaining their conjunction as well as FOR, and its Saqifa argument proves contested uptake rather than original intent. Both sides show good intellectual honesty in conceding polysemy, disputed congratulation chains, and evidential limits.",
+  "submitted_at": "2026-12-30T06:27:37Z"
+}

@@ -1,0 +1,146 @@
+{
+  "entries": [
+    {
+      "id": "R01-FOR-01",
+      "round": 1,
+      "side": "FOR",
+      "claim": "Q4:24 makes lawful women beyond the prohibited categories if sought with property for chastity, and commands giving ujura-hunna for what is enjoyed, using istamta'tum",
+      "source": "https://quran.com/an-nisa/24?translations=20",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://quran.com/an-nisa/24?translations=20",
+        "note": "Page shows Arabic wa-uhilla lakum ma waraa dhalikum an tabtaghu bi-amwalikum muhsinin ghayr musafihin fama istamtatum bihi minhunna fa-atuhunna ujura-hunna farida, and translation: lawful beyond these if sought in marriage with property desiring chastity not unlawful intercourse, for whatever you enjoy [of marriage] give due compensation as obligation. Textual claim established; bracketed [of marriage] and compensation rendering are translator insertions.",
+        "reviewed_at": "2026-12-30T06:30:10Z"
+      }
+    },
+    {
+      "id": "R01-FOR-02",
+      "round": 1,
+      "side": "FOR",
+      "claim": "Jabir reports mut'ah was practiced in the Prophet's lifetime and Abu Bakr's until Umar forbade it re Amr ibn Hurayth; Salama reports three nights at Awtas then prohibition",
+      "source": "https://en.tohed.com/hadith/muslim/1405",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://en.tohed.com/hadith/muslim/1405",
+        "note": "Page bundles Muslim 1405 narrations with Arabic and English: Jabir narration says mutah for handful of dates/flour for days in Prophet lifetime and Abu Bakr time until Umar forbade it in case of Amr ibn Hurayth; separate Salama narration says Prophet gave sanction for three nights in year of Awtas then forbade it. Both textual reports shown, though on secondary tohed site not sunnah.com.",
+        "reviewed_at": "2026-12-30T06:30:10Z"
+      }
+    },
+    {
+      "id": "R01-AGAINST-01",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "Sahih Muslim 1406j reports a Prophetic prohibition of contracting temporary marriage at the Victory/Conquest, within a chapter framed as permitted then abrogated then finally forbidden until Resurrection.",
+      "source": "https://sunnah.com/muslim:1406j",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://sunnah.com/muslim:1406j",
+        "note": "Page shows chapter heading: Mutah marriage permitted then abrogated, then permitted then abrogated, will remain forbidden until Day of Resurrection; narration 1406j (Rabi b. Sabra via father) says Allah Messenger forbade contracting temporary marriage with women at time of Victory, father had contracted for two red cloaks. Claim matches page heading and text.",
+        "reviewed_at": "2026-12-30T06:30:10Z"
+      }
+    },
+    {
+      "id": "R01-AGAINST-02",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "Q4:24 lists prohibited women, then permits seeking others in chaste lawful marriage 'muhsinin ghayr musafihin' and commands paying the women's prescribed dues (ujurahunna farida).",
+      "source": "https://quran.com/an-nisa/24",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://quran.com/an-nisa/24",
+        "note": "Default quran.com page shows Arabic muhsinin ghayr musafihin ... ujura-hunna farida and translation: lawful to you are all beyond these as long as you seek them with wealth in a legal marriage, not in fornication; give those you have consummated marriage with their due dowries. Transliterated terms appear in Arabic, English is paraphrase/dowry rendering.",
+        "reviewed_at": "2026-12-30T06:30:10Z"
+      }
+    },
+    {
+      "id": "R02-FOR-01",
+      "round": 2,
+      "side": "FOR",
+      "claim": "Q4:24 uses istamta'tum and ujura-hunna after declaring lawful all beyond prohibited women sought with property in chastity, fitting a compensated contractual union.",
+      "source": "https://quran.com/an-nisa/24",
+      "status": "cited",
+      "review": {
+        "outcome": "inconclusive",
+        "source": "https://quran.com/an-nisa/24",
+        "note": "Verse wording istamtatum and ujura-hunna after lawful beyond prohibited sought with property in chastity is shown, but claim adds fitting a compensated contractual union. Page translation renders seek in legal marriage not fornication and dowries for consummated marriage, and establishes no fixed-term/contractual-union interpretation; that inference is not established by this page alone.",
+        "reviewed_at": "2026-12-30T06:30:10Z"
+      }
+    },
+    {
+      "id": "R02-FOR-02",
+      "round": 2,
+      "side": "FOR",
+      "claim": "Jabir ibn Abdullah reports temporary marriage was contracted in the Prophet's lifetime and Abu Bakr's time until Umar forbade it in Amr ibn Hurayth's case, undermining a prior public final Prophetic ban.",
+      "source": "https://sunnah.com/muslim:1405d",
+      "status": "cited",
+      "review": {
+        "outcome": "inconclusive",
+        "source": "https://sunnah.com/muslim:1405d",
+        "note": "Narration text (Jabir via Abu Zubayr) supports contracted temporary marriage in Prophet lifetime and Abu Bakr time until Umar forbade it in Amr b. Huraith case. Added claim undermining a prior public final Prophetic ban is an interpretive/chronological inference not established by this single narration page; page chapter heading instead frames mutah as finally forbidden until Resurrection.",
+        "reviewed_at": "2026-12-30T06:30:10Z"
+      }
+    },
+    {
+      "id": "R02-AGAINST-01",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "In its sequence after the prohibited categories, Q4:24 (muḥṣinīn ghayra musāfiḥīn — seeking in legal marriage, not fornication) permits mutual graciousness regarding the set dowry after the obligation, and specifies no contract term.",
+      "source": "https://quran.com/an-nisa/24",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://quran.com/an-nisa/24",
+        "note": "Page Arabic and default translation show sequence after prohibited married women: seek beyond these with wealth in legal marriage not fornication (muhsinin ghayr musafihin in Arabic), give dowries, permissible to be mutually gracious regarding set dowry after obligation; verse text on page specifies no contract duration/term.",
+        "reviewed_at": "2026-12-30T06:30:10Z"
+      }
+    },
+    {
+      "id": "R02-AGAINST-02",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "Sahih Muslim 1407c and 1407e use 'for ever' for the Khaybar prohibition of temporary marriage, and 1407d reports ʿAlī invoking that Khaybar prohibition forever against Ibn ʿAbbās's relaxation.",
+      "source": "https://sunnah.com/muslim/16/34-38",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://sunnah.com/muslim/16/34-38",
+        "note": "Page shows 1407c English prohibited for ever on Day of Khaybar and 1407e forbade forever; 1407d Ali hears Ibn Abbas gave relaxation and says Prophet on Day of Khaybar prohibited that forever. Caveat: Arabic texts shown do not contain a separate forever word; forever/for ever appears in sunnah.com English translations.",
+        "reviewed_at": "2026-12-30T06:30:10Z"
+      }
+    },
+    {
+      "id": "R03-FOR-01",
+      "round": 3,
+      "side": "FOR",
+      "claim": "Q4:24 permits those beyond the prohibited list sought with wealth not in fornication and commands giving ujūr to those istamtaʿtum",
+      "source": "https://quran.com/an-nisa/24",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://quran.com/an-nisa/24",
+        "note": "Page shows Arabic lawful beyond prohibited sought with wealth muhsinin ghayr musafihin, fama istamtatum bihi minhunna fa-atuhunna ujura-hunna farida; translation: lawful all beyond these in legal marriage not fornication, give consummated-marriage wives due dowries. Textual restatement established, with dowry/consummation as translator rendering of ujur/istamtatum.",
+        "reviewed_at": "2026-12-30T06:30:10Z"
+      }
+    },
+    {
+      "id": "R03-FOR-02",
+      "round": 3,
+      "side": "FOR",
+      "claim": "Jabir reports temporary marriage was contracted during the Prophet's lifetime and Abu Bakr's time until Umar forbade it in the case of Amr ibn Hurayth",
+      "source": "https://sunnah.com/muslim/16/19",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://sunnah.com/muslim/16/19",
+        "note": "URL resolves/canonical to Sahih Muslim 1405d, Book 16 Hadith 19: Jabir reports we contracted temporary marriage for handful dates/flour in lifetime of Allah Messenger and time of Abu Bakr until Umar forbade it in case of Amr b. Huraith, with full Arabic chain. Claim matches narration text.",
+        "reviewed_at": "2026-12-30T06:30:10Z"
+      }
+    }
+  ],
+  "frozen": true,
+  "frozen_at": "2026-12-30T06:30:11Z"
+}

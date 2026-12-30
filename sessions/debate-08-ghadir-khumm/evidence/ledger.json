@@ -1,0 +1,174 @@
+{
+  "entries": [
+    {
+      "id": "R01-AGAINST-01",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "Tirmidhi 3713 transmits the core mawla saying with a sahih grading, showing authenticity does not by itself specify political succession.",
+      "source": "https://sunnah.com/tirmidhi:3713",
+      "status": "cited",
+      "review": {
+        "outcome": "inconclusive",
+        "source": "https://sunnah.com/tirmidhi:3713",
+        "note": "Fetched page transmits 'For whomever I am his Mawla then Ali is his Mawla' and its grade table says Sahih (Darussalam), but the hadith text on same page has Abu Isa/Tirmidhi grading it 'Hasan gharib', and page makes no statement that authenticity does not by itself specify political succession; that interpretive part is not established by source, so partial only.",
+        "reviewed_at": "2026-12-30T06:27:14Z"
+      }
+    },
+    {
+      "id": "R01-AGAINST-02",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "Reference synthesis lists mawla's range (master to friend/supporter), the Sunni Yemen-grievance occasion reading, the Shi'i authority reading, and disagreement over immediate reception.",
+      "source": "https://en.wikipedia.org/wiki/Ghadir_Khumm",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://en.wikipedia.org/wiki/Ghadir_Khumm",
+        "note": "Fetched Wikipedia lists mawla range including master/leader/patron/supporter/friend, Sunni Yemen-complaint/love-esteem reading (Ibn Kathir), Shi'i authority/successor reading, and disagreement over reception (Sunnis: community did not act as if appointment heard; Shias: deliberately ignored).",
+        "reviewed_at": "2026-12-30T06:27:14Z"
+      }
+    },
+    {
+      "id": "R01-FOR-01",
+      "round": 1,
+      "side": "FOR",
+      "claim": "Supports the halt at al-Juhfa before pilgrims parted, the preceding awla question (Q33:6 reference), repetition, the friend/foe prayer, Umar's reported congratulation via Ibn Kathir/Ahmad, Sunni love/support and Yemen-complaint readings, Shi'i authority reading, and broad acceptance of the core event amid contested interpretation.",
+      "source": "https://en.wikipedia.org/wiki/Ghadir_Khumm",
+      "status": "cited",
+      "review": {
+        "outcome": "inconclusive",
+        "source": "https://en.wikipedia.org/wiki/Ghadir_Khumm",
+        "note": "Re-ticked every bundled subclaim against full fetched Wikipedia: halt before pilgrims parted FOUND, awla question/evident Q33:6 reference FOUND, Umar congratulation related by Ibn Kathir and Ahmad FOUND, Sunni love/support (muhabba/nusra) and Yemen-complaint (Ibn Kathir) readings FOUND, Shi'i authority/investiture reading FOUND, rarely-disputed core/contested interpretation FOUND. But repetition is only hedged ('might have repeated this sentence three or four more times') and friend/foe prayer only 'according to some versions' — partly shown, not established outright, so inconclusive partial rather than supports.",
+        "reviewed_at": "2026-12-30T06:27:14Z"
+      }
+    },
+    {
+      "id": "R01-FOR-02",
+      "round": 1,
+      "side": "FOR",
+      "claim": "Supports (Sunni-presented) authentic chains for the Zaid ibn Arqam version including the awla preface and mawla declaration, the Hasan ibn Hasan counter-argument that command would have been stated plainly, and the caveat that chains for Umar's congratulation addition are graded weak.",
+      "source": "https://mahajjah.com/section-1-hadith-1-whoevers-mawla-i-am-ali-is-his-mawla",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://mahajjah.com/section-1-hadith-1-whoevers-mawla-i-am-ali-is-his-mawla",
+        "note": "Re-ticked against Mahajjah lines 1-465 (incl. 301-465 meaning section, no contradiction): Zaid ibn Arqam chain stated sahih with awla preface ('more worthy of believers than their own selves') + mawla declaration + love/hate prayer FOUND; Hasan ibn Hasan counter-argument ('if he intended leadership/authority he would have clearly expressed it just as salah/Zakat...') FOUND; Umar-congratulation caveat FOUND — transmitters Ali ibn Zaid ibn Jud'an, Matar al-Warraq, Shahar ibn Hawshab each rated da'if (unreliable). All bundled subclaims directly shown.",
+        "reviewed_at": "2026-12-30T06:27:14Z"
+      }
+    },
+    {
+      "id": "R02-FOR-01",
+      "round": 2,
+      "side": "FOR",
+      "claim": "The awla preamble invokes superior disposal-authority (cf. Q33:6), making transferred wilaya the contextually favored sense of mawla over mere affection.",
+      "source": "Sermon preamble and Qur'an 33:6 wording as discussed in FOR r1 and AGAINST r1",
+      "status": "inference",
+      "review": {
+        "outcome": "unreviewed",
+        "source": "no external source claimed; not independently verified",
+        "note": "",
+        "reviewed_at": "2026-12-30T06:27:14Z"
+      }
+    },
+    {
+      "id": "R02-FOR-02",
+      "round": 2,
+      "side": "FOR",
+      "claim": "No Ghadir appointment was implemented at Saqifa, which evidences contested reception rather than, by itself, the sermon's original meaning.",
+      "source": "AGAINST r1 account of Saqifa and Abu Bakr's selection",
+      "status": "inference",
+      "review": {
+        "outcome": "unreviewed",
+        "source": "no external source claimed; not independently verified",
+        "note": "",
+        "reviewed_at": "2026-12-30T06:27:14Z"
+      }
+    },
+    {
+      "id": "R02-AGAINST-01",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "The awla preamble in fuller Ghadir sermon versions asserts the Prophet's own precedence before the mawla declaration, but does not itself state transfer of political office after his death.",
+      "source": "Q 33:6 and fuller Ghadir sermon reports as discussed in FOR r1; inferential reading of sequence and grammar",
+      "status": "inference",
+      "review": {
+        "outcome": "unreviewed",
+        "source": "no external source claimed; not independently verified",
+        "note": "",
+        "reviewed_at": "2026-12-30T06:27:14Z"
+      }
+    },
+    {
+      "id": "R02-AGAINST-02",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "The Umar congratulation report, even if accepted, repeats the ambiguous term mawla and lacks explicit language of accession, succession, or obedience in government.",
+      "source": "Congratulation report cited by FOR r1 from Ahmad/Ibn Kathir with disputed chains; inferential reading of its wording",
+      "status": "inference",
+      "review": {
+        "outcome": "unreviewed",
+        "source": "no external source claimed; not independently verified",
+        "note": "",
+        "reviewed_at": "2026-12-30T06:27:14Z"
+      }
+    },
+    {
+      "id": "R03-FOR-01",
+      "round": 3,
+      "side": "FOR",
+      "claim": "Fuller Ghadir sermon versions place the question 'Am I not awla over the believers than themselves?' immediately before 'Whoever I am mawla of, Ali is his mawla,' linking the declaration to the authority sense of awla in Q33:6.",
+      "source": "Sermon versions and Q33:6 echo as quoted in the r1-r2 history in packet-FOR-r3.json",
+      "status": "inference",
+      "review": {
+        "outcome": "unreviewed",
+        "source": "no external source claimed; not independently verified",
+        "note": "",
+        "reviewed_at": "2026-12-30T06:27:14Z"
+      }
+    },
+    {
+      "id": "R03-FOR-02",
+      "round": 3,
+      "side": "FOR",
+      "claim": "The public halt, raised hand, universal 'whoever' wording, and prayer befriending Ali's friends and opposing his enemies exceed a private compliment and equate loyalty to Ali with loyalty to the Prophet.",
+      "source": "Ghadir event descriptions in the r1-r2 history in packet-FOR-r3.json",
+      "status": "inference",
+      "review": {
+        "outcome": "unreviewed",
+        "source": "no external source claimed; not independently verified",
+        "note": "",
+        "reviewed_at": "2026-12-30T06:27:14Z"
+      }
+    },
+    {
+      "id": "R03-AGAINST-01",
+      "round": 3,
+      "side": "AGAINST",
+      "claim": "The awla preamble asserts the Prophet's precedence over believers before the mawla declaration, but does not itself state Ali's succession after the Prophet.",
+      "source": "Q 33:6 as discussed in the packet; fuller Ghadir sermon versions cited by both sides",
+      "status": "inference",
+      "review": {
+        "outcome": "unreviewed",
+        "source": "no external source claimed; not independently verified",
+        "note": "",
+        "reviewed_at": "2026-12-30T06:27:14Z"
+      }
+    },
+    {
+      "id": "R03-AGAINST-02",
+      "round": 3,
+      "side": "AGAINST",
+      "claim": "Leadership after the Prophet's death was settled at Saqifa through Abu Bakr's selection rather than acknowledged implementation of a Ghadir appointment.",
+      "source": "Saqifa account presupposed in both r1-r2 arguments in the packet",
+      "status": "inference",
+      "review": {
+        "outcome": "unreviewed",
+        "source": "no external source claimed; not independently verified",
+        "note": "",
+        "reviewed_at": "2026-12-30T06:27:14Z"
+      }
+    }
+  ],
+  "frozen": true,
+  "frozen_at": "2026-12-30T06:27:14Z"
+}

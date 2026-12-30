@@ -1,0 +1,51 @@
+{
+  "round": 3,
+  "submissions": [
+    {
+      "round": 3,
+      "side": "FOR",
+      "argument": "[Concession — AGAINST] AGAINST's strongest points stand and I concede them without qualification. Q4:24 specifies no term, so mut'ah's defining feature is not stated in that verse alone. Sahih Muslim preserves multiple prohibition reports, at Khaybar and at the Conquest, not one isolated narration. And 4:21 and 30:21 describe permanent marriage powerfully. AGAINST, who correctly calls Muslim's heading editorial and Sunni ijmaʿ school-consensus rather than all-Muslim unanimity, is also right that ambiguity alone does not prove present permissibility.\n\n[Rebuttal — AGAINST on Q4:24 and the missing term] AGAINST demands that one Qur'anic verse supply both permission and term. That criterion is too strong for Islamic law generally: the Qur'an commands prayer and payment but leaves quantification to Sunnah and practice. Q4:24 declares lawful those beyond the prohibited list, sought with wealth, 'not in fornication,' and commands payment of ujūr for istamtaʿtum. Jabir's report, in the same Muslim corpus AGAINST cites for prohibition, supplies the early form: contracting temporary marriage 'during the lifetime of Allah's Messenger and during the time of Abu Bakr until ʿUmar forbade it in the case of ʿAmr b. Ḥurayth.' Verse plus attested practice, not verse in isolation, is FOR's case. Selecting only the prohibition half, as AGAINST charges FOR with selecting the permissive half, is symmetrical truncation.\n\n[Rebuttal — AGAINST on chronology, ʿAlī and Jabir] AGAINST asks for a non-circular criterion distinguishing occasion-bound prohibition from law-revealing permission. Here it is: abrogation (naskh) of an established Qur'anic permission requires a clearly dated, unambiguous final repeal, and the burden lies on the claimant of repeal. Reports assigning prohibition to Khaybar, the Conquest and Awtas cannot each be the single final repeal; repeated permission after an early ban is as consistent with the data as repeated re-prohibition, which AGAINST merely asserts. ʿAlī's appeal to Ibn ʿAbbās proves formative dispute — which FOR welcomes — not a settled Prophetic dating; a companion's ijtihad contesting another companion's ijtihad does not meet AGAINST's own standard for abrogation. Jabir, by contrast, dates actual practice under Abu Bakr, after the Prophet's death, which a final lifetime ban should have ended publicly.\n\n[Conclusion — FOR] Therefore AGAINST proves early practice, later dispute, and a powerful Sunni prohibition tradition — all conceded — but not that a dated Prophetic text finally repealed Q4:24's permission. ʿUmar's later ban, however sincerely enforced and however consistently followed by Sunni schools, remains caliphal policy ratified subsequently, not the missing naskh. Twelver law, requiring offer, acceptance, specified term and dower, eligibility and ʿiddah, keeps mutʿah a contract, not fornication. Absent proved abrogation, the default permissibility stands: mutʿah remains permissible.",
+      "evidence": [
+        {
+          "id": "R03-FOR-01",
+          "round": 3,
+          "side": "FOR",
+          "claim": "Q4:24 permits those beyond the prohibited list sought with wealth not in fornication and commands giving ujūr to those istamtaʿtum",
+          "source": "https://quran.com/an-nisa/24",
+          "status": "cited",
+          "review": null
+        },
+        {
+          "id": "R03-FOR-02",
+          "round": 3,
+          "side": "FOR",
+          "claim": "Jabir reports temporary marriage was contracted during the Prophet's lifetime and Abu Bakr's time until Umar forbade it in the case of Amr ibn Hurayth",
+          "source": "https://sunnah.com/muslim/16/19",
+          "status": "cited",
+          "review": null
+        }
+      ],
+      "request_end": true,
+      "improvements": [
+        "AGAINST: provide independently dated evidence that the last prohibition report postdates all permissions and was intended as final abrogation, not occasion-specific regulation.",
+        "AGAINST: explain why Jabir's report of practice under Abu Bakr does not defeat the claim of a publicly promulgated lifetime final ban.",
+        "FOR: develop a fuller account of why naskh requires clear dating and why caliphal enforcement cannot retroactively supply it.",
+        "Both sides: distinguish more rigorously between companion ijtihad disputes, such as Ali versus Ibn Abbas, and Prophetic legislative authority."
+      ],
+      "submitted_at": "2026-12-30T06:29:48Z"
+    },
+    {
+      "round": 3,
+      "side": "AGAINST",
+      "argument": "[Concession — FOR r2] FOR is right that Muslim's heading is editorial, not Prophetic text; that ijma' here is Sunni-school consensus, not all-Muslim unanimity; that istamta'tum can denote permanent-marriage enjoyment; and that Jabir's report of practice under Abu Bakr (Muslim 1405d) complicates a simple instantly-effective ban. But FOR must still show a permission for mut'ah specifically survived to today.\n\n[Rebuttal — FOR r2 on chronology and finality] FOR's strongest reply separates authenticity from finality: prohibition reports are authentic, yet allegedly none is proved last, while Jabir dates practical ending to 'Umar. That demands one repeal event where the reports offer a sequence. Khaybar, the Conquest, and Awtas can be permission, prohibition, renewed permission, final prohibition — hence Muslim's separate arrangement. Plurality is recurrence, not confusion, and Awtas helps AGAINST even on FOR's dating: Salama ends, 'then he forbade it.' Jabir proves people practiced mut'ah under Abu Bakr, not that they knew a surviving permission; practice memory does not repeal prohibition reports. FOR's ignorance objection cuts both ways, positing selective survival of permission reports while prohibitions were ignored. Decisively, 'Ali rebutted Ibn 'Abbas's permissiveness by appealing to the Prophet's Khaybar prohibition before 'Umar's ban, breaking FOR's divide between Prophetic ruling and later policy.\n\n[Rebuttal — FOR r2 on Q4:24 and permanence] Permanent marriage also ends, by talaq or death, but those are contingencies befalling a contract not drafted to self-terminate; mut'ah makes expiry its essence and requires a specified term. Q4:24 specifies none, while 4:21 calls marriage a mithaq ghaliz (firm covenant) and 30:21 frames it by tranquility, love and mercy. In sequence after the prohibited-women catalogue, 'rest lawful beyond these' and ujūr most naturally cover dues within lawful nikah; they do not import a term limit. Calling a fixed term a stipulated ending concedes FOR must source that stipulation — from the same early corpus whose final prohibitions it discounts.\n\n[Close — prohibition case] The motion asks present permissibility, not early practice. Cumulatively: a verse that never states a term, multiple prohibitions across occasions, a companion rebuttal of permissibility before 'Umar, and qualified Sunni consensus thereafter. FOR proved mut'ah occurred and was disputed, not that the last ruling permitted it. Prohibition stands.",
+      "evidence": [],
+      "request_end": true,
+      "improvements": [
+        "Provide a defensible relative chronology for Khaybar, the Conquest, and Awtas rather than treating plurality as one repeal or mere confusion.",
+        "Explain why Jabir's practice memory outweighs 'Ali's prohibition appeal against Ibn 'Abbas without selective use of early reports.",
+        "Show where Q4:24 or an undisputed Prophetic text specifies mut'ah's fixed term, mut'ah's defining feature."
+      ],
+      "submitted_at": "2026-12-30T06:29:48Z"
+    }
+  ]
+}

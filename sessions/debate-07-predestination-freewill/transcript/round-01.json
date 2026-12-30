@@ -1,0 +1,71 @@
+{
+  "round": 1,
+  "submissions": [
+    {
+      "round": 1,
+      "side": "FOR",
+      "argument": "FOR: Divine predestination is compatible with genuine free will, given careful definitions. [Fact] Predestination, for this motion, means God's eternal knowledge and decree encompass every human act. [Interpretation] It does not by itself mean God temporally coerces an agent against her deliberation; knowledge as such is not physical compulsion. [Fact] Genuine free will means the act flows from the agent's own reasons-responsive deliberation and choice, making attribution, praise, blame, and responsibility intelligible. [Interpretation] It need not mean uncreated ultimate sourcehood, or falsifying a fixed past while holding infallibility intact.\n\nSteel-manning the opposition: [Fact] Incompatibilists, classically Mu'tazili and Qadari defenders of divine justice, argue responsibility requires the human power, existing before the act, to originate it or its opposite; otherwise command and punishment are unjust. [Fact] The modern theological-fatalist form adds: if God infallibly believed yesterday that I will act, past necessity plus transfer of necessity makes my act now-necessary, and then I am not free. The Jabriyya extreme is the opposite pole: humans are compelled (majbur) instruments, so attribution threatens to collapse into mere occurrence, like a trembling hand.\n\nReply: first, knowledge is not causation. [Interpretation] On the Boethian route, timeless God does not believe yesterday about tomorrow, so there is no past belief exerting temporal pressure. On Ockhamist terms, divine beliefs about future contingents are soft facts depending on the creaturely act itself, blocking transfer from a hard past. [Interpretation] The fatalist also needs the principle of alternative possibilities; compatibilists may deny responsibility requires doing otherwise holding the entire infallible past fixed, requiring instead that the act issue from the agent's reasons and choice.\n\nSecond, Ash'ari kasb, strengthened by al-Juwayni's later view, avoids both Mu'tazili self-creation and Jabri compulsion. [Fact] In the Irshad, God creates the act and a created power accompanying it; voluntary movement differs necessarily from trembling because the former occurs with created power and choice, the latter without. [Interpretation] On the later refinement, created power has an effect created by God, so the act is both God's creation and really done by the person through that power. Predestination encompasses the act through, not around, deliberation: a trembling bypasses agency, a chosen theft does not. The act is mine because it expresses my acquired choice, even though my power and existence are not self-originated—exactly what intelligible responsibility requires.\n\n[Interpretation] Conclusion: predestination contradicts only Jabri bypassing of the will, or a libertarian definition built to exclude it. On the motion's terms—real choice and intelligible responsibility without self-creation—divine decree and human freedom can both be true.",
+      "evidence": [
+        {
+          "id": "R01-FOR-01",
+          "round": 1,
+          "side": "FOR",
+          "claim": "SEP frames theological fatalism as deriving unfreedom from infallible foreknowledge via premises including past necessity, transfer of necessity, and alternative possibilities; compatibilists must reject a premise or block the inference.",
+          "source": "https://plato.stanford.edu/entries/free-will-foreknowledge/",
+          "status": "cited",
+          "review": null
+        },
+        {
+          "id": "R01-FOR-02",
+          "round": 1,
+          "side": "FOR",
+          "claim": "An academic study of kasb in al-Ash'ari and al-Nasafi frames kasb as standing between Jabriyya divinity-centered fatalism and a human-centered liberal conception based on human responsibility, with al-Ash'ari placing it systematically at the centre of the fate paradigm.",
+          "source": "https://dergipark.org.tr/en/pub/did/article/383252",
+          "status": "cited",
+          "review": null
+        }
+      ],
+      "request_end": false,
+      "improvements": [
+        "I assert the Boethian/Ockhamist reply more confidently than I defend timelessness or soft facts against critics who treat divine beliefs as hard past facts.",
+        "My compatibilist definition of genuine freedom rejects ultimate sourcehood and past-fixed alternative possibilities; an opponent who builds those into 'genuine' by definition will see this as begging the question.",
+        "Kasb remains contested: critics from Mu'tazili times onward charged that accompaniment risks obscurity, and I do not fully explain how created effect generates responsibility without compromising divine creation of acts.",
+        "I do not address manipulation or consequence arguments that compatibilists must also answer if freedom is reasons-responsiveness alone."
+      ],
+      "submitted_at": "2026-12-30T06:22:54Z"
+    },
+    {
+      "round": 1,
+      "side": "AGAINST",
+      "argument": "[interpretation] The motion survives only by thinning one of its terms. If divine predestination means, as stipulated, that God's eternal knowledge and decree encompass all human acts, and if genuine free will means agents truly act, choose, and are intelligibly praised and blamed — not merely metaphorically own an act — then the two cannot both stand in their robust senses.\n\n[fact] Ash'ari kasb is the most sophisticated attempt to hold them together: God creates the human act and the concurrent created power, while the human \"acquires\" it, so attribution and moral responsibility attach without the creature exercising independent causal efficacy over the act. [interpretation] That preserves legal attribution, but acquisition without efficacy (ta'thir) is precisely metaphorical ownership: the locus of creation, power, and determination remains God alone.\n\n[fact] Mu'tazili thinkers, by contrast, preserve robust agency by denying that God creates human disobedience or injustice, insisting on divine justice ('adl) and a human capacity preceding the act; on their accounts divine knowledge does not compel, and qadar is not coerced production of sins. [interpretation] This too is coherent — but it secures freedom by rejecting strong predestination, not reconciling it: God knowingly permits what He does not decree into existence. Baghdadi and Basran variants differ over grace and obligation, yet share that core denial.\n\n[fact] Modern compatibilists such as Frankfurt-style reasons-responsive theorists similarly redefine freedom as acting from one's own reasons-responsive desires without external coercion, even if those desires are causally determined. [interpretation] That may yield a useful clinical or legal notion of voluntariness, but it concedes the incompatibilist's central point: on exhaustive decree, the agent could not have done otherwise in any sense that grounds ultimate sourcehood.\n\n[interpretation] The consequence argument states the dilemma. God eternally decrees and infallibly knows that S will do A at t. That fixed, past-eternal truth, together with its entailment, fixes A before S acts. [fact] Infallible knowledge alone does not causally compel — the compatibilist is right about that much — but exhaustive decree plus creation of both act and concurrent capacity removes any counterfactual leeway and any independent originating power in S. [interpretation] To answer \"S freely chose A\" is therefore to equivocate: either \"free\" means compatibilist non-coercion (Ash'ari, modern), abandoning robust alternative and sourcehood, or \"predestined\" means mere foreknowledge without efficacious decree (Mu'tazili), abandoning the motion as stipulated.\n\n[interpretation] Genuine praise and blame require more than that an act unfolded through S's desires; they require that S be its non-derivative source. Predestination worthy of the name makes God that source. The motion is false.",
+      "evidence": [
+        {
+          "id": "R01-AGAINST-01",
+          "round": 1,
+          "side": "AGAINST",
+          "claim": "[interpretation] Exhaustive eternal decree plus infallible knowledge entails the act, removing counterfactual leeway and independent sourcehood (consequence argument).",
+          "source": "",
+          "status": "inference",
+          "review": null
+        },
+        {
+          "id": "R01-AGAINST-02",
+          "round": 1,
+          "side": "AGAINST",
+          "claim": "[fact] Ash'ari kasb attributes the act via acquisition without independent creaturely efficacy, while Mu'tazili accounts deny God creates human disobedience — each preserves one term by thinning the other.",
+          "source": "",
+          "status": "inference",
+          "review": null
+        }
+      ],
+      "request_end": false,
+      "improvements": [
+        "The consequence argument depends on a contested fixity claim about eternal truths; an opponent may invoke atemporal knowledge or deny that entailment by past truths removes power.",
+        "The dismissal of Ash'ari kasb as merely metaphorical ownership assumes robust sourcehood is required for responsibility, which compatibilists will contest rather than concede.",
+        "Mu'tazili variants are compressed; Baghdadi/Basran differences on grace, obligation, and divine willing of human acts need fuller treatment.",
+        "Modern compatibilism is represented mainly via Frankfurt-style reasons-responsiveness; Dennettian and Strawsonian accounts are not addressed."
+      ],
+      "submitted_at": "2026-12-30T06:22:54Z"
+    }
+  ]
+}

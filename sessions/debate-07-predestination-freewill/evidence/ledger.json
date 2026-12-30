@@ -1,0 +1,174 @@
+{
+  "entries": [
+    {
+      "id": "R01-FOR-01",
+      "round": 1,
+      "side": "FOR",
+      "claim": "SEP frames theological fatalism as deriving unfreedom from infallible foreknowledge via premises including past necessity, transfer of necessity, and alternative possibilities; compatibilists must reject a premise or block the inference.",
+      "source": "https://plato.stanford.edu/entries/free-will-foreknowledge/",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://plato.stanford.edu/entries/free-will-foreknowledge/",
+        "note": "SEP defines theological fatalism as infallible foreknowledge making act necessary and hence unfree; its Basic Argument uses Necessity of the Past (2), Transfer of Necessity (5), and Principle of Alternate Possibilities (9), and states compatibilists must identify a false premise or show conclusion does not follow.",
+        "reviewed_at": "2026-12-30T06:24:30Z"
+      }
+    },
+    {
+      "id": "R01-FOR-02",
+      "round": 1,
+      "side": "FOR",
+      "claim": "An academic study of kasb in al-Ash'ari and al-Nasafi frames kasb as standing between Jabriyya divinity-centered fatalism and a human-centered liberal conception based on human responsibility, with al-Ash'ari placing it systematically at the centre of the fate paradigm.",
+      "source": "https://dergipark.org.tr/en/pub/did/article/383252",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://dergipark.org.tr/en/pub/did/article/383252",
+        "note": "Dergipark abstract (Unverdi 2015, Theory of Kasb According to al-Ash'ari and al-Nasafi) frames Jabriyah as divinity-centered fatalism vs a liberal, human-centered conception based on human responsibility, says kasb 'stands between them', and says al-Ash'ari 'placed the concept in a systematic manner to the center of fate paradigm'.",
+        "reviewed_at": "2026-12-30T06:24:30Z"
+      }
+    },
+    {
+      "id": "R01-AGAINST-01",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "[interpretation] Exhaustive eternal decree plus infallible knowledge entails the act, removing counterfactual leeway and independent sourcehood (consequence argument).",
+      "source": "",
+      "status": "inference",
+      "review": {
+        "outcome": "unreviewed",
+        "source": "no external source claimed; not independently verified",
+        "note": "",
+        "reviewed_at": "2026-12-30T06:24:30Z"
+      }
+    },
+    {
+      "id": "R01-AGAINST-02",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "[fact] Ash'ari kasb attributes the act via acquisition without independent creaturely efficacy, while Mu'tazili accounts deny God creates human disobedience — each preserves one term by thinning the other.",
+      "source": "",
+      "status": "inference",
+      "review": {
+        "outcome": "unreviewed",
+        "source": "no external source claimed; not independently verified",
+        "note": "",
+        "reviewed_at": "2026-12-30T06:24:30Z"
+      }
+    },
+    {
+      "id": "R02-FOR-01",
+      "round": 2,
+      "side": "FOR",
+      "claim": "Frankfurt-type cases separate moral responsibility from alternative possibilities, grounding responsibility in acting from one's own reasons.",
+      "source": "",
+      "status": "inference",
+      "review": {
+        "outcome": "unreviewed",
+        "source": "no external source claimed; not independently verified",
+        "note": "",
+        "reviewed_at": "2026-12-30T06:24:30Z"
+      }
+    },
+    {
+      "id": "R02-FOR-02",
+      "round": 2,
+      "side": "FOR",
+      "claim": "A decree can fix an act's voluntary modality—through reasons-responsive deliberation—rather than bypassing deliberation, as with caused secondary efficacy.",
+      "source": "",
+      "status": "hypothetical",
+      "review": {
+        "outcome": "unreviewed",
+        "source": "no external source claimed; not independently verified",
+        "note": "",
+        "reviewed_at": "2026-12-30T06:24:30Z"
+      }
+    },
+    {
+      "id": "R02-AGAINST-01",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "Boethian timelessness and Ockhamist soft-fact replies block temporal transfer of necessity from past foreknowledge, but do not by themselves address an efficacious eternal decree creating act and power.",
+      "source": "",
+      "status": "inference",
+      "review": {
+        "outcome": "unreviewed",
+        "source": "no external source claimed; not independently verified",
+        "note": "",
+        "reviewed_at": "2026-12-30T06:24:30Z"
+      }
+    },
+    {
+      "id": "R02-AGAINST-02",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "Frankfurt-style denial that responsibility requires alternative possibilities does not establish ultimate sourcehood when reasons and powers are themselves exhaustively decreed.",
+      "source": "",
+      "status": "inference",
+      "review": {
+        "outcome": "unreviewed",
+        "source": "no external source claimed; not independently verified",
+        "note": "",
+        "reviewed_at": "2026-12-30T06:24:30Z"
+      }
+    },
+    {
+      "id": "R03-FOR-01",
+      "round": 3,
+      "side": "FOR",
+      "claim": "Al-Juwayni distinguishes voluntary movement from trembling by created power and choice, with effect attributed to concurrent power though created by God",
+      "source": "",
+      "status": "inference",
+      "review": {
+        "outcome": "unreviewed",
+        "source": "no external source claimed; not independently verified",
+        "note": "",
+        "reviewed_at": "2026-12-30T06:24:30Z"
+      }
+    },
+    {
+      "id": "R03-FOR-02",
+      "round": 3,
+      "side": "FOR",
+      "claim": "Non-coercion and reasons-responsive deliberation do not amount to ultimate, uncreated sourcehood when reasons and powers are themselves decreed and created",
+      "source": "",
+      "status": "inference",
+      "review": {
+        "outcome": "unreviewed",
+        "source": "no external source claimed; not independently verified",
+        "note": "",
+        "reviewed_at": "2026-12-30T06:24:30Z"
+      }
+    },
+    {
+      "id": "R03-AGAINST-01",
+      "round": 3,
+      "side": "AGAINST",
+      "claim": "Al-Juwayni's refinement still retains God's creation of the effect attributed to concurrent created power, distinguishing voluntary movement from trembling by choice and capacity.",
+      "source": "",
+      "status": "inference",
+      "review": {
+        "outcome": "unreviewed",
+        "source": "no external source claimed; not independently verified",
+        "note": "",
+        "reviewed_at": "2026-12-30T06:24:30Z"
+      }
+    },
+    {
+      "id": "R03-AGAINST-02",
+      "round": 3,
+      "side": "AGAINST",
+      "claim": "Mu'tazili and Qadari thinkers secure robust agency by denying God creates human disobedience, thereby rejecting strong predestination as stipulated.",
+      "source": "",
+      "status": "inference",
+      "review": {
+        "outcome": "unreviewed",
+        "source": "no external source claimed; not independently verified",
+        "note": "",
+        "reviewed_at": "2026-12-30T06:24:30Z"
+      }
+    }
+  ],
+  "frozen": true,
+  "frozen_at": "2026-12-30T06:24:30Z"
+}

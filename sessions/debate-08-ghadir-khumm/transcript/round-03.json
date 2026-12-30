@@ -1,0 +1,69 @@
+{
+  "round": 3,
+  "submissions": [
+    {
+      "round": 3,
+      "side": "FOR",
+      "argument": "[CONCESSION] AGAINST's r2 case correctly insists that authenticity does not settle import, and I concede its strongest points in limited form: mawla is polysemous, the shortest wording lacks khalifa, imam, or 'after me,' Umar's congratulation has disputed chains, staging alone proves importance not content, and Saqifa shows Ghadir was not institutionally implemented. [INTERPRETATION] None of that makes mere spiritual allegiance the best explanation.\n\n[REBUTTAL] AGAINST's strongest objection, by name, is the awla objection: a rhetorical premise securing assent to Muhammad's precedence, echoing Qur'an 33:6, does not grammatically convert mawla into appointment, and conspicuously missing succession words must do that work. [FACT] The fuller sermon nevertheless asks, 'Am I not awla over the believers than themselves?' immediately before, 'Whoever I am mawla of, Ali is his mawla.' [INTERPRETATION] I do not claim grammatical necessity. Debate over a contextual utterance asks for the best explanation, not the only syntactically possible one. Awla denotes a superior claim over believers' own disposal; placing the transferred mawla declaration directly after assent to that claim, in place of a generic verb of love, most naturally carries the just-invoked guardianship into Ali's relation to every believer. AGAINST must posit that the audience heard the premise, then discarded its authority-sense at the very next clause.\n\n[REBUTTAL] On staging and Yemen, AGAINST is right that public vindication fits complaints after Yemen. [INTERPRETATION] A trigger does not cap the remedy. Complaints presupposed Ali had acted coercively in the Prophet's name; the remedy publicly redefined loyalty to Ali by reference to loyalty to Muhammad, for 'whoever,' with a raised hand and a sanctioning prayer sorting believers by befriending or opposing him. Vindication explains timing; it does not explain why vindication needed transfer of the Prophet's own mawla-relation rather than 'love Ali.'\n\n[REBUTTAL] Absence of bay'a, procedure, and temporal command repeats the missing-words objection in institutional form. [INTERPRETATION] Designation and implementation are distinct. Saqifa therefore proves contested, bypassed reception, not original meaning; AGAINST's own alternative requires hearers to ignore the awla sequence. Demanding later constitutional vocabulary or procedure is anachronistic: succession here would be conferred by transferring the Prophet's mawla relation, then politically resisted.\n\n[CLOSE] [INFERENCE] Cumulatively — awla premise, transferred mawla, universal public staging, Yemen trigger presupposing Ali's acting authority, and loyalty to Ali equated with loyalty to Muhammad — succession in religious guardianship and political authority best explains all evidence together. AGAINST explains each cue separately by deflating it; FOR explains their conjunction.",
+      "evidence": [
+        {
+          "id": "R03-FOR-01",
+          "round": 3,
+          "side": "FOR",
+          "claim": "Fuller Ghadir sermon versions place the question 'Am I not awla over the believers than themselves?' immediately before 'Whoever I am mawla of, Ali is his mawla,' linking the declaration to the authority sense of awla in Q33:6.",
+          "source": "Sermon versions and Q33:6 echo as quoted in the r1-r2 history in packet-FOR-r3.json",
+          "status": "inference",
+          "review": null
+        },
+        {
+          "id": "R03-FOR-02",
+          "round": 3,
+          "side": "FOR",
+          "claim": "The public halt, raised hand, universal 'whoever' wording, and prayer befriending Ali's friends and opposing his enemies exceed a private compliment and equate loyalty to Ali with loyalty to the Prophet.",
+          "source": "Ghadir event descriptions in the r1-r2 history in packet-FOR-r3.json",
+          "status": "inference",
+          "review": null
+        }
+      ],
+      "request_end": true,
+      "improvements": [
+        "FOR relied too heavily on cumulative context and should have anchored the awla-to-mawla transfer more rigorously in primary sermon texts and classical lexical analysis.",
+        "FOR conceded disputed transmission for Umar's congratulation without adequately separating which reception reports are probative and which are merely corroborative.",
+        "FOR addressed Saqifa as contested reception but should have engaged Sunni accounts of consultation and bay'a to Abu Bakr more directly, rather than treating non-implementation as simply bypass."
+      ],
+      "submitted_at": "2026-12-30T06:26:33Z"
+    },
+    {
+      "round": 3,
+      "side": "AGAINST",
+      "argument": "FACT: FOR's r2 case rightly insists that authenticity does not settle import, and I concede its strongest point in limited form: the awla preamble, the public halt, the raised hand, and the prayer for Ali's friends and opponents make a merely private compliment untenable. INTERPRETATION: I also concede that vindication and investiture are not mutually exclusive in principle, and that non-implementation at Saqifa alone does not prove original meaning. None of this, however, establishes succession.\n\nFirst, FOR r2's cumulative awla argument — its strongest — still asks context to perform a grammatical transfer the words do not perform. FACT: 'Am I not awla over the believers than themselves?' asserts the Prophet's already-accepted precedence, echoing Q 33:6, before the separate declaration 'whoever I am mawla of, Ali is his mawla.' INTERPRETATION: assent to Muhammad's awla does not rewrite the following relational noun mawla, whose sense spans patron, ally, supporter, and friend, into a specific appointment to rule after Muhammad. FOR replies that succession need only be the best contextual reading, not syntactically necessary. But a best reading still needs positive cues for the distinctive political content the motion claims: precedence after the Prophet, obedience in government, or disposal of communal affairs. Those cues are absent. Religious guardianship, even if granted, is not identical to political succession.\n\nSecond, FOR r2 argues the Yemen trigger does not cap the remedy at love, and that complaints presupposed Ali exercising coercive authority. FACT: in the Sunni occasion-report, complaints concerned Ali's severity over spoils after Yemen. INTERPRETATION: that he exercised delegated authority then is unsurprising; it does not show authority was being transferred permanently at Ghadir. Precisely because resentment was circulating publicly, a public vindication equating loyalty to Ali with loyalty to Muhammad was proportionate as allegiance, without adding an unnamed office. FOR's anachronism point has limited force: lack of the later title khalifa is not decisive alone, but seventh-century speech still had available ways to say 'after me,' 'obey him,' or 'submit your affairs to him.' Their absence in the shortest wording matters cumulatively, not as a demand for later constitutional vocabulary.\n\nThird, Saqifa. INTERPRETATION: FOR is right that a heard designation could be resisted, so failed uptake is not logical disproof. Yet historical explanation still favors allegiance: a declaration understood as vindication explains why consultation followed without wholesale suppression of a clear investiture, whereas FOR must posit both a publicly clear appointment and its broad institutional bypass.\n\nConclusion: allegiance best explains all cues together — awla premise, occasion, staging, and contested reception — without importing political succession the wording never states.",
+      "evidence": [
+        {
+          "id": "R03-AGAINST-01",
+          "round": 3,
+          "side": "AGAINST",
+          "claim": "The awla preamble asserts the Prophet's precedence over believers before the mawla declaration, but does not itself state Ali's succession after the Prophet.",
+          "source": "Q 33:6 as discussed in the packet; fuller Ghadir sermon versions cited by both sides",
+          "status": "inference",
+          "review": null
+        },
+        {
+          "id": "R03-AGAINST-02",
+          "round": 3,
+          "side": "AGAINST",
+          "claim": "Leadership after the Prophet's death was settled at Saqifa through Abu Bakr's selection rather than acknowledged implementation of a Ghadir appointment.",
+          "source": "Saqifa account presupposed in both r1-r2 arguments in the packet",
+          "status": "inference",
+          "review": null
+        }
+      ],
+      "request_end": true,
+      "improvements": [
+        "Conceded that FOR r2's awla-plus-staging cumulative case rules out a merely private compliment, while denying it supplies political succession.",
+        "Weakness: the absence of 'after me' or equivalent remains an argument from silence, strongest only cumulatively and not dispositive alone.",
+        "Weakness: Saqifa non-implementation proves contested reception rather than original meaning, so it supports but cannot by itself carry the allegiance reading."
+      ],
+      "submitted_at": "2026-12-30T06:26:34Z"
+    }
+  ]
+}

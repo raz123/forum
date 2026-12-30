@@ -1,0 +1,33 @@
+{
+  "round": 1,
+  "side": "FOR",
+  "argument": "FACT: On the return from the Farewell Pilgrimage, the Prophet halted the caravan at Ghadir Khumm near al-Juhfa, where routes diverged, preached after prayer, took Ali by the hand, and said, 'Whoever I am mawla of, Ali is his mawla' — adding, in widely transmitted versions, 'O God, befriend whoever befriends him and oppose whoever opposes him.' FACT: Sunni and Shi'i sources both preserve versions, and the core event is rarely disputed, though chains for embellishments vary. INTERPRETATION is the real dispute: authenticity of the saying does not settle its import.\n\nThe Sunni reading deserves accurate statement. Mawla is polysemous — patron, protector, ally, friend, supporter, or master. Many Sunnis therefore read it here as love and loyal support, occasioned by complaints about Ali's severity distributing booty in Yemen (hence Ibn Kathir's contextual reading), and argue a designation to rule would have been stated as plainly as prayer, zakat, fasting, and hajj — a point made classically even by Hasan ibn Hasan. That is a serious reading, not evasion.\n\nIt fails on the sermon's own cues. [FACT] Immediately before the declaration, the Prophet secured assent to: 'Am I not awla bi'l-mu'minin min anfusihim — greater authority over the believers than they have over themselves?' [INTERPRETATION] Awla is Qur'anic language of precedence and disposal-authority (Q 33:6). When mawla follows in the same breath, linked by the Prophet's own person — 'whose mawla I am' — the natural contextual sense is transferred authority or guardianship (wilaya), not generic affection. Severing mawla from the just-uttered awla requires justification the love/support reading rarely supplies.\n\nContext reinforces this. [FACT] A mass audience, raised dais, handclasp, repetition, a prayer sorting friend and foe by loyalty to Ali, and delivery at a parting-point near death all signal public investiture, not a compliment needing no halt. [INTERPRETATION] Love and support are already owed to every believer; staging this in midday heat simply to urge them for Ali would be disproportionate. The universal formula — whoever — attaches allegiance to the community as such.\n\nReception, cautiously used, points the same way. [FACT, disputed chain] Sunni authorities including Ahmad and Ibn Kathir report Umar congratulating Ali: 'You have become mawla of every believing man and woman.' Strict Sunni critics grade some chains for this weak, so it cannot bear the case alone; but its wording — every believer, not merely 'we love you' — matches an authority-transfer understood at the time.\n\n[INTERPRETATION] Together — awla premise, transferred mawla, public staging, near-death timing, universal formula — Ghadir designates Ali to succeed the Prophet in religious guardianship and political command. The dispute is over import, not whether something momentous was proclaimed.",
+  "evidence": [
+    {
+      "id": "R01-FOR-01",
+      "round": 1,
+      "side": "FOR",
+      "claim": "Supports the halt at al-Juhfa before pilgrims parted, the preceding awla question (Q33:6 reference), repetition, the friend/foe prayer, Umar's reported congratulation via Ibn Kathir/Ahmad, Sunni love/support and Yemen-complaint readings, Shi'i authority reading, and broad acceptance of the core event amid contested interpretation.",
+      "source": "https://en.wikipedia.org/wiki/Ghadir_Khumm",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R01-FOR-02",
+      "round": 1,
+      "side": "FOR",
+      "claim": "Supports (Sunni-presented) authentic chains for the Zaid ibn Arqam version including the awla preface and mawla declaration, the Hasan ibn Hasan counter-argument that command would have been stated plainly, and the caveat that chains for Umar's congratulation addition are graded weak.",
+      "source": "https://mahajjah.com/section-1-hadith-1-whoevers-mawla-i-am-ali-is-his-mawla",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "request_end": false,
+  "improvements": [
+    "Mawla is genuinely polysemous and the text never says khalifa or 'leader after me' in so many words; the case depends on the awla context carrying the transferred-authority sense.",
+    "The Umar congratulation report, useful for immediate reception, has chains graded weak by Sunni critics and is reported more strongly in Shi'i sources; it should not be presented as uncontested fact.",
+    "The Yemen-complaints occasion is historically plausible and may coexist with, rather than exclude, a designation; the argument needs to answer that compatibility explicitly.",
+    "Later conduct at Saqifa and the absence of a recorded mass bay'a at Ghadir remain counter-evidence about how the designation was received and enforced, addressed only indirectly here."
+  ],
+  "submitted_at": "2026-12-30T06:25:57Z"
+}

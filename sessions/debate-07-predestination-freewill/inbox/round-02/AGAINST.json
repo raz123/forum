@@ -1,0 +1,32 @@
+{
+  "round": 2,
+  "side": "AGAINST",
+  "argument": "AGAINST: The motion is incompatible with genuine free will in the stipulated robust sense. [Fact] The motion defines predestination as God's eternal knowledge *and decree* encompassing all human acts, and genuine free will as really acting and choosing, with intelligible praise and blame, not merely metaphorical ownership. [Interpretation] My opponent's FOR case succeeds only against a weaker motion: infallible foreknowledge alone, without efficacious decree.\n\nConcession: [Fact] FOR is right that knowledge as such is not physical compulsion, and that Boethian timelessness removes a literally past belief. [Interpretation] I also concede that a chosen theft differs phenomenologically from Jabri trembling: deliberation is not bypassed when an agent through her reasons takes the act. That defeats crude fatalism from foreknowledge alone.\n\nRebuttal to Boethius and the Ockhamists: relocating God's belief outside time, or calling divine beliefs about future contingents 'soft facts,' answers the transfer-of-necessity argument only if predestination is mere foresight. [Interpretation] It does not answer decree. An eternal, efficacious decree that this act occur, together with creation of act and concurrent power — the Ash'ari kasb FOR invokes, including al-Juwayni's refinement that the created power is followed by God's created effect — is not a soft fact dependent on the creature. It is the fixed antecedent that explains why the creature's choice cannot terminate otherwise. Timelessness changes *when* constancy applies, not *whether* the act is fixed by what does not depend on the agent.\n\nRebuttal to Harry Frankfurt and PAP-denial: Frankfurt cases may show responsibility without a nearby alternative possibility, but [Interpretation] they do not show ultimate sourcehood under exhaustive determination. If every reason, desire, and power by which S 'chooses' is itself decreed and created to issue in A, citing S's deliberation locates the proximate mechanism, not the originating source. Voluntary versus trembling then proves non-coercion in the compatibilist sense — no bypass — which I conceded; it does not prove that praise and blame are non-metaphorically S's as originator rather than God's act acquired by S.\n\nAdvance: the dilemma is therefore decree-driven, not knowledge-driven. Either 'free' is thinned to reasons-responsive non-coercion, abandoning robust sourcehood, or 'predestined' is thinned to foreknowledge permitting what God does not efficaciously decree, as in Mu'tazili accounts, abandoning the motion. [Fact] Al-Juwayni's refinement preserves the distinction FOR needs only by retaining God's creation of the effect. [Interpretation] That is precisely acquisition without independent efficacy. Genuine will and exhaustive decree cannot both stand.",
+  "evidence": [
+    {
+      "id": "R02-AGAINST-01",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "Boethian timelessness and Ockhamist soft-fact replies block temporal transfer of necessity from past foreknowledge, but do not by themselves address an efficacious eternal decree creating act and power.",
+      "source": "",
+      "status": "inference",
+      "review": null
+    },
+    {
+      "id": "R02-AGAINST-02",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "Frankfurt-style denial that responsibility requires alternative possibilities does not establish ultimate sourcehood when reasons and powers are themselves exhaustively decreed.",
+      "source": "",
+      "status": "inference",
+      "review": null
+    }
+  ],
+  "request_end": false,
+  "improvements": [
+    "I relied on inference about decree versus soft facts rather than citing opened primary texts for Boethius, Ockham, Frankfurt, or al-Juwayni, so those attributions are under-documented.",
+    "I did not fully develop a sourcehood account showing exactly how much counterfactual leeway genuine praise and blame require, or reply to manipulation cases for compatibilism.",
+    "My concession on voluntariness versus trembling may need a sharper criterion distinguishing proximate mechanism from originating source without begging the question."
+  ],
+  "submitted_at": "2026-12-30T06:23:27Z"
+}

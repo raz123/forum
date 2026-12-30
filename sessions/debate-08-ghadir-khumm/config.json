@@ -1,0 +1,15 @@
+{
+  "motion": "The events of Ghadir Khumm establish political and religious succession rather than merely spiritual allegiance.",
+  "rounds": 3,
+  "rubric": "balanced",
+  "weights": {
+    "evidence": 0.4,
+    "logic": 0.3,
+    "rebuttal": 0.2,
+    "intellectual_honesty": 0.1
+  },
+  "scope": "Ghadir Khumm: Prophet's halt and sermon on return from Farewell Pilgrimage (10 AH), including hadith 'man kuntu mawlahu fa-hadha Aliyyun mawlahu' ('whoever I am mawla of, Ali is his mawla'). Establish: wording, context, audience, and immediate reception warrant designation of Ali as successor in political authority and religious guardianship, beyond spiritual allegiance/love. Debaters must represent Sunni and Shi'i scholarly readings accurately (meanings of mawla, context/contextual occasion, later Abd/disputes over designation vs caliphate process), distinguish hadith authenticity from interpretation of its import.",
+  "instructions": "300-450 words/round. Round2+ rebut opponent by name, concede valid points. Evidence max2/round status enum cited|hypothetical|inference|unsupported; cited only if URL opened this session and supports specific claim (primary texts/translations/academic sources preferred). improvements=array losses. request_end=true only round3.",
+  "created_at": "2026-12-30T06:25:15Z",
+  "config_hash": "bf4219526ff0908d5c9b27cc278f33502e9eb690c42c469ac1f1333de33962be"
+}

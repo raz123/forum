@@ -1,0 +1,71 @@
+{
+  "round": 2,
+  "submissions": [
+    {
+      "round": 2,
+      "side": "FOR",
+      "argument": "FACT: AGAINST rightly concedes the core saying is widely transmitted, including Jami‘ al-Tirmidhi 3713, and that authenticity does not settle import. INTERPRETATION: I also concede the three strongest AGAINST points in limited form — mawla is polysemous, the shortest wording lacks khalifa, imam, or ‘after me,’ and no Ghadir appointment was institutionally implemented at Saqifa. None, however, has the defeating force AGAINST claims.\n\nFirst, mawla polysemy. FACT: the word spans patron, ally, supporter, and master. INTERPRETATION: polysemy means context must disambiguate, not that every sense remains equally available. AGAINST invokes context, but then selects the Yemen occasion while discounting the sermon’s immediate verbal context. FACT: the declaration is preceded by assent to ‘Am I not awla over the believers than themselves?’ INTERPRETATION: awla, echoed from Qur’an 33:6, denotes superior claim and disposal-authority, not merely affection. When the Prophet then says, in effect, ‘whose mawla I am, Ali is his mawla,’ the transferred term most naturally carries that just-stated wilaya. AGAINST, following al-Baqillani, says the preamble does not grammatically convert mawla into appointment. That is valid against a claim of grammatical necessity, but succession need only be the best contextual reading, not the only syntactically possible one.\n\nSecond, the Yemen occasion. FACT: complaints about Ali’s discipline over spoils provide a plausible trigger. INTERPRETATION: a trigger explains why Ali was vindicated then; it does not cap the remedy at ‘love him.’ Indeed, complaints presupposed that Ali had exercised coercive authority in the Prophet’s name. A public halt, raised hand, universal ‘whoever,’ and prayer sorting people by friendship and enmity toward Ali do more than repair morale — they redefine due loyalty to Ali by reference to loyalty to Muhammad himself. Vindication and investiture are not mutually exclusive.\n\nThird, no explicit khalifa. INTERPRETATION: AGAINST assumes a seventh-century designation must use later constitutional vocabulary and specify procedure. That imports an anachronistic office. Religious guardianship and political command could be conferred by transferring the Prophet’s own mawla-relation without titling the successor. Absence of khalifa therefore weakens a narrowly juridical claim; it does not restore mere affection, especially after the awla premise.\n\nFourth, Saqifa. FACT: Abu Bakr’s selection, not implementation of Ghadir, settled leadership. INTERPRETATION: non-implementation proves contested reception, not original meaning. AGAINST treats absence of consensus as evidence the audience heard only vindication, but their own account admits a coherent Shi‘i explanation of deliberate bypass. A designation can be publicly heard, politically resisted, and later narrated differently.\n\nConclusion: I concede polysemy, missing title, and failed uptake. The cumulative cues — awla premise, transferred mawla, universal public staging, and loyalty-to-Ali equated with loyalty-to-Muhammad — still favor succession in religious guardianship and political authority over generic spiritual allegiance.",
+      "evidence": [
+        {
+          "id": "R02-FOR-01",
+          "round": 2,
+          "side": "FOR",
+          "claim": "The awla preamble invokes superior disposal-authority (cf. Q33:6), making transferred wilaya the contextually favored sense of mawla over mere affection.",
+          "source": "Sermon preamble and Qur'an 33:6 wording as discussed in FOR r1 and AGAINST r1",
+          "status": "inference",
+          "review": null
+        },
+        {
+          "id": "R02-FOR-02",
+          "round": 2,
+          "side": "FOR",
+          "claim": "No Ghadir appointment was implemented at Saqifa, which evidences contested reception rather than, by itself, the sermon's original meaning.",
+          "source": "AGAINST r1 account of Saqifa and Abu Bakr's selection",
+          "status": "inference",
+          "review": null
+        }
+      ],
+      "request_end": false,
+      "improvements": [
+        "FOR r1 leaned on the disputed Umar congratulation chain without enough grading caveats",
+        "FOR r1 asserted disproportionate staging rather than proving why vindication alone was insufficient",
+        "FOR r1 did not fully engage the Yemen-complaints occasion or explain why it is compatible with investiture",
+        "FOR r1 did not define political succession without relying on later khalifa terminology",
+        "FOR r1 underdeveloped the Saqifa institutional-uptake objection and Qur'an 5:67"
+      ],
+      "submitted_at": "2026-12-30T06:26:16Z"
+    },
+    {
+      "round": 2,
+      "side": "AGAINST",
+      "argument": "FOR's r1 case in fact concedes my starting point: [FACT] the core Ghadir saying is widely transmitted, but authenticity does not settle the import of mawla. [INTERPRETATION] I concede FOR is right that this was no trivial compliment, and that three cues make a merely private compliment untenable. I deny that any of them, singly or together, supplies political succession.\n\nFirst, the awla context. [FACT] In fuller sermon versions the Prophet asks, 'Am I not awla over the believers than themselves?' before saying, 'Whoever I am mawla of, Ali is his mawla.' [INTERPRETATION] FOR argues the sequence transfers that awla-authority to Ali. But awla there first secures assent to the Prophet's own already-accepted precedence, echoing Q 33:6. A rhetorical premise about Muhammad does not grammatically rewrite the following relational noun mawla into an appointment, still less into a constitutional office with precedence after Muhammad. If transferred political command was intended, the missing words remain conspicuous: after me, successor, ruler, obey him in government. FOR asks context to do the work explicit designation language normally does.\n\nSecond, staging. [FACT] A halt at a parting-point, sermon, raised hand, and prayer for friends and enemies show public importance. [INTERPRETATION] They do not show its specific content. Public vindication required a public setting precisely because complaints against Ali after Yemen were circulating; a private reassurance would not repair reputational harm. Nor is FOR's disproportion argument decisive: love is owed to believers generally, but Ali, on the Sunni occasion-report, was specifically resented, so specifically commanding loyalty to him is proportionate. Staging proves urgency, not investiture.\n\nThird, congratulation. I concede FOR handles this cautiously: Umar's 'You have become mawla of every believing man and woman' is reported, but with disputed chains. [INFERENCE] Even its wording repeats the same ambiguous mawla; congratulating an elevated standing is not congratulating accession to rule. Selective reception also cuts both ways: if contemporaries heard clear succession, Saqifa and Abu Bakr's selection require FOR to posit wholesale suppression, whereas a hearable vindication-and-allegiance declaration explains consultation without shared institutional uptake.\n\n[ADVANCE] Even granting FOR a strong guardianship sense, religious walaya still does not equal the motion's political succession: no bay'a to Ali as ruler, no procedure, no temporal command is stated at Ghadir. Ghadir establishes solemn allegiance and vindication; succession is imported, not established.",
+      "evidence": [
+        {
+          "id": "R02-AGAINST-01",
+          "round": 2,
+          "side": "AGAINST",
+          "claim": "The awla preamble in fuller Ghadir sermon versions asserts the Prophet's own precedence before the mawla declaration, but does not itself state transfer of political office after his death.",
+          "source": "Q 33:6 and fuller Ghadir sermon reports as discussed in FOR r1; inferential reading of sequence and grammar",
+          "status": "inference",
+          "review": null
+        },
+        {
+          "id": "R02-AGAINST-02",
+          "round": 2,
+          "side": "AGAINST",
+          "claim": "The Umar congratulation report, even if accepted, repeats the ambiguous term mawla and lacks explicit language of accession, succession, or obedience in government.",
+          "source": "Congratulation report cited by FOR r1 from Ahmad/Ibn Kathir with disputed chains; inferential reading of its wording",
+          "status": "inference",
+          "review": null
+        }
+      ],
+      "request_end": false,
+      "improvements": [
+        "Conceded that FOR's awla, staging, and timing cues make Ghadir momentous rather than a trivial compliment.",
+        "Addressed the congratulation report directly while noting its disputed chain and ambiguous mawla wording.",
+        "Distinguished even a strong religious walaya sense from political succession, bay'a, and procedure."
+      ],
+      "submitted_at": "2026-12-30T06:26:16Z"
+    }
+  ]
+}

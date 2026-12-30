@@ -1,0 +1,32 @@
+{
+  "round": 1,
+  "side": "AGAINST",
+  "argument": "Fact: The core saying — “For whomever I am his Mawla then ‘Ali is his Mawla” — is widely transmitted, including in Jami‘ al-Tirmidhi 3713, graded sahih there. Interpretation: authenticity of wording does not settle the import of mawla; a sound report can still be polysemous, and the motion needs the stronger sense — political succession — not merely loyalty.\n\nShi‘i readings deserve their strongest form. They understand mawla as walaya: authority, guardianship, and entitlement to obedience. They point to the awla preamble (“Am I not awla over the believers than themselves?”), to reports that companions congratulated Ali afterward, and to Qur’an 5:67. On that reading, Ghadir is a public investiture before the largest gathering. I answer that each clue is contestable, and none supplies the missing political vocabulary.\n\nFact: mawla spans master, patron, protector, ally, supporter, client, friend, and beloved; its root denotes proximity, not office. Interpretation: because the word can mean superior and dependent alike, context must disambiguate. The reported occasion favors vindication: Sunni narrative, notably Ibn Kathir, links the sermon to complaints against Ali after the Yemen expedition over discipline in distributing spoils. Muhammad reframes resentment as disloyalty to himself, declares Ali’s friends his friends and his enemies his enemies, and demands love, support, and non-hostility (muhabba/nusra) toward Ali. That is spiritual allegiance, not a transfer of command.\n\nFact: the shortest, best-attested wording contains no imam, khalifa, successor, amir, “after me,” or instruction to obey Ali specifically in government. Longer investiture language appears in some reports and poems of disputed attribution. Interpretation: absence alone is not proof, but it matters here because designation would normally specify office, precedence, and procedure. The awla preamble asserts Muhammad’s own authority; it does not grammatically convert the following mawla into a constitutional appointment, a connection al-Baqillani rejected.\n\nFact: after Muhammad’s death, leadership was settled through the Saqifa process and Abu Bakr’s selection, not through acknowledged implementation of a Ghadir appointment. Interpretation: Shi‘i theology explains this as deliberate ignoring or usurpation, which is internally coherent. But historically, contested consultation — with no recorded consensus that Ghadir had legally bound succession — fits better a declaration heard as vindication and allegiance than a clear investiture everyone understood and then betrayed. FOR must explain why a supposedly explicit designation produced no shared institutional uptake.\n\nConclusion: Ghadir establishes elevated loyalty to Ali — accept his friendship, oppose his enemies, honor his standing. It does not, without importing the authority-sense of a polysemous word and supplementing missing terms, establish political and religious succession.",
+  "evidence": [
+    {
+      "id": "R01-AGAINST-01",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "Tirmidhi 3713 transmits the core mawla saying with a sahih grading, showing authenticity does not by itself specify political succession.",
+      "source": "https://sunnah.com/tirmidhi:3713",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R01-AGAINST-02",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "Reference synthesis lists mawla's range (master to friend/supporter), the Sunni Yemen-grievance occasion reading, the Shi'i authority reading, and disagreement over immediate reception.",
+      "source": "https://en.wikipedia.org/wiki/Ghadir_Khumm",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "request_end": false,
+  "improvements": [
+    "Weakness: the awla preamble is underexplained; if mawla deliberately echoes awla, the purely relational reading narrows.",
+    "Weakness: congratulatory commissioning reports (e.g. Umar addressing Ali) and 5:67 linkage fit the Shi'i investiture reading and need fuller engagement.",
+    "Weakness: Saqifa reception is inferred from later narratives and assumes communal uptake reflects original intent; deliberate overriding remains historically possible."
+  ],
+  "submitted_at": "2026-12-30T06:25:48Z"
+}

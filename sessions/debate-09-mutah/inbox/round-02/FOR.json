@@ -1,0 +1,32 @@
+{
+  "round": 2,
+  "side": "FOR",
+  "argument": "[Concession — AGAINST's strongest points] AGAINST is right on three matters I will not evade. First, Sahih Muslim preserves multiple prohibition reports — ʿAli at Khaybar (1407a) and Rabiʿ ibn Sabra at the Conquest (1406j) — not one isolated report. Second, AGAINST correctly qualifies the claimed ijmaʿ as Sunni-school consensus, not all-Muslim unanimity, given Twelver dissent. Third, 4:21's 'firm covenant' (mīthāqan ghalīẓan) and 30:21's tranquility, love and mercy describe permanent marriage powerfully, and istamtaʿtum can, in isolation, denote marital enjoyment generally. I concede the permanent-nikāḥ reading of 4:24 is linguistically possible; FOR claims comparative fit, not impossibility.\n\n[Rebuttal — chronology and abrogation] Where AGAINST overreaches is converting plurality into settled final abrogation. AGAINST itself admits Muslim's heading — 'permitted, abrogated, permitted, abrogated, then forbidden until Resurrection' — is editorial arrangement, not Prophetic text. Its reports assign prohibition to different occasions: Khaybar, the Conquest, and, in other reports, Awtas after three nights. They cannot all be the single final repeal unless chronology is independently established, which AGAINST asserts rather than proves. [Fact] Jabir ibn ʿAbdullah reports: 'We contracted temporary marriage … during the lifetime of Allah's Messenger and during the time of Abu Bakr until ʿUmar forbade it in the case of ʿAmr b. Hurayth' (Muslim 1405d). Continuity under Abu Bakr is hard to square with a public, final Prophetic ban at Khaybar or Mecca, except by widespread ignorance — a heavier auxiliary claim than AGAINST acknowledges. Naskh of explicit Qur'anic permission requires a clearly posterior, unambiguous repealer; occasion-bound reports under an editorial heading do not meet that burden.\n\n[Rebuttal — 4:24 and permanence] [Fact] Q4:24 declares 'lawful to you are all beyond these, if you seek them with your property, desiring chastity, not unlawful intercourse,' then payment of ujūrahunna for istamtaʿtum. The ujūr language fits a compensated contract without forcing it. Against AGAINST's permanence argument: permanent marriage also ends — by ṭalāq or death — so ending alone does not remove covenantal character; Twelver law requires offer and acceptance, specified term and dower, eligibility, and ʿiddah after expiry. A fixed term is a stipulated mode of ending, not absence of contract. AGAINST must show the Qur'an requires indefinite intent in every valid nikāḥ; 4:24 does not state that.\n\n[Advance] The decisive distinction is authenticity versus finality. Even granting authentic prohibition reports, AGAINST has not proved the last Prophetic ruling, nor that ʿUmar's ban — which Jabir dates the practical end to — was Prophetic abrogation rather than caliphal policy. Sunni consensus after that ban explains later prohibition; it cannot retroactively create the missing chronology. On burden of proof, the permissibility default stands.",
+  "evidence": [
+    {
+      "id": "R02-FOR-01",
+      "round": 2,
+      "side": "FOR",
+      "claim": "Q4:24 uses istamta'tum and ujura-hunna after declaring lawful all beyond prohibited women sought with property in chastity, fitting a compensated contractual union.",
+      "source": "https://quran.com/an-nisa/24",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R02-FOR-02",
+      "round": 2,
+      "side": "FOR",
+      "claim": "Jabir ibn Abdullah reports temporary marriage was contracted in the Prophet's lifetime and Abu Bakr's time until Umar forbade it in Amr ibn Hurayth's case, undermining a prior public final Prophetic ban.",
+      "source": "https://sunnah.com/muslim:1405d",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "request_end": false,
+  "improvements": [
+    "AGAINST should prove the chronology of the Khaybar, Conquest, and Awtas prohibition reports rather than inferring finality from Muslim's editorial heading.",
+    "AGAINST should explain Jabir's report of practice continuing under Abu Bakr until Umar's intervention.",
+    "AGAINST should show Qur'anic text requiring indefinite intent for every valid nikah, beyond describing permanent marriage generally."
+  ],
+  "submitted_at": "2026-12-30T06:29:24Z"
+}

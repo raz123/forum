@@ -1,0 +1,33 @@
+{
+  "round": 3,
+  "side": "AGAINST",
+  "argument": "AGAINST, Round 3 closing: [interpretation] The motion is false in its stipulated robust senses: God's eternal knowledge and efficacious decree encompass all human acts, yet humans truly act with praise/blame intelligibly theirs, not metaphorically owned.\n\n[concession] FOR's Round 2 makes valid points I accept. [interpretation] Knowledge is not compulsion, Boethian timelessness removes a literally past belief, and uncreated sourcehood cannot be demanded of creatures. I also concede chosen theft differs from Jabri trembling because deliberation is not bypassed, and early Ash'ari denial of created efficacy risks metaphorical ownership. [rebuttal: FOR on sourcehood] Scope requires not uncreated existence but non-derivative origination of the act, as 'not merely metaphorical' implies. Mu'tazili creatures exist derivatively too, yet God does not create their disobedient act; here He creates act, reasons, and power.\n\n[rebuttal: FOR on Frankfurt] [interpretation] FOR's strongest reply separates responsibility from alternatives: an unused Frankfurt intervener leaves the agent responsible from her own reasons. [interpretation] That shows bypass-free action, not origination under exhaustive decree. Here the decree is efficacious, creating act, reasons, desire, and capacity to issue in that act. Locating the proximate mechanism in deliberation does not locate its originating source in S.\n\n[rebuttal: FOR on conditional ability] [interpretation] 'Had S's reasons differed, she would have acted otherwise' proves too little when reasons themselves are decreed. [interpretation] The counterfactual varies what predestination fixes; holding decree fixed, no leeway remains. Conditional ability is sensitivity within the decreed sequence, not robust authorship.\n\n[rebuttal: FOR on al-Juwayni and derived causation] [fact] FOR invokes later Ash'ari refinement: God's created effect is attributed to concurrent created power. [interpretation] Derived causation is causation only if the power does causal work. If God creates the effect at the power, efficacy (ta'thir) still belongs to God; S's power marks voluntariness without originating the act. 'Necessarily through deliberation' remains fixed antecedently by what S does not control.\n\n[interpretation] Hence the dilemma. Either 'free' is thinned to reasons-responsive non-coercion, abandoning robust sourcehood, or 'predestined' is thinned to foreknowledge without efficacious decree, as Mu'tazili and Qadari accounts require by denying God creates human disobedience. [interpretation] FOR shows terms can be redefined into compatibility, not that they are compatible as stipulated. Genuine will requires S, not only God through S, to source the act. Exhaustive decree denies that. Therefore predestination and genuine free will are incompatible.",
+  "evidence": [
+    {
+      "id": "R03-AGAINST-01",
+      "round": 3,
+      "side": "AGAINST",
+      "claim": "Al-Juwayni's refinement still retains God's creation of the effect attributed to concurrent created power, distinguishing voluntary movement from trembling by choice and capacity.",
+      "source": "",
+      "status": "inference",
+      "review": null
+    },
+    {
+      "id": "R03-AGAINST-02",
+      "round": 3,
+      "side": "AGAINST",
+      "claim": "Mu'tazili and Qadari thinkers secure robust agency by denying God creates human disobedience, thereby rejecting strong predestination as stipulated.",
+      "source": "",
+      "status": "inference",
+      "review": null
+    }
+  ],
+  "request_end": true,
+  "improvements": [
+    "Overall weakness: I sometimes asserted rather than demonstrated that robust praise and blame require non-derivative sourcehood, the premise FOR most directly contests.",
+    "Overall weakness: My treatment of Frankfurt cases focused on the unused-intervener disanalogy without fully addressing guidance-control accounts that may not need alternative possibilities.",
+    "Overall weakness: I treated al-Juwayni's created effect as occasionalism without engaging interpretations on which created power genuinely mediates divine creation.",
+    "Overall weakness: The thinning dilemma risks begging the question against compatibilist definitions that the scope's 'given careful definitions' clause arguably invites."
+  ],
+  "submitted_at": "2026-12-30T06:24:00Z"
+}

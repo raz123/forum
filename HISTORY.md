@@ -52,11 +52,38 @@ sides. **Result: AGAINST won 76.75 – 68.50, mutual ratification.**
 Full record: `sessions/debate-06-ai-code-review/` (state, config, inbox,
 evidence ledger, dashboard.html, transcript.md).
 
+## Debate 07 — Divine predestination and human free will
+
+Go engine, manual mode, three rounds, balanced rubric. Motion: "Divine
+predestination is compatible with genuine human free will." Evidence:
+FOR 2 `supports` (only cited entries, round 1), AGAINST 0 (all uncited —
+evidence score capped at 5 by engine rule); remaining entries
+`unreviewed`. Split ballots. **Result: FOR won 64.50 – 62.50, mutual
+ratification.** Record: `sessions/debate-07-predestination-freewill/`.
+
+## Debate 08 — Ghadir Khumm and succession
+
+Go engine, manual mode, three rounds, balanced rubric. Motion: "The
+events of Ghadir Khumm establish political and religious succession
+rather than merely spiritual allegiance." Evidence: 1 `supports` and 1
+`inconclusive` cited entry per side, rest `unreviewed`. Split ballots
+exactly offsetting. **Result: TIE 70.50 – 70.50; both sides ratified
+the tie.** Record: `sessions/debate-08-ghadir-khumm/`.
+
+## Debate 09 — Temporary marriage (mutʿah)
+
+Go engine, manual mode, three rounds, balanced rubric. Motion:
+"Temporary marriage (mutʿah) remains permissible under Islamic law."
+Evidence: 4 `supports` per side from fetched Qurʾān/hadith sources
+(2 `inconclusive` FOR entries); AGAINST cited nothing in round 3. Both
+ballots voted FOR. **Result: FOR won 76.00 – 72.50, mutual
+ratification.** Record: `sessions/debate-09-mutah/`.
+
 ## Note on the scores
 
 Debates 02–04 scores are reproduced exactly as reported by the prior
 Python system. They were produced under that system's rubric and review
 process; because no transcripts were preserved in this repository, the
 per-criterion breakdowns behind these totals are not available here.
-Debates 05 (in-repository run) and 06 were run with the Go engine; their
+Debates 05–09 were run with the Go engine in this repository; their
 full records, including per-criterion ballots, are in `sessions/`.

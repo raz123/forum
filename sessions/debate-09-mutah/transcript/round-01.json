@@ -1,0 +1,70 @@
+{
+  "round": 1,
+  "submissions": [
+    {
+      "round": 1,
+      "side": "FOR",
+      "argument": "[Fact — Sunni steelman] The prohibition case is serious: Sahih Muslim 1404–1407 collects reports that mut'ah was permitted then forbidden — at Khaybar, at the Conquest of Mecca, and after three nights at Awtas — under a heading declaring it finally forbidden until Resurrection. Sunni jurists add Umar's public ban after the Amr ibn Hurayth case, allegedly unobjected to, and claim ijma across the four schools.\n\n[Interpretation — FOR] That does not carry the burden of abrogating a Qur'anic permission. [Fact] Q4:24, after prohibiting married women 'except those your right hands possess,' declares lawful 'all others beyond these' if sought 'with your property, desiring chastity, not unlawful intercourse,' and commands: 'for whatever you enjoy (istamtaʿtum) of them, give them their due compensation (ujura-hunna) as an obligation.' [Interpretation] istamtaʿtum plus ujūr — payment/hire, not standard ṣaduq language — fits a compensated, contractual union distinct from permanent marriage. I concede ambiguity: istamtaʿtum can mean marital enjoyment generally. FOR is a comparative-fit claim, not linguistic impossibility for the rival reading.\n\n[Fact] Independent practice reports show early use and a contested end: Jabir ibn Abdullah says mut'ah was practiced in the Prophet's lifetime and Abu Bakr's caliphate 'until Umar forbade it in the case of Amr ibn Hurayth,' and that Umar forbade both tamattuʿ types with which they had acted with the Prophet (Muslim 1405). Salama ibn al-Akwa' reports permission 'for three nights in the year of Awtas, then he forbade it.'\n\n[Interpretation] This undermines certainty in a final Prophetic abrogation. A universal, final ban publicly operative would make Jabir's continued practice under Abu Bakr hard to explain except by ignorance. Reports of occasion-bound permissions/bans vary in timing (Khaybar, Mecca, Awtas). Abrogation (naskh) of explicit Qur'anic permission requires a clearly posterior, unambiguous repealer — not occasion-specific reports assembled by an editorial heading.\n\n[Fact — Twelver doctrine] Twelver Shi'ism holds mut'ah permitted by Qur'an and Sunna and never validly abrogated; Umar's ban is caliphal ijtihad/policy, not Prophetic nass. Its law requires specified dower and term and post-contract ʿiddah, differing from permanent marriage on maintenance/inheritance absent stipulation. [Interpretation] Claimed ijma cannot settle the issue against a school that never accepted Umar's ban, nor erase early variance such as Ibn Abbas's reported permissibility. Majority prohibition is historical fact; valid final abrogation of Q4:24 is the unproved step. Permissibility remains the stronger default.",
+      "evidence": [
+        {
+          "id": "R01-FOR-01",
+          "round": 1,
+          "side": "FOR",
+          "claim": "Q4:24 makes lawful women beyond the prohibited categories if sought with property for chastity, and commands giving ujura-hunna for what is enjoyed, using istamta'tum",
+          "source": "https://quran.com/an-nisa/24?translations=20",
+          "status": "cited",
+          "review": null
+        },
+        {
+          "id": "R01-FOR-02",
+          "round": 1,
+          "side": "FOR",
+          "claim": "Jabir reports mut'ah was practiced in the Prophet's lifetime and Abu Bakr's until Umar forbade it re Amr ibn Hurayth; Salama reports three nights at Awtas then prohibition",
+          "source": "https://en.tohed.com/hadith/muslim/1405",
+          "status": "cited",
+          "review": null
+        }
+      ],
+      "request_end": false,
+      "improvements": [
+        "Q4:24's istamta'tum is genuinely ambiguous and can cover permanent-marriage enjoyment; the comparative-fit argument needs classical tafsir and Arabic usage corpora, not assertion",
+        "The Awtas report ('three nights, then he forbade it') is the strongest counter-evidence and may satisfy a Sunni naskh standard even if timing reports vary",
+        "Dating variance does not itself disprove final prohibition; FOR should engage each prohibition report's isnad and occasion individually rather than collectively",
+        "Twelver acceptance relies on rejecting Sunni prohibition reports that Sunnis grade sound in Sahih Muslim; that intra-tradition hadith dispute was asserted more than demonstrated"
+      ],
+      "submitted_at": "2026-12-30T06:28:46Z"
+    },
+    {
+      "round": 1,
+      "side": "AGAINST",
+      "argument": "[Steelman — Twelver case] Temporary marriage is not casual sex under Twelver Shi'i law: it requires offer and acceptance, specified term and dower (mahr/ujur), an eligible woman, and waiting period after expiry; it differs from permanent nikah because expiry ends it without talaq and, in mainstream doctrine, without spousal inheritance. Its Qur'anic proof is 4:24 — 'as for those from whom you derive benefit (istamta'tum), give them their wages (ujurahunna) as an obligation' — read with 4:4 on dowries. Twelvers add that lifetime permissions were never validly abrogated, and 'Umar's later ban was caliphal policy, not Prophetic abrogation.\n\n[Case AGAINST] Two questions decide this: was the final ruling prohibition, and can a contract whose essence is expiry satisfy Qur'anic marriage? Sunni collections preserve reinforcing prohibitions: 'Ali reports the Prophet forbade mut'ah at Khaybar (Muslim 1407a); Rabi' ibn Sabra reports the same at the Conquest (1406j). Muslim's chapter heading — editorial, but reflecting his arrangement — summarizes: permitted, abrogated, permitted, abrogated, then forbidden until Resurrection. Plurality helps: temporary wartime/travel permissions explain earlier reports, while the latest prohibitions settle the law. Ibn 'Abbas's permissive view was answered by companions including 'Ali, and Sunni jurists treat it as uninformed or superseded.\n\n[Q4:24 and permanence] In 4:24, 'istamta'tum' sits after a catalogue of prohibited women: 'Lawful to you are all beyond these, if you seek them with wealth, chaste (muhsinin), not fornicating — give them their appointed dues.' That sequence most naturally covers permanent nikah, while 4:21 calls marriage a 'firm covenant (mithaqan ghalizan)' and 30:21 describes spouses for tranquility, love and mercy. Permanent marriage may end by talaq or death, but is not drafted to self-terminate; mut'ah removes that covenantal intent, mutual inheritance in normal doctrine, and open-ended companionship 'bil-ma'ruf' (4:19).\n\n[School doctrine] All four Sunni schools prohibit mut'ah, claiming consensus after the prohibitions became known. Qualification: that ijma' cannot mean all-Muslim unanimity, given Twelver dissent; it is a Sunni consensus claim. But the motion asks permissibility today, not universal agreement. Where the final prohibition stands authentic and unabrogated, practice cannot be re-authorized by re-reading 4:24 against the Sunnah's chronology. Temporary need may explain an early concession; it does not revive an abrogated one.",
+      "evidence": [
+        {
+          "id": "R01-AGAINST-01",
+          "round": 1,
+          "side": "AGAINST",
+          "claim": "Sahih Muslim 1406j reports a Prophetic prohibition of contracting temporary marriage at the Victory/Conquest, within a chapter framed as permitted then abrogated then finally forbidden until Resurrection.",
+          "source": "https://sunnah.com/muslim:1406j",
+          "status": "cited",
+          "review": null
+        },
+        {
+          "id": "R01-AGAINST-02",
+          "round": 1,
+          "side": "AGAINST",
+          "claim": "Q4:24 lists prohibited women, then permits seeking others in chaste lawful marriage 'muhsinin ghayr musafihin' and commands paying the women's prescribed dues (ujurahunna farida).",
+          "source": "https://quran.com/an-nisa/24",
+          "status": "cited",
+          "review": null
+        }
+      ],
+      "request_end": false,
+      "improvements": [
+        "Weakness: the Khaybar (7 AH) versus Conquest/Autas (8 AH) prohibition reports create a chronology problem — if mut'ah was already banned at Khaybar, later permissions and Ibn 'Abbas's view need a fuller harmonization than Sunni summaries usually give.",
+        "Weakness: the Sunni ijma claim is contested by Twelver doctrine and early dissent, so it proves Sunni school consensus, not universal Muslim consensus.",
+        "Weakness: Q4:21 'firm covenant' and 30:21 do not by themselves logically entail perpetuity — permanent nikah is dissoluble — so the AGAINST case depends on reading those verses together with the prohibition hadiths, not on them alone."
+      ],
+      "submitted_at": "2026-12-30T06:28:46Z"
+    }
+  ]
+}

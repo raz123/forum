@@ -1,0 +1,33 @@
+{
+  "round": 1,
+  "side": "FOR",
+  "argument": "[Fact — Sunni steelman] The prohibition case is serious: Sahih Muslim 1404–1407 collects reports that mut'ah was permitted then forbidden — at Khaybar, at the Conquest of Mecca, and after three nights at Awtas — under a heading declaring it finally forbidden until Resurrection. Sunni jurists add Umar's public ban after the Amr ibn Hurayth case, allegedly unobjected to, and claim ijma across the four schools.\n\n[Interpretation — FOR] That does not carry the burden of abrogating a Qur'anic permission. [Fact] Q4:24, after prohibiting married women 'except those your right hands possess,' declares lawful 'all others beyond these' if sought 'with your property, desiring chastity, not unlawful intercourse,' and commands: 'for whatever you enjoy (istamtaʿtum) of them, give them their due compensation (ujura-hunna) as an obligation.' [Interpretation] istamtaʿtum plus ujūr — payment/hire, not standard ṣaduq language — fits a compensated, contractual union distinct from permanent marriage. I concede ambiguity: istamtaʿtum can mean marital enjoyment generally. FOR is a comparative-fit claim, not linguistic impossibility for the rival reading.\n\n[Fact] Independent practice reports show early use and a contested end: Jabir ibn Abdullah says mut'ah was practiced in the Prophet's lifetime and Abu Bakr's caliphate 'until Umar forbade it in the case of Amr ibn Hurayth,' and that Umar forbade both tamattuʿ types with which they had acted with the Prophet (Muslim 1405). Salama ibn al-Akwa' reports permission 'for three nights in the year of Awtas, then he forbade it.'\n\n[Interpretation] This undermines certainty in a final Prophetic abrogation. A universal, final ban publicly operative would make Jabir's continued practice under Abu Bakr hard to explain except by ignorance. Reports of occasion-bound permissions/bans vary in timing (Khaybar, Mecca, Awtas). Abrogation (naskh) of explicit Qur'anic permission requires a clearly posterior, unambiguous repealer — not occasion-specific reports assembled by an editorial heading.\n\n[Fact — Twelver doctrine] Twelver Shi'ism holds mut'ah permitted by Qur'an and Sunna and never validly abrogated; Umar's ban is caliphal ijtihad/policy, not Prophetic nass. Its law requires specified dower and term and post-contract ʿiddah, differing from permanent marriage on maintenance/inheritance absent stipulation. [Interpretation] Claimed ijma cannot settle the issue against a school that never accepted Umar's ban, nor erase early variance such as Ibn Abbas's reported permissibility. Majority prohibition is historical fact; valid final abrogation of Q4:24 is the unproved step. Permissibility remains the stronger default.",
+  "evidence": [
+    {
+      "id": "R01-FOR-01",
+      "round": 1,
+      "side": "FOR",
+      "claim": "Q4:24 makes lawful women beyond the prohibited categories if sought with property for chastity, and commands giving ujura-hunna for what is enjoyed, using istamta'tum",
+      "source": "https://quran.com/an-nisa/24?translations=20",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R01-FOR-02",
+      "round": 1,
+      "side": "FOR",
+      "claim": "Jabir reports mut'ah was practiced in the Prophet's lifetime and Abu Bakr's until Umar forbade it re Amr ibn Hurayth; Salama reports three nights at Awtas then prohibition",
+      "source": "https://en.tohed.com/hadith/muslim/1405",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "request_end": false,
+  "improvements": [
+    "Q4:24's istamta'tum is genuinely ambiguous and can cover permanent-marriage enjoyment; the comparative-fit argument needs classical tafsir and Arabic usage corpora, not assertion",
+    "The Awtas report ('three nights, then he forbade it') is the strongest counter-evidence and may satisfy a Sunni naskh standard even if timing reports vary",
+    "Dating variance does not itself disprove final prohibition; FOR should engage each prohibition report's isnad and occasion individually rather than collectively",
+    "Twelver acceptance relies on rejecting Sunni prohibition reports that Sunnis grade sound in Sahih Muslim; that intra-tradition hadith dispute was asserted more than demonstrated"
+  ],
+  "submitted_at": "2026-12-30T06:28:46Z"
+}

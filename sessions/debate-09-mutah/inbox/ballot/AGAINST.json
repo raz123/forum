@@ -1,0 +1,19 @@
+{
+  "scores": {
+    "FOR": {
+      "evidence": 7,
+      "logic": 7,
+      "rebuttal": 8,
+      "intellectual_honesty": 9
+    },
+    "AGAINST": {
+      "evidence": 6,
+      "logic": 8,
+      "rebuttal": 8,
+      "intellectual_honesty": 9
+    }
+  },
+  "vote": "FOR",
+  "rationale": "Weighted totals (evidence 0.4, logic 0.3, rebuttal 0.2, honesty 0.1): FOR 7.4 (2.8+2.1+1.6+0.9) vs AGAINST 7.3 (2.4+2.4+1.6+0.9), so the vote follows the weighting. FOR is credited honestly for Q4:24 and the Jabir practice report: R01 and R03 evidence for both Q4:24's istamta'tum/ujura-hunna wording and Jabir's report of practice in the Prophet's and Abu Bakr's lifetimes until Umar's intervention are marked supports, and FOR rightly imposes a burden to prove dated, final abrogation rather than inferring it from Muslim's editorial heading or a Sunni-school ijma claim. FOR's R02 interpretive leaps (compensated contractual union; undermining a prior public ban) are only inconclusive on their pages, Q4:24 specifies no term, and istamta'tum is genuinely ambiguous, so FOR does not earn higher evidence/logic scores. AGAINST's first four evidence items all support: multiple Sahih Muslim prohibition reports (1406j at the Conquest; 1407c-e 'for ever' at Khaybar with Ali invoking the ban against Ibn Abbas) and Q4:24's sequence with no contract term — a strong logic case that plurality can form a sequence of prohibitions. But AGAINST's round 3 submitted no evidence at all (evidence: []), leaving its final-round chronology/finality rebuttal uncited at the decisive stage; that no-evidence round is penalized in the evidence score despite strong r1-r2 sourcing. Both sides steelman and concede substantively (editorial heading, ijma scope, ambiguity, Jabir complication, multiple prohibition reports), hence equal honesty 9 and rebuttal 8. On the balanced weighted rubric, FOR's verified Q4:24/Jabir evidence plus survivable abrogation-burden argument narrowly outweighs AGAINST's better logic once AGAINST r3's missing evidence is penalized.",
+  "submitted_at": "2026-12-30T06:30:21Z"
+}

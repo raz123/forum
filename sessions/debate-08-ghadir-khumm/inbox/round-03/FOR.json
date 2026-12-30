@@ -1,0 +1,32 @@
+{
+  "round": 3,
+  "side": "FOR",
+  "argument": "[CONCESSION] AGAINST's r2 case correctly insists that authenticity does not settle import, and I concede its strongest points in limited form: mawla is polysemous, the shortest wording lacks khalifa, imam, or 'after me,' Umar's congratulation has disputed chains, staging alone proves importance not content, and Saqifa shows Ghadir was not institutionally implemented. [INTERPRETATION] None of that makes mere spiritual allegiance the best explanation.\n\n[REBUTTAL] AGAINST's strongest objection, by name, is the awla objection: a rhetorical premise securing assent to Muhammad's precedence, echoing Qur'an 33:6, does not grammatically convert mawla into appointment, and conspicuously missing succession words must do that work. [FACT] The fuller sermon nevertheless asks, 'Am I not awla over the believers than themselves?' immediately before, 'Whoever I am mawla of, Ali is his mawla.' [INTERPRETATION] I do not claim grammatical necessity. Debate over a contextual utterance asks for the best explanation, not the only syntactically possible one. Awla denotes a superior claim over believers' own disposal; placing the transferred mawla declaration directly after assent to that claim, in place of a generic verb of love, most naturally carries the just-invoked guardianship into Ali's relation to every believer. AGAINST must posit that the audience heard the premise, then discarded its authority-sense at the very next clause.\n\n[REBUTTAL] On staging and Yemen, AGAINST is right that public vindication fits complaints after Yemen. [INTERPRETATION] A trigger does not cap the remedy. Complaints presupposed Ali had acted coercively in the Prophet's name; the remedy publicly redefined loyalty to Ali by reference to loyalty to Muhammad, for 'whoever,' with a raised hand and a sanctioning prayer sorting believers by befriending or opposing him. Vindication explains timing; it does not explain why vindication needed transfer of the Prophet's own mawla-relation rather than 'love Ali.'\n\n[REBUTTAL] Absence of bay'a, procedure, and temporal command repeats the missing-words objection in institutional form. [INTERPRETATION] Designation and implementation are distinct. Saqifa therefore proves contested, bypassed reception, not original meaning; AGAINST's own alternative requires hearers to ignore the awla sequence. Demanding later constitutional vocabulary or procedure is anachronistic: succession here would be conferred by transferring the Prophet's mawla relation, then politically resisted.\n\n[CLOSE] [INFERENCE] Cumulatively — awla premise, transferred mawla, universal public staging, Yemen trigger presupposing Ali's acting authority, and loyalty to Ali equated with loyalty to Muhammad — succession in religious guardianship and political authority best explains all evidence together. AGAINST explains each cue separately by deflating it; FOR explains their conjunction.",
+  "evidence": [
+    {
+      "id": "R03-FOR-01",
+      "round": 3,
+      "side": "FOR",
+      "claim": "Fuller Ghadir sermon versions place the question 'Am I not awla over the believers than themselves?' immediately before 'Whoever I am mawla of, Ali is his mawla,' linking the declaration to the authority sense of awla in Q33:6.",
+      "source": "Sermon versions and Q33:6 echo as quoted in the r1-r2 history in packet-FOR-r3.json",
+      "status": "inference",
+      "review": null
+    },
+    {
+      "id": "R03-FOR-02",
+      "round": 3,
+      "side": "FOR",
+      "claim": "The public halt, raised hand, universal 'whoever' wording, and prayer befriending Ali's friends and opposing his enemies exceed a private compliment and equate loyalty to Ali with loyalty to the Prophet.",
+      "source": "Ghadir event descriptions in the r1-r2 history in packet-FOR-r3.json",
+      "status": "inference",
+      "review": null
+    }
+  ],
+  "request_end": true,
+  "improvements": [
+    "FOR relied too heavily on cumulative context and should have anchored the awla-to-mawla transfer more rigorously in primary sermon texts and classical lexical analysis.",
+    "FOR conceded disputed transmission for Umar's congratulation without adequately separating which reception reports are probative and which are merely corroborative.",
+    "FOR addressed Saqifa as contested reception but should have engaged Sunni accounts of consultation and bay'a to Abu Bakr more directly, rather than treating non-implementation as simply bypass."
+  ],
+  "submitted_at": "2026-12-30T06:26:33Z"
+}
