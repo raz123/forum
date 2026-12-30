@@ -127,3 +127,47 @@ func TestHistoryPreserved(t *testing.T) {
 		t.Error("HISTORY.md no longer contains the token 77")
 	}
 }
+
+// TestHistoricalSessionsVerify loads every committed in-repo debate session
+// (05-10) under the current code: config hashes still verify, exactly two
+// historical ballots are present, and the stored verdict matches the golden
+// result (recomputed by verify). Pins 2-evaluator backward compatibility
+// alongside the opt-in neutral-evaluator path.
+func TestHistoricalSessionsVerify(t *testing.T) {
+	golden := map[string]struct {
+		winner string
+		forS   float64
+		agS    float64
+	}{
+		"debate-05-reason-moral-truths":     {"FOR", 71.4, 61.3},
+		"debate-06-ai-code-review":          {"AGAINST", 68.5, 76.75},
+		"debate-07-predestination-freewill": {"FOR", 64.5, 62.5},
+		"debate-08-ghadir-khumm":            {"TIE", 70.5, 70.5},
+		"debate-09-mutah":                   {"FOR", 76, 72.5},
+		"debate-10-ghadir-khumm-rematch":    {"AGAINST", 71, 76.25},
+	}
+	for dir, want := range golden {
+		path := filepath.Join("..", "sessions", dir)
+		s, err := debate.LoadSession(path)
+		if err != nil {
+			t.Errorf("%s: LoadSession: %v", dir, err)
+			continue
+		}
+		if s.Config.NeutralEvaluator {
+			t.Errorf("%s: historical session unexpectedly neutral-gated", dir)
+		}
+		if len(s.State.Ballots) != 2 {
+			t.Errorf("%s: %d ballots, want exactly 2 historical", dir, len(s.State.Ballots))
+		}
+		if s.State.Verdict == nil {
+			t.Errorf("%s: no verdict", dir)
+			continue
+		}
+		if s.State.Verdict.Winner != want.winner || s.State.Verdict.Scores.FOR != want.forS || s.State.Verdict.Scores.AGAINST != want.agS {
+			t.Errorf("%s: verdict %+v, want %s %.2f-%.2f", dir, s.State.Verdict, want.winner, want.forS, want.agS)
+		}
+		if probs, err := debate.VerifySession(path); err != nil || len(probs) > 0 {
+			t.Errorf("%s: VerifySession probs=%v err=%v", dir, probs, err)
+		}
+	}
+}
