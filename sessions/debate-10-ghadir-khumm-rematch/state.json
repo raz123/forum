@@ -1,0 +1,284 @@
+{
+  "debate_id": "debate-10-ghadir-khumm-rematch",
+  "phase": "completed",
+  "current_round": 5,
+  "config_hash": "73def34f985ace7cfe4f1f225caaf08fa08ffa0194c2bdba23f8b48f24bef3f4",
+  "model_config": {},
+  "audit": [
+    {
+      "event": "create",
+      "at": "2026-12-30T06:33:08Z",
+      "detail": "motion=\"The events of Ghadir Khumm establish political and religious succession rather than merely spiritual allegiance.\" rounds=5 rubric=balanced"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T06:34:04Z",
+      "detail": "round=01 side=FOR evidence=2"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T06:34:04Z",
+      "detail": "round=01 side=AGAINST evidence=2"
+    },
+    {
+      "event": "advance",
+      "at": "2026-12-30T06:34:04Z",
+      "detail": "round=01 phase=debating current_round=2"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T06:34:43Z",
+      "detail": "round=02 side=FOR evidence=2"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T06:34:43Z",
+      "detail": "round=02 side=AGAINST evidence=2"
+    },
+    {
+      "event": "advance",
+      "at": "2026-12-30T06:34:43Z",
+      "detail": "round=02 phase=debating current_round=3"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T06:35:22Z",
+      "detail": "round=03 side=FOR evidence=2"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T06:35:22Z",
+      "detail": "round=03 side=AGAINST evidence=2"
+    },
+    {
+      "event": "advance",
+      "at": "2026-12-30T06:35:22Z",
+      "detail": "round=03 phase=debating current_round=4"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T06:36:04Z",
+      "detail": "round=04 side=FOR evidence=2"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T06:36:04Z",
+      "detail": "round=04 side=AGAINST evidence=2"
+    },
+    {
+      "event": "advance",
+      "at": "2026-12-30T06:36:04Z",
+      "detail": "round=04 phase=debating current_round=5"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T06:36:46Z",
+      "detail": "round=05 side=FOR evidence=2"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T06:36:46Z",
+      "detail": "round=05 side=AGAINST evidence=2"
+    },
+    {
+      "event": "advance",
+      "at": "2026-12-30T06:36:46Z",
+      "detail": "round=05 phase=evidence_review current_round=5"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:37:11Z",
+      "detail": "id=R01-FOR-01 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:37:11Z",
+      "detail": "id=R01-FOR-02 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:37:11Z",
+      "detail": "id=R01-AGAINST-01 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:37:11Z",
+      "detail": "id=R01-AGAINST-02 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:37:11Z",
+      "detail": "id=R02-FOR-01 outcome=unreviewed"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:37:11Z",
+      "detail": "id=R02-FOR-02 outcome=unreviewed"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:37:11Z",
+      "detail": "id=R02-AGAINST-01 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:37:11Z",
+      "detail": "id=R02-AGAINST-02 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:37:11Z",
+      "detail": "id=R03-FOR-01 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:37:11Z",
+      "detail": "id=R03-FOR-02 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:37:11Z",
+      "detail": "id=R03-AGAINST-01 outcome=unreviewed"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:37:11Z",
+      "detail": "id=R03-AGAINST-02 outcome=unreviewed"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:37:11Z",
+      "detail": "id=R04-FOR-01 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:37:11Z",
+      "detail": "id=R04-FOR-02 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:37:11Z",
+      "detail": "id=R04-AGAINST-01 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:37:11Z",
+      "detail": "id=R04-AGAINST-02 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:37:11Z",
+      "detail": "id=R05-FOR-01 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:37:11Z",
+      "detail": "id=R05-FOR-02 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:37:11Z",
+      "detail": "id=R05-AGAINST-01 outcome=unreviewed"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:37:11Z",
+      "detail": "id=R05-AGAINST-02 outcome=unreviewed"
+    },
+    {
+      "event": "evidence_freeze",
+      "at": "2026-12-30T06:37:11Z",
+      "detail": "ledger frozen; phase=voting"
+    },
+    {
+      "event": "ballot",
+      "at": "2026-12-30T06:37:37Z",
+      "detail": "side=FOR vote=AGAINST"
+    },
+    {
+      "event": "ballot",
+      "at": "2026-12-30T06:37:37Z",
+      "detail": "side=AGAINST vote=AGAINST"
+    },
+    {
+      "event": "ratification",
+      "at": "2026-12-30T06:37:53Z",
+      "detail": "side=FOR accept=true status=\"\""
+    },
+    {
+      "event": "ratification",
+      "at": "2026-12-30T06:37:53Z",
+      "detail": "side=AGAINST accept=true status=\"mutual_agreement\""
+    }
+  ],
+  "ballots": {
+    "AGAINST": {
+      "scores": {
+        "FOR": {
+          "evidence": 8,
+          "logic": 7,
+          "rebuttal": 7,
+          "intellectual_honesty": 9
+        },
+        "AGAINST": {
+          "evidence": 7,
+          "logic": 8,
+          "rebuttal": 8,
+          "intellectual_honesty": 9
+        }
+      },
+      "vote": "AGAINST",
+      "rationale": "Weighted totals (evidence .4, logic .3, rebuttal .2, honesty .1): FOR 7.6, AGAINST 7.7, so vote AGAINST narrowly. Fair credit to FOR: strongest evidence overall (8 cited supports vs AGAINST 6 cited plus 4 unreviewed inferences), including Tirmidhi 3713 and Musnad Ahmad 950-952 corroborated/Sahih-by-corroboration transmission, the awla preface before the mawla transfer, twelve Rahba witnesses, and a genuinely cumulative wording-context-transmission-reception case with candid concessions (mawla polysemy, no 'khalifa'/'after me' in the core wording, split Saqifa reception). That refutes a casual-compliment reading. AGAINST nevertheless edges logic and rebuttal: the core conditional quantifies over persons in relation to Muhammad, not over times after his death, and substitutes mawla for awla, so post-Prophetic office/duration remains an inference rather than establishment; the Ahmad route cited by FOR also has Allah as subject of the awla preamble and glosses mawla as friend/supporter, and Nasai's Kubra 8089 Yemen/vindication sequence plus Q33:6's broader entitlement use give the allegiance reading a concrete alternative. Both sides were highly honest (9/9), conceding polysemy, transmission-vs-import, reception ambiguity, and their own gaps. FOR's cumulative case is the best explanation of solemn, authority-laden allegiance, but on the motion's burden to establish political and religious succession rather than spiritual allegiance, AGAINST's scope/subject-shift rebuttals leave that final temporal/office step underdetermined by a narrow margin.",
+      "submitted_at": "2026-12-30T06:37:24Z"
+    },
+    "FOR": {
+      "scores": {
+        "FOR": {
+          "evidence": 6.5,
+          "logic": 6,
+          "rebuttal": 6.5,
+          "intellectual_honesty": 9
+        },
+        "AGAINST": {
+          "evidence": 7,
+          "logic": 8,
+          "rebuttal": 7.5,
+          "intellectual_honesty": 8.5
+        }
+      },
+      "vote": "AGAINST",
+      "rationale": "Weighted totals (evidence .4/logic .3/rebuttal .2/honesty .1): FOR 6.60, AGAINST 7.55. Ledger counts favor FOR (8 reviewed supports vs 6) but motion relevance favors AGAINST: FOR's supports largely prove the core mawla wording and broad transmission, which AGAINST also accepts, and rely partly on Wikipedia and repeated Ahmad/Tirmidhi items; several key FOR inferences are among the 6 unreviewed/uncited items. AGAINST's fewer supports directly address meaning and occasion: Nasai Kubra 8089 links Buraydah's Yemen complaints to the awla question and 'ally' wording, Q33:6 uses awla for inheritance entitlement as well as prophetic precedence, and the short Sahih core contains no khalifa, 'after me,' duration, office, or succession procedure. Logically, FOR's awla co-text, caravan staging, and later Rahba/Ammar reception make a casual compliment implausible, but the awla-to-mawla transfer, the Allah-subject variant in Ahmad 950-952, and split Saqifa reception still require inferring post-Prophetic succession scope that the wording does not quantify. AGAINST honestly concedes the co-text's force and that Saqifa non-recognition could be disobedience, yet its narrower burden—no explicit office vocabulary and a plausible Yemen-vindication occasion—remains unanswered. Both sides are highly candid; FOR is marginally more concessionary.",
+      "submitted_at": "2026-12-30T06:37:37Z"
+    }
+  },
+  "ratifications": {
+    "AGAINST": {
+      "accept": true,
+      "explanation": "I accept because both ballots apply the stated weights transparently, credit FOR's cumulative case, and turn on the motion's burden, not ledger volume alone. The disputed evidence score is handled fairly overall: AGAINST's ballot awards FOR 8 versus its own 7, explicitly citing eight reviewed supports — Tirmidhi 3713, Ahmad 950-952, the awla preface, and twelve Rahba witnesses — against six cited supports plus four unreviewed inferences. The other ballot's 6.5 discount is explained by relevance, repetition, Wikipedia reliance, and uncited inferences, not ignored. Even raising that score to 8 leaves FOR at 7.2 versus AGAINST at 7.55 under its weights, so the verdict does not depend on that dispute. FOR decisively refutes a casual compliment, but both ballots fairly find the final succession step underdetermined: the core conditional relates persons to Muhammad, contains no khalifa, 'after me,' duration or office, and the Allah-subject gloss and Nasai Yemen explanations remain plausible. That narrow logic and rebuttal edge justifies AGAINST.",
+      "submitted_at": "2026-12-30T06:37:53Z"
+    },
+    "FOR": {
+      "accept": true,
+      "explanation": "Accept. Despite FOR's stronger cumulative evidence on one ballot (8 to 7, including Tirmidhi 3713, Ahmad corroboration, awla preface and Rahba witnesses) and honesty scores of 9, both evaluators award AGAINST logic 8, and that disputed score is defensible, not distortive. Both identify the same unanswered burden on the motion's wording, 'establishes succession rather than merely spiritual allegiance.' First, the subject-shift: the conditional moves from awla to mawla, and an Ahmad route makes Allah subject of the preamble and glosses mawla as friend/supporter, so legal entitlement does not transfer automatically. Second, the time objection: the core conditional quantifies over persons in relation to Muhammad, not over offices or durations after his death; no khalifa, 'after me,' or procedure appears. FOR persuasively refutes a casual compliment and proves solemn allegiance, but without bridging those shifts, succession remains inferred. The narrow arithmetic (71 to 76.25) fairly reflects that gap.",
+      "submitted_at": "2026-12-30T06:37:53Z"
+    }
+  },
+  "verdict": {
+    "scores": {
+      "FOR": 71,
+      "AGAINST": 76.25
+    },
+    "per_evaluator": {
+      "AGAINST": {
+        "AGAINST": 77,
+        "FOR": 76
+      },
+      "FOR": {
+        "AGAINST": 75.5,
+        "FOR": 66
+      }
+    },
+    "winner": "AGAINST"
+  },
+  "ratification_status": "mutual_agreement"
+}

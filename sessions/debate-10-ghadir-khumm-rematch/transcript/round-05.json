@@ -1,0 +1,68 @@
+{
+  "round": 5,
+  "submissions": [
+    {
+      "round": 5,
+      "side": "FOR",
+      "argument": "[Address to AGAINST] I rebut AGAINST's strongest r4 objections by name: the subject-shift objection, that in Musnad Ahmad 950-952 the awla question names Allah, not the Prophet, while the translator glosses mawla as 'friend and supporter,' and the persons-quantified-time-not objection, that 'whoever' does not grammatically quantify over times after the Prophet's death.\n\n[Concession] AGAINST is right on what remains valid. Fact: that Ahmad route does say, 'Isn't it Allah Who is closer to the believers?' Fact: the core sentence lacks khalifa, 'after me,' a succession procedure, and a technical definition of mawla. Interpretation: mawla is polysemous, Saqifa reception was split, and no single route should bear the whole case. I concede the Allah-subject variant weakens a Prophet-specific Q33:6 derivation from that route alone.\n\n[Rebuttal: subject shift] Interpretation: the objection breaks only that derivation, not the conditional itself. Shifting the subject of the awla question does not shift the subject of the operative clause, where the Prophet says in the first person, 'whoever I am mawla of, Ali is his mawla.' The awla question primes an authority relation; the mawla clause then predicates Ali's relation on the Prophet's own relation to each believer. Discourse anaphora, not the grammatical subject of the preamble alone, makes the transfer intelligible. Fact: the parenthetical 'friend and supporter' is the translator's gloss, not part of the Arabic utterance being interpreted. Interpretation: a translator's minimal gloss cannot settle the public force of a staged pronouncement, any more than AGAINST's lexical list can erase context.\n\n[Rebuttal: time not quantified] Interpretation: AGAINST rightly notes that 'whoever' quantifies over persons, not later times. But succession need not be read off that pronoun alone. Cumulatively: (1) wording — a conditional transfer of the Prophet's own mawla-status, plus friend/enemy and support/forsake language; (2) context — a halt at the last common junction before dispersal, late in the Prophet's life, after the Farewell Pilgrimage, with raised hand and assembled multitudes; (3) transmission — corroborated routes preserve the sequence independently of expanded congratulation reports; (4) reception — Ali later adjured witnesses at al-Rahba to testify to Ghadir, treating it as a public entitlement, not a private compliment. Interpretation: a living Prophet publicly attaching his own authority-relation to Ali, universally and shortly before death, most naturally announces durable guardianship. AGAINST's vindication-only reading explains resentment management, but not why maximal audience, universal scope, and future-facing friend/enemy prayer were required.\n\n[Conclusion] Interpretation: the succession case is cumulative, not deductive from awla alone. Wording confers, context promulgates, transmission corroborates, and reception invokes Ghadir as entitlement. That establishes political and religious succession, beyond merely spiritual allegiance.",
+      "evidence": [
+        {
+          "id": "R05-FOR-01",
+          "round": 5,
+          "side": "FOR",
+          "claim": "Musnad Ahmad 950-952, graded Sahih because of corroborating evidence, reports twelve Rahba witnesses to the sequence: 'Isn't it Allah Who is closer to the believers?' followed by 'if I am a person's mawla then Ali is also his mawla' and the friend/enemy prayer.",
+          "source": "https://sunnah.com/ahmad:950",
+          "status": "cited",
+          "review": null
+        },
+        {
+          "id": "R05-FOR-02",
+          "round": 5,
+          "side": "FOR",
+          "claim": "Jami' at-Tirmidhi 3713, graded Sahih by Darussalam, separately transmits in another collection the core conditional 'For whomever I am his Mawla then Ali is his Mawla.'",
+          "source": "https://sunnah.com/tirmidhi:3713",
+          "status": "cited",
+          "review": null
+        }
+      ],
+      "request_end": true,
+      "improvements": [
+        "The Allah-subject wording in Ahmad 950-952 weakens a Prophet-specific awla derivation from that route alone; variant routes need explicit separation rather than harmonisation.",
+        "No explicit 'after me', khalifa title, tenure, or succession procedure appears in the core wording, so duration remains an inference from cumulative context and reception, not a grammatical entailment.",
+        "Saqifa reception is genuinely split and cannot be presented as unified acknowledgement of a designation."
+      ],
+      "submitted_at": "2026-12-30T06:36:46Z"
+    },
+    {
+      "round": 5,
+      "side": "AGAINST",
+      "argument": "[Address to FOR] FOR argues in r4 that discourse anaphora bridges awla to mawla, that transmission breadth rebuts a minor greeting, and that split Saqifa reception plus Ali's and Ammar's later invocations show a designation heard but disobeyed. I answer that cumulative case, conceding its real gains.\n\n[Concession] FOR is right that awla and mawla occur in one rhetorical sequence, not isolated lexemes, and the co-text makes a casual compliment implausible. Fact: FOR rightly concedes the consequent substitutes mawla for awla, lacks 'after me' and any succession procedure, and geography alone proves neither promulgation nor vindication. I concede FOR's strongest point: Ali's Rahba testimony and Ammar ibn Yasir's citation at Siffin show some early hearers treated Ghadir as a political-legal claim, not private devotion.\n\n[Rebuttal: anaphora preserves the substitution] Interpretation: Assent to the Prophet's awla supplies a solemn antecedent, but anaphora does not erase the changed predicate. 'Whoever I am mawla of, Ali is mawla of' borrows authority from the premise while naming a different relation in the consequent; it does not say 'Ali is awla of you after me.' Discourse linkage explains why mawla is weighty without transferring the Prophet's governing precedence, still less a post-Prophetic office. Al-Baqillani's possible rejection, conceded by FOR, marks this gap: the bridge is inferential, not grammatical.\n\n[Rebuttal: breadth and later use] Fact: Many transmitters prove the formula was widely preserved; both sides concede transmission does not settle import. Interpretation: Ali testifying during his own caliphate and Ammar invoking walaya amid civil war are retrospective legitimacy claims after succession was contested. They show the sentence could be deployed politically; they cannot retroactively supply missing duration, office, or procedure. Saqifa's split reception fits disobedience, but also ambiguity and partisan re-reading. Non-compliance is possible, as conceded; possibility is not the best total explanation when the core text underdetermines office.\n\n[NEW deepening: persons quantified, time not] Interpretation: On total evidence the formula universalizes persons — every believer must befriend and support Ali — without quantifying over times after Muhammad's death. A solemn vindication after the Yemen complaints rationally requires maximal audience at dispersal and universal wording, without announcing tenure. Breadth of audience is not breadth of duration, and loyalty while the Prophet lives is not succession when he dies.\n\n[Conclusion] Interpretation: FOR secures corroborated, authority-laden allegiance and refutes 'minor greeting.' FOR does not secure the motion: no khalifa, no 'after me,' a mawla sense capable of friend/supporter, an awla-to-mawla substitution, and reception only later becoming a succession claim. Ghadir establishes vindication and heightened allegiance, not political and religious succession rather than spiritual allegiance.",
+      "evidence": [
+        {
+          "id": "R05-AGAINST-01",
+          "round": 5,
+          "side": "AGAINST",
+          "claim": "The core conditional universalizes persons in relation to Muhammad without specifying post-Prophetic duration, office, or succession procedure.",
+          "source": "Core wording and concessions reproduced in the packet (FOR r4; AGAINST r4)",
+          "status": "inference",
+          "review": null
+        },
+        {
+          "id": "R05-AGAINST-02",
+          "round": 5,
+          "side": "AGAINST",
+          "claim": "Ali's Rahba testimony and Ammar's Siffin citation show retrospective political deployment, not by themselves the sermon's original post-Prophetic scope.",
+          "source": "FOR r4 reception claims reproduced in the packet",
+          "status": "inference",
+          "review": null
+        }
+      ],
+      "request_end": true,
+      "improvements": [
+        "The allegiance-only case depends heavily on absence of an explicit post-Prophetic marker; a contemporary hearer could have inferred succession from solemn context without it being stated.",
+        "Ali's testimony and Ammar's invocation are answered by chronology and retrospectivity, not refuted outright; they remain the strongest reception evidence against this side."
+      ],
+      "submitted_at": "2026-12-30T06:36:46Z"
+    }
+  ]
+}

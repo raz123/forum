@@ -1,0 +1,32 @@
+{
+  "round": 2,
+  "side": "AGAINST",
+  "argument": "Rebuttal to FOR r1: FOR's awla-premise and staging argument. Fact: FOR rightly notes the halt at Ghadir Khumm, the raised hand, the awla question echoing Q33:6 before 'man kuntu mawlahu fa-Aliyyun mawlahu,' and the prayer for Ali's friends. Fact: FOR also rightly separates authenticity from import, and concedes mawla is polysemous. Interpretation: those concessions do not yield succession. Awla establishes the Prophet's precedence over believers in judgement and loyalty; it does not grammatically transfer a future office to Ali. Fact: Q33:6 itself also uses awla for blood relatives' greater entitlement, in an inheritance context, so awla denotes precedence/entitlement broadly, not exclusively ruling office. FOR moves from 'closer than their own selves' to 'political and religious guardian after him' — an inference, not a quotation. Fact: the widely cited short wording contains no 'successor after me,' khalifa, or imam, and no instruction to obey Ali in governance. Interpretation: staging proves emphasis, not constitutional content; solemnity cannot select one polysemous sense.\n\nConcession: I concede FOR's strongest points. The event was public, the prayer partisan in Ali's favour, and the awla preamble makes a merely casual compliment implausible. Ali was being invested with extraordinary trust and commanded loyalty. What I deny is that extraordinary trust equals designated succession to rule.\n\nAdvance: a Yemen-complaint narration places this very sequence — harshness from Ali in Yemen, Buraydah belittling him to the Prophet, the Prophet's face changing, then 'Am I not awla of the believers than their own selves?' and 'Whoever's ally I am, Ali is his ally' — in a vindication context, mawla rendered 'ally,' not 'successor.' Interpretation: that narrative explains why Ali's hand was raised and his support commanded, without importing office; I do not equate its occasion with Ghadir's, only note the same sequence can serve vindication. FOR answered the Yemen occasion by saying the remedy was universal; but a universal command to support a wronged lieutenant still fits reconciliation, and universality does not specify jurisdiction or succession procedure.\n\nInterpretation: on Saqifa-as-noncompliance, FOR's reading is possible, but the consultation and choice of Abu Bakr suggest hearers did not treat Ghadir as a self-executing appointment — otherwise those shared public acts are inexplicable. FOR's Abu Bakr-to-Umar point proves designation was intelligible, which cuts against FOR: when designation was meant, explicit testamentary language was available. At Ghadir, in the core wording, it is absent.\n\nConclusion [interpretation]: FOR establishes exalted, binding allegiance to Ali — love, support, non-hostility — exceeding private affection. It does not establish political and religious succession rather than spiritual allegiance.",
+  "evidence": [
+    {
+      "id": "R02-AGAINST-01",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "Nasai's Kubra 8089 narrates Buraydah experiencing harshness from Ali in Yemen, belittling him to the Prophet, the Prophet's face changing, asking 'Am I not closer/awla to the believers than their own selves?', then saying 'Whoever's ally I am, Ali is his ally.'",
+      "source": "https://hadithunlocked.com/nasai-kubra:8089",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R02-AGAINST-02",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "Q33:6 calls the Prophet awla (‘stronger affinity’) to believers than they to themselves, and in the same verse calls blood relatives awla, ‘more entitled,’ among believers — awla thus spans relational/legal entitlement, not only political rule.",
+      "source": "https://quran.com/al-ahzab/6",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "request_end": false,
+  "improvements": [
+    "My Yemen-context narration is one version and does not prove it was the sole occasion of the Ghadir declaration.",
+    "Saqifa reception is contested: non-recognition could reflect disobedience or competing interpretation, not absence of designation.",
+    "I rely on absence of explicit successor vocabulary in the short core wording; expanded accounts contain stronger installation language I have not refuted in detail."
+  ],
+  "submitted_at": "2026-12-30T06:34:43Z"
+}

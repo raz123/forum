@@ -1,0 +1,32 @@
+{
+  "round": 1,
+  "side": "AGAINST",
+  "argument": "Steelmanned Shi'i reading: At Ghadir Khumm, returning from the Farewell Pilgrimage, the Prophet halted the caravan, raised Ali's hand, prefaced 'man kuntu mawlahu fa-hadha Aliyyun mawlahu' (whoever I am mawla of, this Ali is his mawla) with the claim to have greater authority (awla) over believers than they have over themselves (cf. Q33:6), prayed for God's friendship to Ali's friends and enmity to his enemies, and — in expanded accounts — received congratulations and allegiance. Linked to Q5:67 ('deliver what was revealed to you') and Q5:3 (completion of religion), mawla arguably means master/guardian with binding authority, and Ali the designated successor thereafter. That is serious and textually grounded.\n\nI deny the motion because authenticity ≠ import. I concede the core sentence is widely transmitted in Sunni collections and graded hasan/sahih in some assessments. That establishes at most that the Prophet said it; it does not settle which sense of polysemous mawla — master, patron, ally, friend, helper, client — was activated, nor that succession was intended. Transmission and interpretation are different questions.\n\nFirst, context: Sunni exegesis places the declaration after complaints from Ali's Yemen expedition and resistance to his discipline. Its point was to repair Ali's standing and command loyalty to a beloved, favoured companion — like other virtue statements — not a constitutional appointment. The prayer to befriend Ali's friends and oppose his enemies fits reconciliation and allegiance.\n\nSecond, explicitness: the short, widely cited wording contains no 'successor after me,' 'khalifa,' or 'imam,' and no instruction to obey Ali in governance, taxation, prayer-leadership after the Prophet, or dispute-settlement. Succession language and formal bay'a appear in expanded, varying accounts — Q5:67/Q5:3 linkage, Umar's congratulation, tents and oaths are not uniform. A mass designation meant to prevent schism would be expected to use the vocabulary of rule, especially when ambiguity was foreseeable.\n\nThird, reception: had hearers understood a binding, unambiguous nass overriding consultation, the rapid Saqifa process and Ali's later participation in communal governance would need elaborate explanations of disobedience or dissimulation. More simply, contemporaries heard emphatic affirmation of Ali's rank and a call to support him, while leadership selection remained with communal processes. General allegiance is not designation.\n\nGhadir therefore proves Ali's exalted standing and obliges love, support and non-hostility. Without importing later doctrine into mawla and disputed reports, it does not establish political-religious succession rather than spiritual allegiance.",
+  "evidence": [
+    {
+      "id": "R01-AGAINST-01",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "The core hadith 'For whomever I am his Mawla then Ali is his Mawla' is transmitted in Jami' al-Tirmidhi 3713 and graded Sahih by Darussalam, without in that short text succession terminology — showing authenticity of wording does not by itself prove its import.",
+      "source": "https://sunnah.com/tirmidhi:3713",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R01-AGAINST-02",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "Sunni scholars often interpret Ghadir as affirming Ali's greatness/service and changing attitudes after the Yemen expedition, not necessarily designating him leader/successor, while Shi'i scholars read it as designation.",
+      "source": "https://islamqa.org/hanafi/mathabah/133716/the-story-of-khum-and-the-analysis-of-the-sixty-seventh-verse-of-al-maidah/",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "request_end": false,
+  "improvements": [
+    "I rely heavily on the absence of explicit succession vocabulary in the short Tirmidhi wording; expanded recensions with the awla preamble, congratulation and alleged bay'a need fuller isnad-by-isnad comparison than two evidence items allow.",
+    "My Saqifa reception argument is inferential: silence or non-objection is not dispositive, and Shi'i accounts of coercion, taqiyya or Companions misunderstanding would need direct engagement with primary reports.",
+    "I assert a Yemen-complaints context for the declaration; the sequencing and reliability of those reports versus a deliberate succession halt remains contested and should be sourced from early sira/hadith variants, not only secondary Sunni summaries."
+  ],
+  "submitted_at": "2026-12-30T06:34:04Z"
+}

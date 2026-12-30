@@ -1,0 +1,31 @@
+{
+  "round": 5,
+  "side": "AGAINST",
+  "argument": "[Address to FOR] FOR argues in r4 that discourse anaphora bridges awla to mawla, that transmission breadth rebuts a minor greeting, and that split Saqifa reception plus Ali's and Ammar's later invocations show a designation heard but disobeyed. I answer that cumulative case, conceding its real gains.\n\n[Concession] FOR is right that awla and mawla occur in one rhetorical sequence, not isolated lexemes, and the co-text makes a casual compliment implausible. Fact: FOR rightly concedes the consequent substitutes mawla for awla, lacks 'after me' and any succession procedure, and geography alone proves neither promulgation nor vindication. I concede FOR's strongest point: Ali's Rahba testimony and Ammar ibn Yasir's citation at Siffin show some early hearers treated Ghadir as a political-legal claim, not private devotion.\n\n[Rebuttal: anaphora preserves the substitution] Interpretation: Assent to the Prophet's awla supplies a solemn antecedent, but anaphora does not erase the changed predicate. 'Whoever I am mawla of, Ali is mawla of' borrows authority from the premise while naming a different relation in the consequent; it does not say 'Ali is awla of you after me.' Discourse linkage explains why mawla is weighty without transferring the Prophet's governing precedence, still less a post-Prophetic office. Al-Baqillani's possible rejection, conceded by FOR, marks this gap: the bridge is inferential, not grammatical.\n\n[Rebuttal: breadth and later use] Fact: Many transmitters prove the formula was widely preserved; both sides concede transmission does not settle import. Interpretation: Ali testifying during his own caliphate and Ammar invoking walaya amid civil war are retrospective legitimacy claims after succession was contested. They show the sentence could be deployed politically; they cannot retroactively supply missing duration, office, or procedure. Saqifa's split reception fits disobedience, but also ambiguity and partisan re-reading. Non-compliance is possible, as conceded; possibility is not the best total explanation when the core text underdetermines office.\n\n[NEW deepening: persons quantified, time not] Interpretation: On total evidence the formula universalizes persons — every believer must befriend and support Ali — without quantifying over times after Muhammad's death. A solemn vindication after the Yemen complaints rationally requires maximal audience at dispersal and universal wording, without announcing tenure. Breadth of audience is not breadth of duration, and loyalty while the Prophet lives is not succession when he dies.\n\n[Conclusion] Interpretation: FOR secures corroborated, authority-laden allegiance and refutes 'minor greeting.' FOR does not secure the motion: no khalifa, no 'after me,' a mawla sense capable of friend/supporter, an awla-to-mawla substitution, and reception only later becoming a succession claim. Ghadir establishes vindication and heightened allegiance, not political and religious succession rather than spiritual allegiance.",
+  "evidence": [
+    {
+      "id": "R05-AGAINST-01",
+      "round": 5,
+      "side": "AGAINST",
+      "claim": "The core conditional universalizes persons in relation to Muhammad without specifying post-Prophetic duration, office, or succession procedure.",
+      "source": "Core wording and concessions reproduced in the packet (FOR r4; AGAINST r4)",
+      "status": "inference",
+      "review": null
+    },
+    {
+      "id": "R05-AGAINST-02",
+      "round": 5,
+      "side": "AGAINST",
+      "claim": "Ali's Rahba testimony and Ammar's Siffin citation show retrospective political deployment, not by themselves the sermon's original post-Prophetic scope.",
+      "source": "FOR r4 reception claims reproduced in the packet",
+      "status": "inference",
+      "review": null
+    }
+  ],
+  "request_end": true,
+  "improvements": [
+    "The allegiance-only case depends heavily on absence of an explicit post-Prophetic marker; a contemporary hearer could have inferred succession from solemn context without it being stated.",
+    "Ali's testimony and Ammar's invocation are answered by chronology and retrospectivity, not refuted outright; they remain the strongest reception evidence against this side."
+  ],
+  "submitted_at": "2026-12-30T06:36:46Z"
+}

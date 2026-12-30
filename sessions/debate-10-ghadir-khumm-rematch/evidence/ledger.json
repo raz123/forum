@@ -1,0 +1,286 @@
+{
+  "entries": [
+    {
+      "id": "R01-FOR-01",
+      "round": 1,
+      "side": "FOR",
+      "claim": "Tirmidhi 3713 transmits 'For whomever I am his Mawla then Ali is his Mawla' with Darussalam grade Sahih for that chain",
+      "source": "https://sunnah.com/tirmidhi:3713",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://sunnah.com/tirmidhi:3713",
+        "note": "Sunnah.com Tirmidhi 3713 shows exact wording 'For whomever I am his Mawla then Ali is his Mawla' and Grade: Sahih (Darussalam).",
+        "reviewed_at": "2026-12-30T06:37:11Z"
+      }
+    },
+    {
+      "id": "R01-FOR-02",
+      "round": 1,
+      "side": "FOR",
+      "claim": "Ghadir page describes halt, taking Ali by hand, preceding awla question echoing Q33:6, mawla polysemy including master/guardian, Sunni friend/supporter and Shi'i leader/successor readings, and Umar's congratulation",
+      "source": "https://en.wikipedia.org/wiki/Ghadir_Khumm",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://en.wikipedia.org/wiki/Ghadir_Khumm",
+        "note": "Wikipedia Ghadir Khumm describes caravan halt before dispersal, taking Ali by hand, awla question as reference to Q33:6, mawla polysemy including master/guardian/trustee, Sunni friend/supporter vs Shi'i leader/successor readings, and Umar congratulating Ali.",
+        "reviewed_at": "2026-12-30T06:37:11Z"
+      }
+    },
+    {
+      "id": "R01-AGAINST-01",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "The core hadith 'For whomever I am his Mawla then Ali is his Mawla' is transmitted in Jami' al-Tirmidhi 3713 and graded Sahih by Darussalam, without in that short text succession terminology — showing authenticity of wording does not by itself prove its import.",
+      "source": "https://sunnah.com/tirmidhi:3713",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://sunnah.com/tirmidhi:3713",
+        "note": "Tirmidhi 3713 text is only the core mawla conditional, graded Sahih (Darussalam), with no succession terminology in that short text.",
+        "reviewed_at": "2026-12-30T06:37:11Z"
+      }
+    },
+    {
+      "id": "R01-AGAINST-02",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "Sunni scholars often interpret Ghadir as affirming Ali's greatness/service and changing attitudes after the Yemen expedition, not necessarily designating him leader/successor, while Shi'i scholars read it as designation.",
+      "source": "https://islamqa.org/hanafi/mathabah/133716/the-story-of-khum-and-the-analysis-of-the-sixty-seventh-verse-of-al-maidah/",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://islamqa.org/hanafi/mathabah/133716/the-story-of-khum-and-the-analysis-of-the-sixty-seventh-verse-of-al-maidah/",
+        "note": "IslamQA Mathabah article states Sunni scholars interpreted Ghadir as mentioning Ali's greatness/service and changing attitudes after Yemen, not necessarily designation as leader, while Shi'i claim is designation.",
+        "reviewed_at": "2026-12-30T06:37:11Z"
+      }
+    },
+    {
+      "id": "R02-FOR-01",
+      "round": 2,
+      "side": "FOR",
+      "claim": "The awla preamble and subsequent mawla transfer, if accepted as co-text, narrow mawla toward authority rather than mere affection.",
+      "source": "Opponent's steelman in packet: awla claim cf. Q33:6 preceding the mawla declaration",
+      "status": "inference",
+      "review": {
+        "outcome": "unreviewed",
+        "source": "no external source claimed; not independently verified",
+        "note": "",
+        "reviewed_at": "2026-12-30T06:37:11Z"
+      }
+    },
+    {
+      "id": "R02-FOR-02",
+      "round": 2,
+      "side": "FOR",
+      "claim": "A halt before dispersal at a caravan junction functions as promulgation to a dispersed audience, unlike a private reconciliation with Yemen complainants.",
+      "source": "Packet accounts of caravan halt at Ghadir Khumm on return from Farewell Pilgrimage",
+      "status": "inference",
+      "review": {
+        "outcome": "unreviewed",
+        "source": "no external source claimed; not independently verified",
+        "note": "",
+        "reviewed_at": "2026-12-30T06:37:11Z"
+      }
+    },
+    {
+      "id": "R02-AGAINST-01",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "Nasai's Kubra 8089 narrates Buraydah experiencing harshness from Ali in Yemen, belittling him to the Prophet, the Prophet's face changing, asking 'Am I not closer/awla to the believers than their own selves?', then saying 'Whoever's ally I am, Ali is his ally.'",
+      "source": "https://hadithunlocked.com/nasai-kubra:8089",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://hadithunlocked.com/nasai-kubra:8089",
+        "note": "Nasai Kubra 8089 narrates Buraydah experiencing harshness from Ali in Yemen, belittling Ali to Prophet, Prophet's face changing, 'Am I not closer/awla to believers than their own selves?' then 'Whoever's ally I am, Ali is his ally.'",
+        "reviewed_at": "2026-12-30T06:37:11Z"
+      }
+    },
+    {
+      "id": "R02-AGAINST-02",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "Q33:6 calls the Prophet awla (‘stronger affinity’) to believers than they to themselves, and in the same verse calls blood relatives awla, ‘more entitled,’ among believers — awla thus spans relational/legal entitlement, not only political rule.",
+      "source": "https://quran.com/al-ahzab/6",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://quran.com/al-ahzab/6",
+        "note": "Quran.com 33:6 renders Prophet as having 'stronger affinity' to believers than they to themselves and blood relatives as 'more entitled' (to inheritance) than other believers/immigrants in same verse.",
+        "reviewed_at": "2026-12-30T06:37:11Z"
+      }
+    },
+    {
+      "id": "R03-FOR-01",
+      "round": 3,
+      "side": "FOR",
+      "claim": "Musnad Ahmad 950-952 preserves the Ghadir mawla sentence via corroborating routes including twelve Rahba witnesses to the awla question, mawla declaration, and friend/enemy prayer, graded Sahih because of corroborating evidence.",
+      "source": "https://sunnah.com/ahmad:950",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://sunnah.com/ahmad:950",
+        "note": "Sunnah.com Ahmad 950-952 shows six witnesses around Sa'id plus six around Zayd (12) at al-Rahbah testifying to awla preamble (Arabic awla, rendered closer), mawla declaration and friend/enemy prayer; Grade: Sahih because of corroborating evidence (Darussalam), with similar corroborating reports.",
+        "reviewed_at": "2026-12-30T06:37:11Z"
+      }
+    },
+    {
+      "id": "R03-FOR-02",
+      "round": 3,
+      "side": "FOR",
+      "claim": "Grading of the mawla hadith is disputed: Ibn Taymiyyah reported scholars denying authenticity and absence from the Sahihayn, while al-Dhahabi called its isnads jayyid and al-Albani graded it sahih.",
+      "source": "https://islamqa.info/en/answers/26794",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://islamqa.info/en/answers/26794",
+        "note": "IslamQA.info 26794 reports dispute: Ibn Taymiyyah says hadith not in Sahih books and al-Bukhari/Ibrahim al-Harbi/group held it not sahih, al-Dhahabi called isnads jayyid, al-Albani classed it sahih.",
+        "reviewed_at": "2026-12-30T06:37:11Z"
+      }
+    },
+    {
+      "id": "R03-AGAINST-01",
+      "round": 3,
+      "side": "AGAINST",
+      "claim": "The preamble questions awla, but the noun actually transferred in the declaration is mawla, so equating the two requires a bridging inference.",
+      "source": "Qur'an 33:6 wording as discussed in the r3 packet history",
+      "status": "inference",
+      "review": {
+        "outcome": "unreviewed",
+        "source": "no external source claimed; not independently verified",
+        "note": "",
+        "reviewed_at": "2026-12-30T06:37:11Z"
+      }
+    },
+    {
+      "id": "R03-AGAINST-02",
+      "round": 3,
+      "side": "AGAINST",
+      "claim": "The short Ghadir wording contains no after-me, successor, or post-Prophetic duration marker, limiting textual warrant for succession scope.",
+      "source": "Core wording 'man kuntu mawlahu fa-hadha Aliyyun mawlahu' as transmitted in the packet",
+      "status": "inference",
+      "review": {
+        "outcome": "unreviewed",
+        "source": "no external source claimed; not independently verified",
+        "note": "",
+        "reviewed_at": "2026-12-30T06:37:11Z"
+      }
+    },
+    {
+      "id": "R04-FOR-01",
+      "round": 4,
+      "side": "FOR",
+      "claim": "Ghadir was transmitted by over a hundred companions and eighty-four tabi'un in Amini's Sunni-and-Shia list, most now counted among Sunnis, and Ali later publicly sought testimonies to it while Ammar cited it at Siffin.",
+      "source": "https://en.wikipedia.org/wiki/Ghadir_Khumm",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://en.wikipedia.org/wiki/Ghadir_Khumm",
+        "note": "Wikipedia states Amini listed over a hundred companions and eighty-four tabi'un, most now counted among Sunnis; Ali asked Muslims for testimonies during caliphate and Ammar ibn Yasir cited the hadith before Siffin in Ibn A'tham account.",
+        "reviewed_at": "2026-12-30T06:37:11Z"
+      }
+    },
+    {
+      "id": "R04-FOR-02",
+      "round": 4,
+      "side": "FOR",
+      "claim": "At Saqifa Ali was absent preparing Muhammad's burial, some Ansar said they would swear allegiance only to Ali, and Banu Hashim supporters gathered at Ali's house held him rightful successor, possibly referring to Ghadir.",
+      "source": "https://en.wikipedia.org/wiki/Saqifa",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://en.wikipedia.org/wiki/Saqifa",
+        "note": "Wikipedia Saqifa states Ali was preparing Muhammad's body/funeral and likely unaware, al-Nakha'i adds some Ansar said 'We will not swear allegiance to anyone but Ali', and al-Baladhuri reports Banu Hashim etc gathered at Ali's house holding him rightful successor possibly referring to Ghadir Khumm.",
+        "reviewed_at": "2026-12-30T06:37:11Z"
+      }
+    },
+    {
+      "id": "R04-AGAINST-01",
+      "round": 4,
+      "side": "AGAINST",
+      "claim": "Musnad Ahmad 950-952 on Sunnah.com renders the preamble as 'Isn't it Allah Who is closer to the believers?', frames the report as Ali adjuring witnesses at al-Rahbah, glosses mawla as 'friend and supporter', and grades it Sahih because of corroborating evidence.",
+      "source": "https://sunnah.com/ahmad:952",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://sunnah.com/ahmad:952",
+        "note": "Sunnah.com Ahmad 950-952 (952 redirects to combined page) renders preamble 'Isn't it Allah Who is closer to the believers?', frames Ali adjuring people at ar-Rahbah, parenthetically glosses mawla as 'friend and supporter', Grade Sahih because of corroborating evidence.",
+        "reviewed_at": "2026-12-30T06:37:11Z"
+      }
+    },
+    {
+      "id": "R04-AGAINST-02",
+      "round": 4,
+      "side": "AGAINST",
+      "claim": "Parallel translations of Q33:6 render its first limb as the Prophet being closer, more worthy, or having a greater claim than believers' selves, while its second limb makes blood relatives more entitled in inheritance, with no successor-office noun in either limb.",
+      "source": "https://corpus.quran.com/translation.jsp?chapter=33\u0026verse=6",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://corpus.quran.com/translation.jsp?chapter=33\u0026verse=6",
+        "note": "Corpus parallel translations render first limb as more worthy/closer/greater claim/more authority than believers' selves and second limb blood relatives more entitled/inheritance, with no successor-office noun in either limb.",
+        "reviewed_at": "2026-12-30T06:37:11Z"
+      }
+    },
+    {
+      "id": "R05-FOR-01",
+      "round": 5,
+      "side": "FOR",
+      "claim": "Musnad Ahmad 950-952, graded Sahih because of corroborating evidence, reports twelve Rahba witnesses to the sequence: 'Isn't it Allah Who is closer to the believers?' followed by 'if I am a person's mawla then Ali is also his mawla' and the friend/enemy prayer.",
+      "source": "https://sunnah.com/ahmad:950",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://sunnah.com/ahmad:950",
+        "note": "Ahmad 950-952 shows twelve Rahbah witnesses (six plus six), sequence 'Isn't it Allah Who is closer to the believers?' then 'if I am a person's mawla then Ali is also his mawla' and friend/enemy prayer; graded Sahih because of corroborating evidence.",
+        "reviewed_at": "2026-12-30T06:37:11Z"
+      }
+    },
+    {
+      "id": "R05-FOR-02",
+      "round": 5,
+      "side": "FOR",
+      "claim": "Jami' at-Tirmidhi 3713, graded Sahih by Darussalam, separately transmits in another collection the core conditional 'For whomever I am his Mawla then Ali is his Mawla.'",
+      "source": "https://sunnah.com/tirmidhi:3713",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://sunnah.com/tirmidhi:3713",
+        "note": "Tirmidhi 3713 separately transmits core conditional 'For whomever I am his Mawla then Ali is his Mawla' graded Sahih (Darussalam).",
+        "reviewed_at": "2026-12-30T06:37:11Z"
+      }
+    },
+    {
+      "id": "R05-AGAINST-01",
+      "round": 5,
+      "side": "AGAINST",
+      "claim": "The core conditional universalizes persons in relation to Muhammad without specifying post-Prophetic duration, office, or succession procedure.",
+      "source": "Core wording and concessions reproduced in the packet (FOR r4; AGAINST r4)",
+      "status": "inference",
+      "review": {
+        "outcome": "unreviewed",
+        "source": "no external source claimed; not independently verified",
+        "note": "",
+        "reviewed_at": "2026-12-30T06:37:11Z"
+      }
+    },
+    {
+      "id": "R05-AGAINST-02",
+      "round": 5,
+      "side": "AGAINST",
+      "claim": "Ali's Rahba testimony and Ammar's Siffin citation show retrospective political deployment, not by themselves the sermon's original post-Prophetic scope.",
+      "source": "FOR r4 reception claims reproduced in the packet",
+      "status": "inference",
+      "review": {
+        "outcome": "unreviewed",
+        "source": "no external source claimed; not independently verified",
+        "note": "",
+        "reviewed_at": "2026-12-30T06:37:11Z"
+      }
+    }
+  ],
+  "frozen": true,
+  "frozen_at": "2026-12-30T06:37:11Z"
+}

@@ -1,0 +1,33 @@
+{
+  "round": 1,
+  "side": "FOR",
+  "argument": "Fact: On the return from the Farewell Pilgrimage, Muhammad halted the caravan at Ghadir Khumm near al-Juhfa, raised Ali by the hand before a large congregation, and declared, 'Whoever I am his mawla, Ali is his mawla,' with some versions adding, 'O God, befriend who befriends Ali and oppose who opposes him.' Fact: This wording is widely transmitted in Sunni and Shi'i sources alike; its historicity is rarely contested, and Jami` at-Tirmidhi 3713 grades the core declaration Sahih. Interpretation: authenticity of transmission does not by itself settle import, and mawla is polysemous, covering master, patron, guardian, ally, friend, and supporter. The question is therefore contextual, not merely lexical.\n\nFair Sunni reading: Sunni scholars generally accept that the event and statement occurred but interpret mawla as close associate, supporter, or beloved friend. On this view Muhammad was vindicating Ali after complaints about his conduct and distribution of booty in Yemen, affirming his esteem; the succession question was left to communal consultation, as shown at Saqifa, and most Companions cannot plausibly have ignored a clear appointment. Some Sunni accounts also cite Abu Bakr's leadership of prayer near Muhammad's death as counter-indication.\n\nRebuttal and succession case: The immediate co-text resolves the polysemy. Before using mawla, Muhammad asked whether he was not awla of the believers than their own selves, echoing Qur'an 33:6, and only after affirmation transferred that term to Ali. Interpretation: awla bi-kum min anfusikum denotes precedence and authority to dispose of believers' affairs, not merely affection. If mawla meant only friend or supporter, the declaration would impose on every believer an obligation already owed to every Muslim, and would not require halting tens of thousands at a waterless junction before dispersal, raising a dais, preaching on the Qur'an and ahl al-bayt, taking Ali's hand, repeating the sentence, and praying for partisanship toward him. In some accounts Umar congratulated Ali as mawla of every believing man and woman. That reception fits investiture, not praise.\n\nThe alleged Yemen occasion does not defeat this: even if complaints prompted the moment, Muhammad's chosen remedy was a universal, public rule tied to his own mawla-status, not a private rebuke. Likewise Saqifa proves non-compliance or contested recognition, not absence of designation; Abu Bakr's nomination of Umar shows designation by a predecessor was intelligible. Conclusion [interpretation]: the staging, awla premise, and transfer of mawla make Ghadir Khumm a designation of Ali to Muhammad's political and religious guardianship after him, exceeding spiritual allegiance alone.",
+  "evidence": [
+    {
+      "id": "R01-FOR-01",
+      "round": 1,
+      "side": "FOR",
+      "claim": "Tirmidhi 3713 transmits 'For whomever I am his Mawla then Ali is his Mawla' with Darussalam grade Sahih for that chain",
+      "source": "https://sunnah.com/tirmidhi:3713",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R01-FOR-02",
+      "round": 1,
+      "side": "FOR",
+      "claim": "Ghadir page describes halt, taking Ali by hand, preceding awla question echoing Q33:6, mawla polysemy including master/guardian, Sunni friend/supporter and Shi'i leader/successor readings, and Umar's congratulation",
+      "source": "https://en.wikipedia.org/wiki/Ghadir_Khumm",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "request_end": false,
+  "improvements": [
+    "Mawla lexically permits friend/supporter, so the case depends heavily on treating the preceding awla question as determinative co-text, which Sunni theologians such as al-Baqillani reject.",
+    "The shortest canonical wording does not explicitly say successor, caliph, or imam after me; fuller investiture language varies by version and sectarian source.",
+    "Association with Q5:67 and Q5:3 is contested in dating and occasion, so I did not rest the argument on it.",
+    "Subsequent communal behaviour at Saqifa and Abu Bakr leading prayer are genuine counter-evidence about recognition, answered here only as non-compliance rather than disproof."
+  ],
+  "submitted_at": "2026-12-30T06:34:04Z"
+}

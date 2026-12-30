@@ -1,0 +1,32 @@
+{
+  "round": 3,
+  "side": "FOR",
+  "argument": "[Address to AGAINST] AGAINST argues awla proves precedence, not office; that Q33:6 also uses awla for inheritance entitlement; that the short wording lacks khalifa or succession procedure; and that a Yemen-vindication occasion explains the scene. I add a transmission layer AGAINST has not answered.\n\n[Concession] AGAINST is right that awla is not a technical noun for head of state, that Q33:6 extends awla-preference to blood relatives, that staging alone cannot specify a succession procedure, and that explicit testamentary vocabulary was intelligible in Muhammad's milieu. Fact: the core sentence lacks khalifa.\n\n[Rebuttal: which awla clause?] Fact: Q33:6 has two limbs — the Prophet is awla for believers than their own selves, and blood relatives are awla to one another in inheritance. Interpretation: the Ghadir preamble echoes the first limb, about the Prophet's authority over believers, not the inheritance limb AGAINST invokes. AGAINST shows awla can mean entitlement broadly; that does not erase the specific co-text actually used before mawla was transferred to Ali.\n\n[NEW deepening: transmission stratification] Fact: Musnad Ahmad 950-952 preserves the mawla sentence through corroborating routes, including Ali's Rahba adjuration in which twelve men — six around Sa'id ibn Wahb and six around Zayd ibn Yuthay' — testify they heard the Prophet at Ghadir say the awla question, then mawla, then the friend/enemy prayer; a parallel route runs via Abu al-Tufayl from Zayd ibn Arqam. Its grading is Sahih because of corroborating evidence, not isolated perfection. Fact: IslamQA records the grading dispute — Ibn Taymiyyah reported scholars denying authenticity and noted absence from the Sahihayn, while al-Dhahabi called the isnads jayyid and al-Albani graded it sahih.\n\nInterpretation: First, the awla-before-mawla sequence survives in a Sunni musnad route independent of Q5:67/Q5:3 expansion, so it is no late gloss. Second, corroboration secures the core sentence while additions remain variable. Third, authentication still does not settle import: a corroborated sentence could be read as vindication.\n\n[Rebuttal: vindication explains occasion, not transfer] Interpretation: AGAINST's Yemen narrative may explain why Ali needed defence, but defending a lieutenant required only that complainants befriend him. The formula instead predicates of every believer: whoever I am mawla of, Ali is his mawla — after the Prophet's awla was affirmed. That transfer, promulgated before dispersal, exceeds reconciling Buraydah's complaint.\n\nConclusion [interpretation]: AGAINST validly refutes a lexical shortcut from awla alone. It does not refute the combined case from corroborated sequence, first-limb awla co-text, and universal transfer formula. Ghadir establishes designation of Ali in the Prophet's political and religious guardianship, not merely spiritual affection.",
+  "evidence": [
+    {
+      "id": "R03-FOR-01",
+      "round": 3,
+      "side": "FOR",
+      "claim": "Musnad Ahmad 950-952 preserves the Ghadir mawla sentence via corroborating routes including twelve Rahba witnesses to the awla question, mawla declaration, and friend/enemy prayer, graded Sahih because of corroborating evidence.",
+      "source": "https://sunnah.com/ahmad:950",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R03-FOR-02",
+      "round": 3,
+      "side": "FOR",
+      "claim": "Grading of the mawla hadith is disputed: Ibn Taymiyyah reported scholars denying authenticity and absence from the Sahihayn, while al-Dhahabi called its isnads jayyid and al-Albani graded it sahih.",
+      "source": "https://islamqa.info/en/answers/26794",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "request_end": false,
+  "improvements": [
+    "The awla co-text and mass staging still cannot by themselves specify a succession procedure, term length, or institutional form, and the case depends on reading the relational transfer formula as authority-bearing in context.",
+    "Transmission is strong for the core sentence through corroborating routes, but grading is disputed, absence from Sahih al-Bukhari and Sahih Muslim remains a fair caution, and expanded sermon details and congratulation reports cannot be treated as uniformly secure.",
+    "Saqifa reception remains the hardest counter-evidence: whatever was intended at Ghadir, contemporaries plainly did not unanimously receive or obey it as a self-executing appointment, so intent must be argued from wording and staging rather than outcome."
+  ],
+  "submitted_at": "2026-12-30T06:35:22Z"
+}

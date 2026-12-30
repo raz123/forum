@@ -1,0 +1,19 @@
+{
+  "scores": {
+    "FOR": {
+      "evidence": 6.5,
+      "logic": 6,
+      "rebuttal": 6.5,
+      "intellectual_honesty": 9
+    },
+    "AGAINST": {
+      "evidence": 7,
+      "logic": 8,
+      "rebuttal": 7.5,
+      "intellectual_honesty": 8.5
+    }
+  },
+  "vote": "AGAINST",
+  "rationale": "Weighted totals (evidence .4/logic .3/rebuttal .2/honesty .1): FOR 6.60, AGAINST 7.55. Ledger counts favor FOR (8 reviewed supports vs 6) but motion relevance favors AGAINST: FOR's supports largely prove the core mawla wording and broad transmission, which AGAINST also accepts, and rely partly on Wikipedia and repeated Ahmad/Tirmidhi items; several key FOR inferences are among the 6 unreviewed/uncited items. AGAINST's fewer supports directly address meaning and occasion: Nasai Kubra 8089 links Buraydah's Yemen complaints to the awla question and 'ally' wording, Q33:6 uses awla for inheritance entitlement as well as prophetic precedence, and the short Sahih core contains no khalifa, 'after me,' duration, office, or succession procedure. Logically, FOR's awla co-text, caravan staging, and later Rahba/Ammar reception make a casual compliment implausible, but the awla-to-mawla transfer, the Allah-subject variant in Ahmad 950-952, and split Saqifa reception still require inferring post-Prophetic succession scope that the wording does not quantify. AGAINST honestly concedes the co-text's force and that Saqifa non-recognition could be disobedience, yet its narrower burden—no explicit office vocabulary and a plausible Yemen-vindication occasion—remains unanswered. Both sides are highly candid; FOR is marginally more concessionary.",
+  "submitted_at": "2026-12-30T06:37:37Z"
+}

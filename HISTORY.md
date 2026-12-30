@@ -79,11 +79,20 @@ Evidence: 4 `supports` per side from fetched Qurʾān/hadith sources
 ballots voted FOR. **Result: FOR won 76.00 – 72.50, mutual
 ratification.** Record: `sessions/debate-09-mutah/`.
 
+## Debate 10 — Ghadir Khumm rematch (five rounds)
+
+Fresh five-round rematch of debate 08 (which tied 70.50–70.50), Go engine,
+manual mode, balanced rubric, fresh agents. Evidence: FOR 8 `supports`,
+AGAINST 6 `supports` from fetched hadith/Qurʾān/academic sources (6 uncited
+entries `unreviewed`). Both ballots voted AGAINST. **Result: AGAINST won
+76.25 – 71.00, mutual ratification.** Record:
+`sessions/debate-10-ghadir-khumm-rematch/`.
+
 ## Note on the scores
 
 Debates 02–04 scores are reproduced exactly as reported by the prior
 Python system. They were produced under that system's rubric and review
 process; because no transcripts were preserved in this repository, the
 per-criterion breakdowns behind these totals are not available here.
-Debates 05–09 were run with the Go engine in this repository; their
+Debates 05–10 were run with the Go engine in this repository; their
 full records, including per-criterion ballots, are in `sessions/`.

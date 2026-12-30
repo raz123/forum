@@ -1,0 +1,32 @@
+{
+  "round": 3,
+  "side": "AGAINST",
+  "argument": "[Address to FOR] FOR argues in r2 that Q33:6's awla preamble disambiguates mawla as authority, that halting before dispersal was a promulgation mechanism, that khalifa is an unnecessary demand, and that Saqifa shows non-compliance rather than meaning. I rebut each in turn, while conceding FOR's strongest point.\n\n[Concession] FOR is right that the awla preamble makes a casual compliment implausible, and right to concede that transmission does not settle import, mawla is polysemous, and the expanded congratulation and oath reports cannot bear the whole case. I also concede that Saqifa non-compliance is logically possible. What remains disputed is what authority, of what kind and duration, the core wording transfers.\n\n[Rebuttal and NEW deepening: transfer scope] FOR's co-text argument commits a scope fallacy. Even granting that the Prophet is awla of believers than their own selves, the consequent does not repeat awla for Ali; it substitutes the different term mawla. [Interpretation] FOR must therefore supply two steps the text does not state: first, that mawla to Ali imports the Prophet's awla-status specifically, rather than patronage or alliance generally; second, that this status extends beyond the Prophet's lifetime into succession. That awla-questioned / mawla-transferred gap is an equivocation FOR must bridge, not assume. Authority-sense mawla during Muhammad's life would make Ali a privileged patron or deputy under a living Prophet — weighty allegiance, but not yet post-Prophetic office.\n\n[Rebuttal: dispersal] FOR treats the halt as purpose-built promulgation. [Fact] Ghadir Khumm stood near al-Juhfa, where the routes to Medina and other regions diverged; a caravan returning from Farewell Pilgrimage necessarily passed a last common junction. [Interpretation] Halting there is therefore consistent with both promulgation and with seizing the final opportunity to publicly vindicate Ali before dispersal. Geography weakens staging as uniquely constitutional evidence, and dispersal cuts the other way if the surviving core formula carries no post-Prophetic directive for dispersed hearers to obey.\n\n[Rebuttal: explicitness] I do not demand the later noun khalifa. I demand any marker of temporal succession — after me, after my death, obey him in my place — because the motion claims succession rather than allegiance. Absence of a job title is not the issue; absence of a future-tense, post-Prophetic scope is. [Interpretation] Strong relational language can intensify present loyalty without specifying constitutional continuity.\n\n[Rebuttal: reception] FOR rightly separates designation from obedience, but reception remains evidence of intended public meaning when hearers shared the staged event. Saqifa's consultation does not disprove designation; it lowers confidence that a binding appointment was publicly understood. [Conclusion] FOR establishes solemn, universal allegiance to Ali. It does not establish that mawla, even in an authority sense, meant political and religious succession after the Prophet.",
+  "evidence": [
+    {
+      "id": "R03-AGAINST-01",
+      "round": 3,
+      "side": "AGAINST",
+      "claim": "The preamble questions awla, but the noun actually transferred in the declaration is mawla, so equating the two requires a bridging inference.",
+      "source": "Qur'an 33:6 wording as discussed in the r3 packet history",
+      "status": "inference",
+      "review": null
+    },
+    {
+      "id": "R03-AGAINST-02",
+      "round": 3,
+      "side": "AGAINST",
+      "claim": "The short Ghadir wording contains no after-me, successor, or post-Prophetic duration marker, limiting textual warrant for succession scope.",
+      "source": "Core wording 'man kuntu mawlahu fa-hadha Aliyyun mawlahu' as transmitted in the packet",
+      "status": "inference",
+      "review": null
+    }
+  ],
+  "request_end": false,
+  "improvements": [
+    "I rely on inference-status linguistic scope analysis rather than newly opened cited sources for the awla/mawla and Ghadir wording points.",
+    "The geographical claim about al-Juhfa as a route junction needs a separately opened source in a later round to be cited directly.",
+    "My Saqifa reception argument lowers confidence in public understanding but cannot by itself disprove a designation that hearers disobeyed."
+  ],
+  "submitted_at": "2026-12-30T06:35:22Z"
+}

@@ -1,0 +1,19 @@
+{
+  "scores": {
+    "FOR": {
+      "evidence": 8,
+      "logic": 7,
+      "rebuttal": 7,
+      "intellectual_honesty": 9
+    },
+    "AGAINST": {
+      "evidence": 7,
+      "logic": 8,
+      "rebuttal": 8,
+      "intellectual_honesty": 9
+    }
+  },
+  "vote": "AGAINST",
+  "rationale": "Weighted totals (evidence .4, logic .3, rebuttal .2, honesty .1): FOR 7.6, AGAINST 7.7, so vote AGAINST narrowly. Fair credit to FOR: strongest evidence overall (8 cited supports vs AGAINST 6 cited plus 4 unreviewed inferences), including Tirmidhi 3713 and Musnad Ahmad 950-952 corroborated/Sahih-by-corroboration transmission, the awla preface before the mawla transfer, twelve Rahba witnesses, and a genuinely cumulative wording-context-transmission-reception case with candid concessions (mawla polysemy, no 'khalifa'/'after me' in the core wording, split Saqifa reception). That refutes a casual-compliment reading. AGAINST nevertheless edges logic and rebuttal: the core conditional quantifies over persons in relation to Muhammad, not over times after his death, and substitutes mawla for awla, so post-Prophetic office/duration remains an inference rather than establishment; the Ahmad route cited by FOR also has Allah as subject of the awla preamble and glosses mawla as friend/supporter, and Nasai's Kubra 8089 Yemen/vindication sequence plus Q33:6's broader entitlement use give the allegiance reading a concrete alternative. Both sides were highly honest (9/9), conceding polysemy, transmission-vs-import, reception ambiguity, and their own gaps. FOR's cumulative case is the best explanation of solemn, authority-laden allegiance, but on the motion's burden to establish political and religious succession rather than spiritual allegiance, AGAINST's scope/subject-shift rebuttals leave that final temporal/office step underdetermined by a narrow margin.",
+  "submitted_at": "2026-12-30T06:37:24Z"
+}

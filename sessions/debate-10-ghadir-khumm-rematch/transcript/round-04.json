@@ -1,0 +1,69 @@
+{
+  "round": 4,
+  "submissions": [
+    {
+      "round": 4,
+      "side": "FOR",
+      "argument": "[Address to AGAINST] AGAINST argues in r3 that awla-to-mawla is an equivocation, that dispersal geography weakens promulgation, that no post-Prophetic scope marker survives, and that Saqifa reception lowers confidence in designation. I answer the transfer and reception points, conceding what AGAINST validly establishes.\n\n[Concession] AGAINST is right that the consequent substitutes mawla for awla, that the core sentence lacks 'after me' or a succession procedure, that al-Baqillani could reject any awla-mawla connection, and that geography alone proves neither promulgation nor vindication. Fact: none of that makes the mawla sense in context arbitrary.\n\n[Rebuttal: transfer scope] Interpretation: AGAINST treats the terms as isolated lexemes, but the sequence is a rhetorical question and answer in one utterance: Muhammad secures assent that he is awla of believers than themselves, then predicates mawla of Ali for whoever stands in that relation to Muhammad. The bridge is discourse anaphora, not lexical identity. AGAINST's alternative — a privileged patron under a living Prophet — still must explain why a Yemen complaint required universalizing the predicate to every believer, at the last common junction, shortly before Muhammad's death. I concede this does not grammatically entail duration; it makes succession the best contextual reading, not a deduction from awla alone.\n\n[NEW deepening: reception and transmission] Fact: Amini lists over a hundred companions and eighty-four tabi'un transmitting Ghadir, most now counted among Sunnis, and Sunni and Shia accounts were sometimes used interchangeably. Fact: during his caliphate Ali asked Muslims to testify to Ghadir, and Ammar ibn Yasir cited the walaya hadith for Ali's legitimacy at Siffin — reception as a political-legal claim, not merely private devotion. Fact: at Saqifa Ali was absent at the burial rites, the meeting was rushed and exclusionary, some Ansar reportedly would pledge only to Ali, and Banu Hashim supporters gathered at Ali's house holding him rightful successor, possibly referring to Ghadir.\n\nInterpretation: AGAINST reads Saqifa consultation as representative reception. Fuller reception history is split: a narrow assembly excluding the alleged designee, contemporaneous pro-Ali protest, and Ali's later public invocation. That fits a designation heard but not obeyed at least as well as one never heard. Transmission breadth likewise rebuts 'minor greeting': the formula was preserved as a mass-transmitted investiture statement, with friend/enemy language functioning as an allegiance pledge.\n\n[Conclusion] Interpretation: AGAINST validly blocks a shortcut from awla alone to office. It does not block the cumulative case: affirmed awla premise, conditional mawla transfer, last-junction promulgation before dispersal, and reception treating Ghadir as a succession claim. That is political and religious succession, not merely spiritual allegiance.",
+      "evidence": [
+        {
+          "id": "R04-FOR-01",
+          "round": 4,
+          "side": "FOR",
+          "claim": "Ghadir was transmitted by over a hundred companions and eighty-four tabi'un in Amini's Sunni-and-Shia list, most now counted among Sunnis, and Ali later publicly sought testimonies to it while Ammar cited it at Siffin.",
+          "source": "https://en.wikipedia.org/wiki/Ghadir_Khumm",
+          "status": "cited",
+          "review": null
+        },
+        {
+          "id": "R04-FOR-02",
+          "round": 4,
+          "side": "FOR",
+          "claim": "At Saqifa Ali was absent preparing Muhammad's burial, some Ansar said they would swear allegiance only to Ali, and Banu Hashim supporters gathered at Ali's house held him rightful successor, possibly referring to Ghadir.",
+          "source": "https://en.wikipedia.org/wiki/Saqifa",
+          "status": "cited",
+          "review": null
+        }
+      ],
+      "request_end": false,
+      "improvements": [
+        "The core wording still lacks an explicit after-me marker, so temporal succession must be inferred from sequence, setting, and reception rather than quoted directly.",
+        "The al-Baqillani objection that awla and mawla are unconnected, and the Sunni Yemen-vindication reading, remain philologically possible.",
+        "Reception evidence is partisan and retrospective: Ali's own invocations prove his understanding, not unanimous companion understanding in 10 AH."
+      ],
+      "submitted_at": "2026-12-30T06:36:04Z"
+    },
+    {
+      "round": 4,
+      "side": "AGAINST",
+      "argument": "[Address to FOR] FOR argues in r3 that the first limb of Q33:6 supplies the relevant co-text, that Musnad Ahmad 950-952 secures the awla-before-mawla sequence independently of Q5:67/Q5:3 expansions, and that universal transfer exceeds a Yemen vindication. I answer that transmission layer directly, rather than repeating the lexical argument alone.\n\n[Concession] FOR is right that corroboration matters. Fact: Ahmad 950-952 is graded Sahih because of corroborating evidence, including twelve Rahba witnesses, despite the Ibn Taymiyyah versus al-Dhahabi/al-Albani grading dispute, so the core sequence cannot be dismissed as a late gloss dependent only on expanded congratulation or oath reports. FOR also rightly concedes that authentication does not settle import, that mawla is polysemous, that explicit khalifa is absent from the core sentence, and that awla is not a technical noun for head of state. I concede in turn that invoking Q33:6's inheritance limb alone does not erase its opening limb; the co-text actually used matters.\n\n[Rebuttal: subject shift in FOR's own route] Fact: In the Ahmad route FOR cites, the preamble is rendered, \"Isn't it Allah Who is closer to the believers?\" Allah, not the Prophet, is the subject of awla before mawla is predicated of Ali. Interpretation: FOR needs the Prophet's governing awla over believers to be transferred to Ali. A premise about God's closeness or claim does not supply that office, still less post-Prophetic succession. Variant wordings may differ, but FOR cannot rest a combined case on this corroborated route while ignoring its subject. Fact: the same route glosses mawla parenthetically as \"friend and supporter,\" showing that even this transmission does not lexically settle office.\n\n[NEW deepening: persons quantified, time not quantified] Interpretation: Even granting universal persons-scope in \"whoever I am mawla of,\" the formula quantifies over believers in relation to Muhammad; it does not quantify over times after his death. It specifies who must befriend or support Ali, not when that duty becomes succession, in what office, or with what constitutional powers. The friend/enemy prayer likewise enjoins reciprocal loyalty: befriend his friends, oppose his enemies, support his supporters. [Interpretation] A public vindication before dispersal would rationally use maximal audience and universal wording to stop complaints spreading, without thereby announcing tenure after the Prophet. Breadth of audience is not breadth of duration.\n\n[Conclusion] FOR secures a solemn, corroborated, authority-laden allegiance and refutes any reading of Ghadir as a casual compliment. [Interpretation] FOR still does not bridge the subject shift, the mawla-to-awla equivocation, or present loyalty to future political and religious succession. Ghadir establishes vindication and heightened allegiance to Ali, not designation of him to succeed the Prophet.",
+      "evidence": [
+        {
+          "id": "R04-AGAINST-01",
+          "round": 4,
+          "side": "AGAINST",
+          "claim": "Musnad Ahmad 950-952 on Sunnah.com renders the preamble as 'Isn't it Allah Who is closer to the believers?', frames the report as Ali adjuring witnesses at al-Rahbah, glosses mawla as 'friend and supporter', and grades it Sahih because of corroborating evidence.",
+          "source": "https://sunnah.com/ahmad:952",
+          "status": "cited",
+          "review": null
+        },
+        {
+          "id": "R04-AGAINST-02",
+          "round": 4,
+          "side": "AGAINST",
+          "claim": "Parallel translations of Q33:6 render its first limb as the Prophet being closer, more worthy, or having a greater claim than believers' selves, while its second limb makes blood relatives more entitled in inheritance, with no successor-office noun in either limb.",
+          "source": "https://corpus.quran.com/translation.jsp?chapter=33\u0026verse=6",
+          "status": "cited",
+          "review": null
+        }
+      ],
+      "request_end": false,
+      "improvements": [
+        "AGAINST initially treated Q33:6's inheritance limb as if it neutralised the opening limb, understating how relevant the actual co-text is.",
+        "AGAINST did not initially distinguish the subject of awla in the Ahmad 950-952 route, which FOR's transmission argument required answering.",
+        "Reliance on a translator's gloss of mawla as friend and supporter is limited evidence and cannot by itself settle seventh-century usage."
+      ],
+      "submitted_at": "2026-12-30T06:36:04Z"
+    }
+  ]
+}
