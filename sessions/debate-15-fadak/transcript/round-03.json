@@ -1,0 +1,92 @@
+{
+  "round": 3,
+  "submissions": [
+    {
+      "round": 3,
+      "side": "FOR",
+      "argument": "FOR (Twelver Shia, r3): I steelman the Sunni case at its strongest before answering it. Bukhari 6728 is genuinely adverse: Umar invokes the maxim and Q59 on fay', and Ali and al-Abbas are reported to affirm that the Prophet said prophets leave sadaqa, disputing only management. If Fadak simply remained unalienated fay' at the Prophet's death, Sunni usul would be right that the maxim governs it, and Fatima's demand, framed in Bukhari 3092 as a share of what the Prophet left, would fail. Twelver doctrine does not evade that conditional; it contests its premise from its own canon.\n\nAl-Kulayni's al-Kafi, Book of Fay', al-Anfal and al-Khums (4:130:9), states the Imami rule that the Imam — and exemplarily the Prophet — may, before the shares fall due, spend, give as gift, and grant from fay' as he wills. That is the legal mechanism al-Tusi in al-Tibyan and al-Tabrisi in Majma' al-bayan presuppose when they connect Q17:26, 'give the near relative his due,' to Fadak: Shia narrations report that after the verse descended the Prophet called Fatima and gifted Fadak to her and her children. A completed hiba inter vivos, on this reading, is not 'what he leaves' at death at all, so the maxim — even granted arguendo as authentically uttered — is inapposite to Fadak, whatever it does to residual Khaybar fay' revenues.\n\nI acknowledge the cost of this reading honestly. The gift occasion is preserved in Twelver tafsir and hadith transmission, flagged as such, not in Bukhari's chains; the khutba as al-Majlisi presents it in Bihar al-Anwar is a later compilation whose possession-and-witnesses argument (Ali and Umm Ayman) Sunni critics will call school-specific. But Bukhari's silence about Umm Ayman or a hiba does not disprove a prior alienation, and Umar's retention of Khaybar with Fadak as administered sadaqa proves administration, not that no portion had already been carved out. Nor does Ali's reported 'he said so' concede Fatima's case away: affirming a maxim about a prophet's estate is compatible with denying that this estate ever remained his to leave, and with disputing who may manage what remained. On Twelver evidence doctrine, a claimant in possession with witnesses is not displaced by a rival administrator's general rule. Abu Bakr's refusal therefore erred legally — applying an inheritance rule to property already given — whether or not one calls his cited hadith fabricated; the stronger, more defensible FOR claim is misapplication to a completed lifetime gift, grounded in al-Kafi's fay' rule and the Q17:26 gift reports, not mere rejection of the maxim's wording.",
+      "evidence": [
+        {
+          "id": "R03-FOR-01",
+          "round": 3,
+          "side": "FOR",
+          "claim": "WikiShia, citing al-Saduq's 'Uyun akhbar al-Rida and al-Tusi's al-Tibyan, reports Shia narrations that after Q17:26 the Prophet gifted Fadak to Fatima and her children.",
+          "source": "https://en.wikishia.net/view/Qur%27an_17:26",
+          "status": "cited",
+          "review": null
+        },
+        {
+          "id": "R03-FOR-02",
+          "round": 3,
+          "side": "FOR",
+          "claim": "Al-Kafi 4:130:9 states the Imam, exemplarily the Prophet, may give gifts and grants from fay' before the shares are distributed.",
+          "source": "https://thaqalayn.com/hadith/1/4/130/9",
+          "status": "cited",
+          "review": null
+        }
+      ],
+      "claim_responses": [
+        {
+          "evidence_id": "R02-AGAINST-01",
+          "verdict": "disputed",
+          "grounds": "Bukhari 3092's inheritance framing and Umar's retention of Khaybar/Fadak are accepted as the Sunni report's content, but disputed as disposing of Fadak: administration of residual fay' does not negate a prior completed lifetime gift of Fadak on the Twelver reading."
+        },
+        {
+          "evidence_id": "R02-AGAINST-02",
+          "verdict": "disputed",
+          "grounds": "Bukhari 6728 is the strongest adverse text and Ali/al-Abbas affirming the maxim is conceded; disputed as proof on Fadak, since affirming the maxim about what a prophet leaves does not concede Fadak was unalienated at death, and management remained disputed."
+        }
+      ],
+      "request_end": false,
+      "improvements": [
+        "Distinguished authenticity of the maxim from its application to already-alienated fay'; conceded Bukhari 6728 affirmation by Ali and al-Abbas and the school-specific transmission of the gift reports.",
+        "Grounded the r3 reply in two newly opened sources (Wikishia on Q17:26, citing al-Saduq and al-Tusi; Thaqalayn al-Kafi 4:130:9 for the discretionary fay' gift rule only, not by itself for Fadak's specific gift) rather than reusing r1-r2 sources, preserving budget for rounds 4-5."
+      ],
+      "submitted_at": "2026-12-30T07:50:49Z"
+    },
+    {
+      "round": 3,
+      "side": "AGAINST",
+      "argument": "AGAINST (Sunni): I first steelman the Twelver case from its own canon. Al-Kulayni's al-Kafi, Book of Fay', Anfal and Khums, and al-Mufid's al-Irshad present Fadak as fay' granted to Fatima in the Prophet's lifetime after Qur'an 17:26, her agents in possession, Ali and Umm Ayman testifying. If that completed gift inter vivos were proved, Abu Bakr's maxim, 'what we leave is charity,' would not dispose of it: what a prophet has already given is not what he leaves at death. Sunni jurists in Ibn Hajar's Fath al-Bari and Ibn Kathir's al-Bidaya need not deny that legal doctrine; they contest whether the gift and hearing occurred as al-Kafi reports.\n\nOn Sunni canon first: Sahih al-Bukhari 6725-6726, from Aisha, frames Fatima and al-Abbas seeking their mirath (inheritance share), specifically Fadak and Khaybar, and Abu Bakr answering with the maxim and his pledge to continue the Prophet's administration of that property. Sahih Muslim 1759 concurs. In these earliest non-Twelver hearing accounts the demand presented is inheritance, not enforcement of a prior deed, and Fadak remains administered as the Prophet administered it, the family taking maintenance, not proprietary disposal.\n\nAdverse to my side, I acknowledge Bukhari itself attests Fatima's anger and her refusal to speak to Abu Bakr until death (3714; 6725-6726). Sunni doctrine therefore cannot dismiss her protest. It reads it, with Ibn Kathir, as a sincere claim grounded in the fay' verses (Q59:7), met by Abu Bakr's binding ijtihad — legally sound in Sunni view, harsh in manner.\n\nTo the two items: R02-FOR-01 accurately cites al-Kafi, but citation is not probative weight. The Ali/Umm Ayman hearing, torn confirmation and expulsion are absent from Bukhari/Muslim, witness lists vary across Twelver reports (as FOR conceded), and in Sunni usul a solitary contested transmission does not overturn uniform Companion administration. R02-FOR-02's wording is undisputed, but its specification to Fadak is Twelver inference; the fay' verse governing Fadak, Q59:7, assigns gains collectively to God, Messenger, near relatives, orphans, poor and travellers — a trust pattern administered by the Prophet, not proof of sole private alienation.\n\nDistinctions: (a) gift versus inheritance — agreed in law, disputed in proof; (b) authenticity versus application — maintained on Bukhari/Muslim transmission and Companion practice, including Ali as caliph not restoring Fadak, read by Sunnis as acquiescence and by Twelvers as prudence; (c) ruling versus settlement — even on FOR's premise, refusal rested on a hadith Abu Bakr believed binding. A hermeneutical fork is not proof the maxim was fabricated in effect.",
+      "evidence": [
+        {
+          "id": "R03-AGAINST-01",
+          "round": 3,
+          "side": "AGAINST",
+          "claim": "Bukhari 6725-6726 frames Fatima and al-Abbas requesting their inheritance share, namely Fadak and Khaybar, and Abu Bakr answering with 'what we leave is charity' and continuing the Prophet's administration.",
+          "source": "https://sunnah.com/bukhari:6726",
+          "status": "cited",
+          "review": null
+        },
+        {
+          "id": "R03-AGAINST-02",
+          "round": 3,
+          "side": "AGAINST",
+          "claim": "Q59:7 assigns fay' gains to Allah, the Messenger, near relatives, orphans, the poor and needy travellers, as a collective trust category, not solely to one private holder.",
+          "source": "https://quran.com/59/7",
+          "status": "cited",
+          "review": null
+        }
+      ],
+      "claim_responses": [
+        {
+          "evidence_id": "R02-FOR-01",
+          "verdict": "disputed",
+          "grounds": "Citation to al-Kafi accurately reflects Twelver tradition, but probative weight disputed: the gift hearing, torn document and witness list do not appear in Bukhari/Muslim, witness lists vary, and Sunni usul does not let a solitary Twelver report overturn acted-on Companion administration without corroboration."
+        },
+        {
+          "evidence_id": "R02-FOR-02",
+          "verdict": "disputed",
+          "grounds": "Verse wording accepted, but its specification to a lifetime grant of Fadak is Twelver exegetical inference, not text. Q59:7 governs fay' collectively for Messenger, near relatives, orphans, poor and travellers, consistent with Prophet-administered trust, not sole private alienation proved by Q17:26 alone."
+        }
+      ],
+      "request_end": false,
+      "improvements": [
+        "FOR should supply isnad analysis for al-Kafi Fadak hearing reports rather than citation alone in later rounds.",
+        "Distinguish Abu Bakr's legal ijtihad from harshness of manner, which Sunni sources themselves lament.",
+        "Both sides should separate authenticity of the maxim from its scope with explicit usul criteria."
+      ],
+      "submitted_at": "2026-12-30T07:50:49Z"
+    }
+  ]
+}

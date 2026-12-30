@@ -1,0 +1,33 @@
+{
+  "scores": {
+    "FOR": {
+      "evidence": 5.5,
+      "logic": 7.5,
+      "rebuttal": 7.5,
+      "intellectual_honesty": 8.5
+    },
+    "AGAINST": {
+      "evidence": 7.5,
+      "logic": 8,
+      "rebuttal": 7.5,
+      "intellectual_honesty": 8
+    }
+  },
+  "vote": "AGAINST",
+  "rationale": "Weighted (re-scored on full :raw transcript after truncated-read correction): FOR 5.5*.4+7.5*.3+7.5*.2+8.5*.1=6.8; AGAINST 7.5*.4+8.0*.3+7.5*.2+8.0*.1=7.7. Both concede in full speeches that a proven lifetime gift escapes the maxim; decisive issue is proof of premise to a shared standard. AGAINST's 8/10 supported primary Bukhari/Muslim/Q17:26 texts (incl. Bukhari 6728 Ali/al-Abbas affirmation, R02-AGAINST-02) outweigh FOR's 6/11, whose exercise case rests on inconclusive WikiShia summaries and R05-FOR-01 al-Kafi 4:130:5 (majhul, Behbudi-excluded in r5), with R03-FOR-02/R05-FOR-02 proving capacity (r5 possession argument noted under logic/rebuttal, not evidence).",
+  "justifications": {
+    "AGAINST": {
+      "evidence": "8/10 supports on primary Sunni texts: R01-AGAINST-01/02 (Bukhari 4240, Muslim 1759), R02-AGAINST-01/02 (Bukhari 3092, 6728 with Ali/al-Abbas affirming maxim), R03-AGAINST-01, R04-AGAINST-01 (standalone Bukhari 6727), R04-AGAINST-02 (Q17:26 names no Fadak), R05-AGAINST-01. Downgraded for repetition of Bukhari framing and inconclusive R01-AGAINST-03 gloss and R03-AGAINST-02 collective-trust gloss on Q59:7.",
+      "intellectual_honesty": "High in full text: concedes conditional gift logic, Fatima's anger/boycott and sincerity (r1, r3, r5: sincerity != title), harshness of manner vs ruling (r3), Q59:6/al-Kafi capacity, and that silence cuts both ways (r4). Docked for inconclusive glosses R03-AGAINST-02 (collective trust not verbatim Q59:7) and R01-AGAINST-03 (3714 gloss), and r1 inference from Ali's reconciliation/no renewed claim.",
+      "logic": "Sound burden structure in full text: r1 separates gift/inheritance/administration; r4 capacity!=exercise and verse!=occasion, conceding Bukhari silence does not disprove a private gift ('silence cuts both ways'); FOR must prove prior completed hiba vs continuous administration. Slight circularity treating Bukhari framing as settlement, hence not higher.",
+      "rebuttal": "Steelmans Twelver conditional every round (r1-r5) and specifically disputes descriptively-true vs probatively-shared FOR items (WikiShia R01/R03/R04-FOR-01, al-Kafi R02-FOR-01, capacity R03-FOR-02), deploying Bukhari 6728. Capped because r5 closing does not directly answer FOR r5 possession-as-delivery and repeats 'contested isnads' after FOR itself conceded majhul/Behbudi."
+    },
+    "FOR": {
+      "evidence": "6/11 supports but narrow: R01-FOR-02 (Majlisi fame) and R03-FOR-02/R05-FOR-02 (al-Kafi 4:130:9 capacity) support only fame/capacity, R05-FOR-01 supports al-Kafi content while grading it majhul, and R01-FOR-01/R03-FOR-01/R04-FOR-01 (WikiShia) plus bundled R02-FOR-02/R04-FOR-02 are inconclusive; core completed-gift premise lacks non-majhul, primary corroboration.",
+      "intellectual_honesty": "Very high in full text: r1 concedes sermon also in Sunni Ibn Tayfur and Bukhari early/acted-on; r2 flags disputed sermon wording and variable witness lists; r4 flags WikiShia as secondary contested summary; r5 flags R05-FOR-01 majhul grading and Behbudi exclusion, accepts Bukhari 6727 and literal Q17:26. Fault: still presses motion on that contested premise.",
+      "logic": "Strong authenticity-vs-application distinction (r1-r5 full text): a proven inter vivos gift is not what a prophet 'leaves'; r5 adds possession-by-representatives as delivery answering capacity-vs-exercise, and r1 uncited Q27:16/Q19:5-6 inheritance verses are not credited as evidence. Downgraded because exercise still rests on majhul R05-FOR-01 (4:130:5) plus inconclusive WikiShia R01/R03/R04-FOR-01.",
+      "rebuttal": "Steelmans Bukhari 4240/Muslim 1759 (r2), concedes adverse Bukhari 6728 affirmation (r3-r4) with compatible reading (affirming maxim about estate-left != conceding Fadak unalienated), explains Ali's non-restoration as prudence (r2), and in r5 meets capacity-vs-exercise via agents' possession/delivery. Does not rehabilitate 4:130:5 isnad externally (Behbudi exclusion conceded)."
+    }
+  },
+  "submitted_at": "2026-12-30T07:53:41Z"
+}

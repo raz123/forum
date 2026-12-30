@@ -1,0 +1,44 @@
+{
+  "round": 4,
+  "side": "AGAINST",
+  "argument": "AGAINST (Sunni, r4): I steelman FOR at its sharpest penultimate form. Al-Kulayni's al-Kafi 4:130:9 gives the Imam, exemplarily the Prophet, legal capacity to gift and grant from fay' before shares are distributed; Twelver tafsir in al-Tusi's al-Tibyan and al-Tabrisi's Majma' al-bayan connects Q17:26 to a lifetime gift of Fadak to Fatima and her children. I concede the conditional FOR needs: if a completed hiba inter vivos is proved, it is not what a prophet 'leaves' at death, so 'we do not leave inheritance; what we leave is charity' would be inapposite to Fadak itself. The decisive dispute is therefore not that conditional, on which we now agree, but premise and proof.\n\nThree distinctions sharpen it. First, capacity is not exercise. Al-Kafi 4:130:9 states a general fay' rule — a prophet may grant before distribution — not, by itself, that he did grant this oasis to this recipient with delivery and possession. A general permission cannot carry the specific transaction; that must be proved by the Q17:26 occasion reports, whose isnads and corroboration Sunni usul, as in Ibn Hajar's Fath al-Bari, finds insufficient against contrary administration.\n\nSecond, verse is not occasion. Q17:26 itself commands, 'Give to close relatives their due, as well as the poor and needy travellers,' without naming Fadak, a gift, or a transfer. That specification comes from Twelver exegesis. Sunni tafsir, including Ibn Kathir on this verse, reads it as kinship maintenance within a broader trust. FOR's move from general due to completed alienation of a fay' asset is therefore inference, however sincerely held by Twelver scholars.\n\nThird, Bukhari's framing is adverse to a prior carve-out and must be faced by FOR, as I face the adverse Twelver reports. In Bukhari 6727, Aisha transmits the maxim standing alone; in the Fadak reports Abu Bakr pledges not to abandon the procedure he saw the Prophet follow in his lifetime concerning this property. That is evidence the Prophet himself administered Fadak as retained sadaqa, not as property already surrendered. I acknowledge Bukhari's silence about Umm Ayman does not logically disprove a private gift, and Fatima's estrangement shows the grievance was grave. But silence cuts both ways: a later Twelver khutba and tafsir occasion cannot, without independently probative transmission, displace acted-on Companion administration. Ali's reported affirmation of the maxim, disputing management, likewise fits retained fay' better than a completed gift. On proof, not on the agreed conditional, Abu Bakr's refusal stands.",
+  "evidence": [
+    {
+      "id": "R04-AGAINST-01",
+      "round": 4,
+      "side": "AGAINST",
+      "claim": "Bukhari 6727, from Aisha, transmits as a standalone Prophetic statement: 'Our (Apostles') property should not be inherited, and whatever we leave, is to be spent in charity.'",
+      "source": "https://sunnah.com/bukhari:6727",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R04-AGAINST-02",
+      "round": 4,
+      "side": "AGAINST",
+      "claim": "Q17:26 reads 'Give to close relatives their due, as well as the poor and needy travellers' — it names no Fadak, gift, or transfer, so specification to a Fadak grant is exegetical inference.",
+      "source": "https://quran.com/17/26",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "claim_responses": [
+    {
+      "evidence_id": "R03-FOR-01",
+      "verdict": "disputed",
+      "grounds": "Accepted only descriptively: WikiShia does report Twelver narrations via al-Saduq and al-Tusi. Disputed as historical proof: a secondary report of a tafsir occasion, without isnad corroboration in Sunni canon, does not prove a completed lifetime hiba against Bukhari's administration framing."
+    },
+    {
+      "evidence_id": "R03-FOR-02",
+      "verdict": "disputed",
+      "grounds": "Accepted as a general al-Kafi rule that the Imam may grant from fay' before distribution; disputed as proof Fadak was so granted. Capacity to give is not evidence of exercise, delivery, or possession for this specific asset."
+    }
+  ],
+  "request_end": false,
+  "improvements": [
+    "FOR should supply isnad-by-isnad analysis of the Q17:26 gift occasion, not WikiShia citation alone, in the final round.",
+    "Both sides should state explicitly which standard of proof governs a lifetime hiba versus acted-on administration.",
+    "FOR should address why later Companion administration by Ali aligns with retained fay' if Fadak had been fully alienated."
+  ],
+  "submitted_at": "2026-12-30T07:51:29Z"
+}

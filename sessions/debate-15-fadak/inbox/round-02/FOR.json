@@ -1,0 +1,48 @@
+{
+  "round": 2,
+  "side": "FOR",
+  "argument": "FOR (Twelver Shia, Imami doctrine): The strongest Sunni form must be conceded first. In Sahih al-Bukhari 4240 and Sahih Muslim 1759, Abu Bakr refuses Fatima by citing, 'We prophets do not leave inheritance; what we leave is charity,' and pledges not to depart from the Prophet's administration of that property. If Fadak were simply undivided estate at the Prophet's death, that rule, acted on by Companions, would dispose of the claim. Twelver jurists do not deny that legal consequence; they deny the premise.\n\nAl-Kulayni's al-Kafi (Book of Fay', Anfal and Khums) and al-Mufid's al-Muqni'a/al-Irshad present Fadak as fay'/anfal (Q59:6-7, Q8:41), property the Prophet could alienate in his lifetime, granted to Fatima after Q17:26, 'give the near relative his due.' Al-Tabrisi's Majma' al-bayan and al-Tusi's al-Tibyan are cited in this tradition for that grant, and the Fadakiyya sermon preserved via al-Tabrisi's al-Ihtijaj and al-Majlisi's Bihar al-Anwar — exact wording and transmission disputed, and flagged as such — argues from Qur'anic inheritance verses (e.g. Q27:16, Q19:5-6) against Abu Bakr's maxim. A completed gift inter vivos is not 'what he left' at death, so even a sound hadith would be inapplicable. Possession strengthens this: Fatima's agents worked Fadak until confiscation, and she adduced witnesses — Ali and Umm Ayman in al-Kafi's report, though other lists vary (adding Hasan/Husayn, or a freedman), so the witness list is a variable element, not undisputed.\n\nAgainst our side I acknowledge two adverse Sunni texts. Bukhari/Muslim frame the request as inheritance, not gift, and Ali, as caliph, did not restore Fadak. The Twelver reading, found in Ibn Abi al-Hadid's Sharh Nahj al-Balagha quoting Ali's letter to Uthman ibn Hunayf — 'Fadak was our only property... God is the best judge' — and al-Kafi's explanation, is prudential restraint and leaving the wrong to divine judgment, not ratification of Abu Bakr's ruling; a caliph facing fracture is not a court conceding title. Sunni doctrine in Ibn Kathir's al-Bidaya and Ibn Hajar's Fath al-Bari instead treats Companion practice as confirmation. That is a genuine hermeneutical fork: Twelver usul gives the Qur'an and the Ahl al-Bayt's contemporaneous protest priority over a solitary report invoked by the interested party, whom Shia scholars note was its sole transmitter at the hearing. The torn confirmation document after witnesses, reported in al-Kafi, then fits error compounded by politics, not a neutral application of Prophetic law. Fatima's anger, attested in Bukhari 3714, thus corroborates grievance, while the lifetime-gift reports remove Fadak from the hadith's scope.",
+  "evidence": [
+    {
+      "id": "R02-FOR-01",
+      "round": 2,
+      "side": "FOR",
+      "claim": "Al-Kafi, Fay'/Anfal chapter: after 'Give the relatives their rights,' the Prophet gave possession of Fadak to Fatima, her representatives lived there in his lifetime, and Abu Bakr expelled them despite Ali and Umm Ayman testifying for her.",
+      "source": "http://gadir.free.fr/eng/books/Kafi/html/eng/books/hadith/al-kafi/part4/part4-ch130.htm",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R02-FOR-02",
+      "round": 2,
+      "side": "FOR",
+      "claim": "Qur'an 17:26 commands: 'Give to close relatives their due, as well as the poor and needy travellers,' the verse Twelver exegesis links to the grant of Fadak to Fatima.",
+      "source": "https://quran.com/17/26",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "claim_responses": [
+    {
+      "evidence_id": "R01-AGAINST-01",
+      "verdict": "disputed",
+      "grounds": "Accepted that Bukhari 4240 frames the request as inheritance and cites the charity maxim, but disputed as proof: a Sunni narration's framing does not exclude the Twelver lifetime-gift account in al-Kafi and al-Mufid, which if prior would fall outside the maxim."
+    },
+    {
+      "evidence_id": "R01-AGAINST-02",
+      "verdict": "disputed",
+      "grounds": "Accepted that Muslim 1759 transmits the Aisha report and Abu Bakr's pledge, but disputed as independent settlement: within Twelver usul it remains Abu Bakr's invoked report, rejected as inapplicable to a completed gift and insufficient against Qur'an and contemporaneous protest."
+    },
+    {
+      "evidence_id": "R01-AGAINST-03",
+      "verdict": "accepted",
+      "grounds": "Accepted: Bukhari 3714 attests Fatima angering equates to angering the Prophet. This supports the moral weight of her grievance; it does not validate Abu Bakr's legal premise, which must be answered on gift versus inheritance."
+    }
+  ],
+  "request_end": false,
+  "improvements": [
+    "Distinguish more sharply in round 3 between authenticity of the no-inheritance hadith and its applicability to an alleged inter vivos gift.",
+    "Provide isnad-level comparison of al-Kafi/Fadak reports versus Bukhari 4240 transmission."
+  ],
+  "submitted_at": "2026-12-30T07:50:05Z"
+}

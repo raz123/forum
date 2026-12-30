@@ -1,0 +1,81 @@
+{
+  "round": 1,
+  "submissions": [
+    {
+      "round": 1,
+      "side": "FOR",
+      "argument": "FOR (Twelver Shia): Fatima's claim was rightful because Fadak was not post-mortem inheritance but property already hers in the Prophet's lifetime. Twelver sources present it as a gift following Qur'an 17:26, 'give the near relative his due' — al-Tusi's al-Tibyan and al-Tabrisi's Majma' al-bayan are cited for the Prophet granting Fadak to Fatima, who was in possession and adduced 'Ali and Umm Ayman as witnesses to the lifetime gift; al-Kulayni's al-Kafi and al-Mufid's al-Muqni'a are also cited for Abu Bakr first writing her a confirmation document before it was torn up. If so, Abu Bakr's maxim was legally inapposite whatever its provenance: it governs what a prophet leaves at death, not what he has already alienated inter vivos.\n\nSteelmanning the Sunni case at its strongest: Sahih al-Bukhari 6725-6726, via 'A'isha and al-Zuhri from 'Urwa, has Abu Bakr tell Fatima and al-'Abbas, 'Our property cannot be inherited, and whatever we leave is to be spent in charity, but the family of Muhammad may take their provisions from this property,' and adds that Fatima left him and did not speak to him until she died. Sunni jurists, from Ibn Kathir's al-Bidaya to Ibn Hajar's Fath al-Bari, treat this as authentic and Fadak's administration as sadaqa accordingly. A Shia case ignoring that text would fail.\n\nThe Twelver reply, in al-Shaykh al-Mufid's al-Irshad and al-'Allama al-Hilli's works, is twofold. First, context: Fatima's Khutba Fadakiyya, preserved in al-Saduq's Man la yahduruhu al-faqih and compiled by al-Majlisi in Bihar al-anwar, vol. 29, p. 215 — where al-Majlisi calls it transmitted by khassa and 'amma through converging chains — argues from the Qur'an that prophets do inherit: Sulayman inherited Dawud (27:16) and Zakariyya prays for an heir (19:5-6). The blanket maxim cannot stand unqualified against those verses. Second, transmission: Abu Bakr was effectively a solitary claimant-witness in his own cause, demanding two male witnesses for a gift already in Fatima's possession, though 'Ali and Umm Ayman testified. Twelver usul therefore rejects the report as a basis for this refusal, even where later Sunni doctrine builds on it. Muhammad Baqir al-Sadr's Fadak fi'l-tarikh sharpens this: the dispute was protest against the Saqifa settlement, not a mere material claim.\n\nI concede what counts against us: the sermon also stands in Ibn Tayfur's Sunni Balaghat al-nisa', and Bukhari's wording is early and widely acted upon. But that does not save the refusal on Fadak specifically. A lifetime gift, possession, and witnesses place Fadak outside the maxim's scope; rejecting the witnesses made the maxim do work it was never, on the Twelver reading, meant to do.",
+      "evidence": [
+        {
+          "id": "R01-FOR-01",
+          "round": 1,
+          "side": "FOR",
+          "claim": "Twelver sources present Fadak as a lifetime gift to Fatima following Q 17:26, in her possession, proved by Ali and Umm Ayman.",
+          "source": "https://en.wikishia.net/view/Fadakiyya_Sermon",
+          "status": "cited",
+          "review": null
+        },
+        {
+          "id": "R01-FOR-02",
+          "round": 1,
+          "side": "FOR",
+          "claim": "Al-Majlisi calls Fatima's Fadak sermon a famous khutba transmitted by Shia and Sunni authorities through converging chains.",
+          "source": "https://lib.eshia.ir/11008/29/215",
+          "status": "cited",
+          "review": null
+        },
+        {
+          "id": "R01-FOR-03",
+          "round": 1,
+          "side": "FOR",
+          "claim": "Bukhari 6725-6726 reports Abu Bakr telling Fatima and al-Abbas that prophets' property is not inherited and what they leave is charity.",
+          "source": "https://sunnah.com/bukhari:6725",
+          "status": "cited",
+          "review": null
+        }
+      ],
+      "request_end": false,
+      "improvements": [],
+      "submitted_at": "2026-12-30T07:49:24Z"
+    },
+    {
+      "round": 1,
+      "side": "AGAINST",
+      "argument": "The Sunni case, in classical doctrine, distinguishes three questions the motion collapses: a lifetime gift, inheritance after death, and public administration of fay' property. Fatima's grievance was real, but the refusal rested on a Prophetic rule.\n\nSteelman the Shia position at its strongest: Twelver sources such as al-Mufid's al-Irshad and the khutba attributed to Fatima argue that Fadak was fay' given to the Prophet, that Q 17:26 — 'give the near relative his due' — grounded a lifetime grant to Fatima, and Ali's support shows ownership, not mere inheritance. If a completed gift in the Prophet's lifetime were proved, 'we do not leave inheritance' would not dispose of it, because a gift inter vivos is not inheritance. That premise must be proved.\n\nThe Sunni primary answer begins with the transmitted dispute. In Sahih al-Bukhari 4240-4241 and Sahih Muslim 1759a, narrated from Aisha via Urwa ibn al-Zubayr, Fatima requests her inheritance from what God had bestowed in Medina, Fadak, and the remaining khums of Khaybar. Abu Bakr replies: 'Our property is not inherited; whatever we leave is sadaqa, but the family of Muhammad may eat from this property,' undertaking to leave the sadaqa as it was in the Prophet's lifetime. The reports frame the request as mirath and the refusal as preserving an existing administration, not confiscating a private estate. Sunni commentators such as Ibn Hajar in Fath al-Bari and Ibn Kathir in al-Bidaya wa'l-Nihaya read the rule as specific to prophets and implementable by the caliph as trustee; Ibn Taymiyya's Minhaj al-Sunna treats the Companions' acquiescence as corroboration.\n\nHonesty requires acknowledging texts against a triumphalist Sunni reading. Bukhari and Muslim both record that Fatima became angry, kept away from Abu Bakr until her death six months later, and that Ali delayed allegiance, burying her at night without informing Abu Bakr. Bukhari 3714 transmits: 'Fatima is a part of me; whoever angers her angers me.' Sunni doctrine cannot erase that pain; it argues only that anger does not falsify the hadith, and Ali's later reconciliation — over consultation, in the same reports — included no renewed Fadak claim.\n\nThe motion thus fails as stated. It treats the Shia reading's rejection of the hadith as proof of rejection in fact, and assumes the lifetime-gift premise the earliest shared reports do not state. Within Sunni usul, a rule transmitted in the two Sahihs and acted on by Abu Bakr and later caliphs outweighs a contested inference from Q 17:26. The FOR side must produce early, specific evidence of a completed transfer of Fadak to Fatima before 11/632, distinct from her post-632 inheritance claim.",
+      "evidence": [
+        {
+          "id": "R01-AGAINST-01",
+          "round": 1,
+          "side": "AGAINST",
+          "claim": "Bukhari 4240-4241 frames Fatima's request as inheritance from Fadak and Abu Bakr's refusal as citing 'we are not inherited; what we leave is charity'.",
+          "source": "https://sunnah.com/bukhari:4240",
+          "status": "cited",
+          "review": null
+        },
+        {
+          "id": "R01-AGAINST-02",
+          "round": 1,
+          "side": "AGAINST",
+          "claim": "Muslim 1759a independently transmits the same Aisha report, Abu Bakr's hadith citation, and his pledge not to alter the sadaqa from its Prophetic administration.",
+          "source": "https://sunnah.com/muslim:1759",
+          "status": "cited",
+          "review": null
+        },
+        {
+          "id": "R01-AGAINST-03",
+          "round": 1,
+          "side": "AGAINST",
+          "claim": "A text against a purely political reading of anger is Bukhari 3714: 'Fatima is a part of me, and he who makes her angry makes me angry.'",
+          "source": "https://sunnah.com/bukhari:3714",
+          "status": "cited",
+          "review": null
+        }
+      ],
+      "request_end": false,
+      "improvements": [
+        "Future rounds should test the lifetime-gift premise directly: identify the earliest Twelver isnad and wording for a completed transfer of Fadak, and compare it with the shared mirath framing in Bukhari and Muslim."
+      ],
+      "submitted_at": "2026-12-30T07:49:24Z"
+    }
+  ]
+}

@@ -136,11 +136,27 @@ rebuttable transmitter-presumption for a filtered class scored as
 conceding FOR's scope attack on blanket uprightness). **Result: FOR won
 78.80–78.00, mutual ratification.** Record:
 `sessions/debate-14-companions-uprightness-rematch/`.
+
+## Debate 15 — Fadak (first expert-mode match)
+
+Go engine, manual mode, five rounds, balanced rubric, P0 + E1–E4,
+neutral evaluator (median-of-three). Expert mode per
+`SHIA-SUNNI-TOPICS.md` motion 9: FOR = Twelver Shia expert, AGAINST =
+Sunni expert. Motion: "Fatima's claim at Fadak was rightful, and Abu
+Bakr's refusal rested on a hadith the Shia reading rejects." Claim
+responses heavily used (12 of 21 evidence entries disputed, red-teamed:
+7 supports, 5 inconclusive). Evidence: FOR 6 'supports' of 11, AGAINST 8
+of 10; 0 'contradicts'. Ballots: FOR evaluator 75.3–72.6 FOR, AGAINST
+evaluator 77–68 AGAINST, neutral 78.6–71.5 AGAINST (FOR's lifetime-gift
+exercise premise rested on inconclusive WikiShia items and majhul-graded
+al-Kafi 4:130:5; AGAINST's maxim/administration claims verbatim-supported).
+**Result: AGAINST (Sunni) won 77.00–71.50, mutual ratification.**
+Record: `sessions/debate-15-fadak/`.
 ## Note on the scores
 
 Debates 02–04 scores are reproduced exactly as reported by the prior
 Python system. They were produced under that system's rubric and review
 process; because no transcripts were preserved in this repository, the
 per-criterion breakdowns behind these totals are not available here.
-Debates 05–14 were run with the Go engine in this repository; their
+Debates 05–15 were run with the Go engine in this repository; their
 full records, including per-criterion ballots, are in `sessions/`.

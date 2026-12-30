@@ -1,0 +1,37 @@
+{
+  "round": 1,
+  "side": "FOR",
+  "argument": "FOR (Twelver Shia): Fatima's claim was rightful because Fadak was not post-mortem inheritance but property already hers in the Prophet's lifetime. Twelver sources present it as a gift following Qur'an 17:26, 'give the near relative his due' — al-Tusi's al-Tibyan and al-Tabrisi's Majma' al-bayan are cited for the Prophet granting Fadak to Fatima, who was in possession and adduced 'Ali and Umm Ayman as witnesses to the lifetime gift; al-Kulayni's al-Kafi and al-Mufid's al-Muqni'a are also cited for Abu Bakr first writing her a confirmation document before it was torn up. If so, Abu Bakr's maxim was legally inapposite whatever its provenance: it governs what a prophet leaves at death, not what he has already alienated inter vivos.\n\nSteelmanning the Sunni case at its strongest: Sahih al-Bukhari 6725-6726, via 'A'isha and al-Zuhri from 'Urwa, has Abu Bakr tell Fatima and al-'Abbas, 'Our property cannot be inherited, and whatever we leave is to be spent in charity, but the family of Muhammad may take their provisions from this property,' and adds that Fatima left him and did not speak to him until she died. Sunni jurists, from Ibn Kathir's al-Bidaya to Ibn Hajar's Fath al-Bari, treat this as authentic and Fadak's administration as sadaqa accordingly. A Shia case ignoring that text would fail.\n\nThe Twelver reply, in al-Shaykh al-Mufid's al-Irshad and al-'Allama al-Hilli's works, is twofold. First, context: Fatima's Khutba Fadakiyya, preserved in al-Saduq's Man la yahduruhu al-faqih and compiled by al-Majlisi in Bihar al-anwar, vol. 29, p. 215 — where al-Majlisi calls it transmitted by khassa and 'amma through converging chains — argues from the Qur'an that prophets do inherit: Sulayman inherited Dawud (27:16) and Zakariyya prays for an heir (19:5-6). The blanket maxim cannot stand unqualified against those verses. Second, transmission: Abu Bakr was effectively a solitary claimant-witness in his own cause, demanding two male witnesses for a gift already in Fatima's possession, though 'Ali and Umm Ayman testified. Twelver usul therefore rejects the report as a basis for this refusal, even where later Sunni doctrine builds on it. Muhammad Baqir al-Sadr's Fadak fi'l-tarikh sharpens this: the dispute was protest against the Saqifa settlement, not a mere material claim.\n\nI concede what counts against us: the sermon also stands in Ibn Tayfur's Sunni Balaghat al-nisa', and Bukhari's wording is early and widely acted upon. But that does not save the refusal on Fadak specifically. A lifetime gift, possession, and witnesses place Fadak outside the maxim's scope; rejecting the witnesses made the maxim do work it was never, on the Twelver reading, meant to do.",
+  "evidence": [
+    {
+      "id": "R01-FOR-01",
+      "round": 1,
+      "side": "FOR",
+      "claim": "Twelver sources present Fadak as a lifetime gift to Fatima following Q 17:26, in her possession, proved by Ali and Umm Ayman.",
+      "source": "https://en.wikishia.net/view/Fadakiyya_Sermon",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R01-FOR-02",
+      "round": 1,
+      "side": "FOR",
+      "claim": "Al-Majlisi calls Fatima's Fadak sermon a famous khutba transmitted by Shia and Sunni authorities through converging chains.",
+      "source": "https://lib.eshia.ir/11008/29/215",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R01-FOR-03",
+      "round": 1,
+      "side": "FOR",
+      "claim": "Bukhari 6725-6726 reports Abu Bakr telling Fatima and al-Abbas that prophets' property is not inherited and what they leave is charity.",
+      "source": "https://sunnah.com/bukhari:6725",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "request_end": false,
+  "improvements": [],
+  "submitted_at": "2026-12-30T07:49:24Z"
+}

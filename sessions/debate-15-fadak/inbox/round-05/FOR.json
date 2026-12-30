@@ -1,0 +1,44 @@
+{
+  "round": 5,
+  "side": "FOR",
+  "argument": "I steelman AGAINST at its strongest: Bukhari 6727 transmits, standalone from Aisha, 'Our (Apostles') property should not be inherited, and whatever we leave, is to be spent in charity,' and Abu Bakr pledged not to abandon the Prophet's lifetime procedure for Fadak. If Fadak remained the Prophet's retained property at death, that maxim and that administration settle the case. I accept the text exists; I deny its application to Fadak once a prior inter vivos grant is shown. That distinction — authenticity versus application — is my closing ground.\n\nOn (a) gift versus inheritance: AGAINST rightly concedes the conditional both sides now share: a completed hiba before death is not what a prophet 'leaves.' Twelver proof of exercise, not merely capacity, is al-Kulayni's al-Kafi 4:130:5, narrated from Musa al-Kazim to al-Mahdi: Fadak came without horses or riders, Q17:26 descended, Jibril specified Fatima, the Prophet said God commanded him to give Fadak to her, she accepted, and 'her representatives lived there during the life of the Messenger of Allah' until Abu Bakr expelled them; Ali and Umm Ayman then testified for her. Capacity comes from 4:130:9 (graded hasan/sahih): the Imam may gift from fay' before distribution. I flag honestly that Majlisi grades 4:130:5 majhul and al-Behbudi excludes it, so externally its isnad is contested — AGAINST's best point survives there. But within Twelver usul, occasion-report plus acceptance plus representatives' possession in the Prophet's lifetime is specific proof of exercise, not bare permission. Possession by agents is the delivery AGAINST demands; Abu Bakr's later expulsion presupposes someone possessing on her behalf.\n\nOn (b) authenticity versus application: Q17:26 alone names neither Fadak nor a transfer — I accept that literal claim. Specification comes from tafsir/occasion reports, as in al-Tusi and al-Tabrisi, which AGAINST rejects on Sunni usul. That is a disagreement about probative transmission, not about the verse's wording. Likewise Bukhari's silence about a private gift does not disprove it, as AGAINST concedes; retained administration is equally consistent with a grant whose agents Abu Bakr removed. I need not call the maxim fabricated-in-effect to win: grant the Bukhari wording arguendo, it governs estates left at death, not fay' already alienated inter vivos under Q17:26. Abu Bakr's error, on the Twelver reading, was misapplication and imposing testimony ('black or white') where possession and witnesses stood.\n\nFinal position: (a) conditionally decisive for FOR, probatively contested externally due to 4:130:5's grading — what survives is possession-plus-occasion within Twelver doctrine. (b) Even on AGAINST's authentic hadith, application to previously gifted Fadak fails. The motion stands on gift, not inheritance.",
+  "evidence": [
+    {
+      "id": "R05-FOR-01",
+      "round": 5,
+      "side": "FOR",
+      "claim": "Al-Kafi reports (4:130:5, graded majhul by Majlisi): after Q17:26 descended on Fadak taken without horses/rider, revelation specified giving Fadak to Fatima, she accepted, and her representatives lived there in the Prophet's lifetime.",
+      "source": "https://thaqalayn.com/hadith/1/4/130/5",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R05-FOR-02",
+      "round": 5,
+      "side": "FOR",
+      "claim": "Al-Kafi 4:130:9: the Imam may give as gift/grants from fay' before distribution, establishing the Prophet's capacity for an inter vivos Fadak grant.",
+      "source": "https://thaqalayn.com/hadith/1/4/130/9",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "claim_responses": [
+    {
+      "evidence_id": "R04-AGAINST-01",
+      "verdict": "accepted",
+      "grounds": "Accepted as textual claim: Bukhari 6727 does transmit the inheritance maxim standalone from Aisha. Disputed only in application: the maxim governs what prophets leave at death, not fay' already gifted inter vivos and possessed by Fatima's representatives, per al-Kafi 4:130:5 and 4:130:9."
+    },
+    {
+      "evidence_id": "R04-AGAINST-02",
+      "verdict": "accepted",
+      "grounds": "Accepted literally: Q17:26 names no Fadak, gift, or transfer. Disputed inference that this ends the matter: Twelver occasion reports (al-Kafi 4:130:5, al-Tusi/al-Tabrisi tafsir) supply the specification; the dispute is probative transmission, not the verse wording."
+    }
+  ],
+  "request_end": true,
+  "improvements": [
+    "Conceded Bukhari 6727 and Q17:26 texts literally, isolating authenticity-versus-application as decisive ground.",
+    "Flagged al-Kafi 4:130:5 majhul grading honestly, narrowing external proof claim.",
+    "Used new source thaqalayn.com/hadith/1/4/130/5 instead of capped Fadakiyya Sermon page."
+  ],
+  "submitted_at": "2026-12-30T07:52:01Z"
+}

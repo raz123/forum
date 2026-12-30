@@ -1,0 +1,440 @@
+{
+  "debate_id": "debate-15-fadak",
+  "phase": "completed",
+  "current_round": 5,
+  "config_hash": "09ce098592ded196c2eddacf173c9ec8c691b484b7260fdf9fe0fb8e8a711435",
+  "model_config": {
+    "AGAINST": {
+      "endpoint": "manual",
+      "model": "omp-task",
+      "at": "2026-12-30T07:53:41Z"
+    },
+    "FOR": {
+      "endpoint": "manual",
+      "model": "omp-task",
+      "at": "2026-12-30T07:53:41Z"
+    },
+    "NEUTRAL": {
+      "endpoint": "manual",
+      "model": "omp-task",
+      "at": "2026-12-30T07:53:41Z"
+    }
+  },
+  "audit": [
+    {
+      "event": "create",
+      "at": "2026-12-30T07:48:49Z",
+      "detail": "motion=\"Fatima's claim at Fadak was rightful, and Abu Bakr's refusal rested on a hadith the Shia reading rejects.\" rounds=5 rubric=balanced"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T07:49:24Z",
+      "detail": "round=01 side=FOR evidence=3"
+    },
+    {
+      "event": "model_config",
+      "at": "2026-12-30T07:49:24Z",
+      "detail": "side=FOR endpoint=manual model=omp-task"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T07:49:24Z",
+      "detail": "round=01 side=AGAINST evidence=3"
+    },
+    {
+      "event": "model_config",
+      "at": "2026-12-30T07:49:24Z",
+      "detail": "side=AGAINST endpoint=manual model=omp-task"
+    },
+    {
+      "event": "advance",
+      "at": "2026-12-30T07:49:24Z",
+      "detail": "round=01 phase=debating current_round=2"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T07:50:05Z",
+      "detail": "round=02 side=FOR evidence=2"
+    },
+    {
+      "event": "model_config",
+      "at": "2026-12-30T07:50:05Z",
+      "detail": "side=FOR endpoint=manual model=omp-task"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T07:50:05Z",
+      "detail": "round=02 side=AGAINST evidence=2"
+    },
+    {
+      "event": "model_config",
+      "at": "2026-12-30T07:50:05Z",
+      "detail": "side=AGAINST endpoint=manual model=omp-task"
+    },
+    {
+      "event": "advance",
+      "at": "2026-12-30T07:50:05Z",
+      "detail": "round=02 phase=debating current_round=3"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T07:50:49Z",
+      "detail": "round=03 side=FOR evidence=2"
+    },
+    {
+      "event": "model_config",
+      "at": "2026-12-30T07:50:49Z",
+      "detail": "side=FOR endpoint=manual model=omp-task"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T07:50:49Z",
+      "detail": "round=03 side=AGAINST evidence=2"
+    },
+    {
+      "event": "model_config",
+      "at": "2026-12-30T07:50:49Z",
+      "detail": "side=AGAINST endpoint=manual model=omp-task"
+    },
+    {
+      "event": "advance",
+      "at": "2026-12-30T07:50:49Z",
+      "detail": "round=03 phase=debating current_round=4"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T07:51:29Z",
+      "detail": "round=04 side=FOR evidence=2"
+    },
+    {
+      "event": "model_config",
+      "at": "2026-12-30T07:51:29Z",
+      "detail": "side=FOR endpoint=manual model=omp-task"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T07:51:29Z",
+      "detail": "round=04 side=AGAINST evidence=2"
+    },
+    {
+      "event": "model_config",
+      "at": "2026-12-30T07:51:29Z",
+      "detail": "side=AGAINST endpoint=manual model=omp-task"
+    },
+    {
+      "event": "advance",
+      "at": "2026-12-30T07:51:29Z",
+      "detail": "round=04 phase=debating current_round=5"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T07:52:01Z",
+      "detail": "round=05 side=FOR evidence=2"
+    },
+    {
+      "event": "model_config",
+      "at": "2026-12-30T07:52:01Z",
+      "detail": "side=FOR endpoint=manual model=omp-task"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T07:52:01Z",
+      "detail": "round=05 side=AGAINST evidence=1"
+    },
+    {
+      "event": "model_config",
+      "at": "2026-12-30T07:52:01Z",
+      "detail": "side=AGAINST endpoint=manual model=omp-task"
+    },
+    {
+      "event": "advance",
+      "at": "2026-12-30T07:52:01Z",
+      "detail": "round=05 phase=evidence_review current_round=5"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T07:53:03Z",
+      "detail": "id=R01-FOR-01 outcome=inconclusive"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T07:53:03Z",
+      "detail": "id=R01-FOR-02 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T07:53:03Z",
+      "detail": "id=R01-FOR-03 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T07:53:03Z",
+      "detail": "id=R01-AGAINST-01 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T07:53:03Z",
+      "detail": "id=R01-AGAINST-02 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T07:53:03Z",
+      "detail": "id=R01-AGAINST-03 outcome=inconclusive"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T07:53:03Z",
+      "detail": "id=R02-FOR-01 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T07:53:03Z",
+      "detail": "id=R02-FOR-02 outcome=inconclusive"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T07:53:03Z",
+      "detail": "id=R02-AGAINST-01 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T07:53:03Z",
+      "detail": "id=R02-AGAINST-02 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T07:53:03Z",
+      "detail": "id=R03-FOR-01 outcome=inconclusive"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T07:53:03Z",
+      "detail": "id=R03-FOR-02 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T07:53:03Z",
+      "detail": "id=R03-AGAINST-01 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T07:53:03Z",
+      "detail": "id=R03-AGAINST-02 outcome=inconclusive"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T07:53:03Z",
+      "detail": "id=R04-FOR-01 outcome=inconclusive"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T07:53:03Z",
+      "detail": "id=R04-FOR-02 outcome=inconclusive"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T07:53:03Z",
+      "detail": "id=R04-AGAINST-01 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T07:53:03Z",
+      "detail": "id=R04-AGAINST-02 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T07:53:03Z",
+      "detail": "id=R05-FOR-01 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T07:53:04Z",
+      "detail": "id=R05-FOR-02 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T07:53:04Z",
+      "detail": "id=R05-AGAINST-01 outcome=supports"
+    },
+    {
+      "event": "evidence_freeze",
+      "at": "2026-12-30T07:53:04Z",
+      "detail": "ledger frozen; phase=voting"
+    },
+    {
+      "event": "ballot",
+      "at": "2026-12-30T07:53:41Z",
+      "detail": "side=FOR vote=FOR"
+    },
+    {
+      "event": "model_config",
+      "at": "2026-12-30T07:53:41Z",
+      "detail": "side=FOR endpoint=manual model=omp-task"
+    },
+    {
+      "event": "ballot",
+      "at": "2026-12-30T07:53:41Z",
+      "detail": "side=AGAINST vote=AGAINST"
+    },
+    {
+      "event": "model_config",
+      "at": "2026-12-30T07:53:41Z",
+      "detail": "side=AGAINST endpoint=manual model=omp-task"
+    },
+    {
+      "event": "ballot",
+      "at": "2026-12-30T07:53:41Z",
+      "detail": "side=NEUTRAL vote=AGAINST"
+    },
+    {
+      "event": "model_config",
+      "at": "2026-12-30T07:53:41Z",
+      "detail": "side=NEUTRAL endpoint=manual model=omp-task"
+    },
+    {
+      "event": "ratification",
+      "at": "2026-12-30T07:54:06Z",
+      "detail": "side=FOR accept=true status=\"\""
+    },
+    {
+      "event": "ratification",
+      "at": "2026-12-30T07:54:06Z",
+      "detail": "side=AGAINST accept=true status=\"mutual_agreement\""
+    }
+  ],
+  "ballots": {
+    "AGAINST": {
+      "scores": {
+        "FOR": {
+          "evidence": 5.5,
+          "logic": 7.5,
+          "rebuttal": 7.5,
+          "intellectual_honesty": 8.5
+        },
+        "AGAINST": {
+          "evidence": 7.5,
+          "logic": 8,
+          "rebuttal": 7.5,
+          "intellectual_honesty": 8
+        }
+      },
+      "vote": "AGAINST",
+      "rationale": "Weighted (re-scored on full :raw transcript after truncated-read correction): FOR 5.5*.4+7.5*.3+7.5*.2+8.5*.1=6.8; AGAINST 7.5*.4+8.0*.3+7.5*.2+8.0*.1=7.7. Both concede in full speeches that a proven lifetime gift escapes the maxim; decisive issue is proof of premise to a shared standard. AGAINST's 8/10 supported primary Bukhari/Muslim/Q17:26 texts (incl. Bukhari 6728 Ali/al-Abbas affirmation, R02-AGAINST-02) outweigh FOR's 6/11, whose exercise case rests on inconclusive WikiShia summaries and R05-FOR-01 al-Kafi 4:130:5 (majhul, Behbudi-excluded in r5), with R03-FOR-02/R05-FOR-02 proving capacity (r5 possession argument noted under logic/rebuttal, not evidence).",
+      "justifications": {
+        "AGAINST": {
+          "evidence": "8/10 supports on primary Sunni texts: R01-AGAINST-01/02 (Bukhari 4240, Muslim 1759), R02-AGAINST-01/02 (Bukhari 3092, 6728 with Ali/al-Abbas affirming maxim), R03-AGAINST-01, R04-AGAINST-01 (standalone Bukhari 6727), R04-AGAINST-02 (Q17:26 names no Fadak), R05-AGAINST-01. Downgraded for repetition of Bukhari framing and inconclusive R01-AGAINST-03 gloss and R03-AGAINST-02 collective-trust gloss on Q59:7.",
+          "intellectual_honesty": "High in full text: concedes conditional gift logic, Fatima's anger/boycott and sincerity (r1, r3, r5: sincerity != title), harshness of manner vs ruling (r3), Q59:6/al-Kafi capacity, and that silence cuts both ways (r4). Docked for inconclusive glosses R03-AGAINST-02 (collective trust not verbatim Q59:7) and R01-AGAINST-03 (3714 gloss), and r1 inference from Ali's reconciliation/no renewed claim.",
+          "logic": "Sound burden structure in full text: r1 separates gift/inheritance/administration; r4 capacity!=exercise and verse!=occasion, conceding Bukhari silence does not disprove a private gift ('silence cuts both ways'); FOR must prove prior completed hiba vs continuous administration. Slight circularity treating Bukhari framing as settlement, hence not higher.",
+          "rebuttal": "Steelmans Twelver conditional every round (r1-r5) and specifically disputes descriptively-true vs probatively-shared FOR items (WikiShia R01/R03/R04-FOR-01, al-Kafi R02-FOR-01, capacity R03-FOR-02), deploying Bukhari 6728. Capped because r5 closing does not directly answer FOR r5 possession-as-delivery and repeats 'contested isnads' after FOR itself conceded majhul/Behbudi."
+        },
+        "FOR": {
+          "evidence": "6/11 supports but narrow: R01-FOR-02 (Majlisi fame) and R03-FOR-02/R05-FOR-02 (al-Kafi 4:130:9 capacity) support only fame/capacity, R05-FOR-01 supports al-Kafi content while grading it majhul, and R01-FOR-01/R03-FOR-01/R04-FOR-01 (WikiShia) plus bundled R02-FOR-02/R04-FOR-02 are inconclusive; core completed-gift premise lacks non-majhul, primary corroboration.",
+          "intellectual_honesty": "Very high in full text: r1 concedes sermon also in Sunni Ibn Tayfur and Bukhari early/acted-on; r2 flags disputed sermon wording and variable witness lists; r4 flags WikiShia as secondary contested summary; r5 flags R05-FOR-01 majhul grading and Behbudi exclusion, accepts Bukhari 6727 and literal Q17:26. Fault: still presses motion on that contested premise.",
+          "logic": "Strong authenticity-vs-application distinction (r1-r5 full text): a proven inter vivos gift is not what a prophet 'leaves'; r5 adds possession-by-representatives as delivery answering capacity-vs-exercise, and r1 uncited Q27:16/Q19:5-6 inheritance verses are not credited as evidence. Downgraded because exercise still rests on majhul R05-FOR-01 (4:130:5) plus inconclusive WikiShia R01/R03/R04-FOR-01.",
+          "rebuttal": "Steelmans Bukhari 4240/Muslim 1759 (r2), concedes adverse Bukhari 6728 affirmation (r3-r4) with compatible reading (affirming maxim about estate-left != conceding Fadak unalienated), explains Ali's non-restoration as prudence (r2), and in r5 meets capacity-vs-exercise via agents' possession/delivery. Does not rehabilitate 4:130:5 isnad externally (Behbudi exclusion conceded)."
+        }
+      },
+      "submitted_at": "2026-12-30T07:53:41Z"
+    },
+    "FOR": {
+      "scores": {
+        "FOR": {
+          "evidence": 6.8,
+          "logic": 8,
+          "rebuttal": 7.8,
+          "intellectual_honesty": 8.5
+        },
+        "AGAINST": {
+          "evidence": 7.2,
+          "logic": 7,
+          "rebuttal": 7.4,
+          "intellectual_honesty": 8
+        }
+      },
+      "vote": "FOR",
+      "rationale": "Weighted totals: FOR 7.53 (6.8*.4+8.0*.3+7.8*.2+8.5*.1) vs AGAINST 7.26 (7.2*.4+7.0*.3+7.4*.2+8.0*.1). AGAINST wins raw evidence tally (8/10 vs 6/11, mostly repeated Bukhari Aisha framing), but FOR wins expert-mode logic, rebuttal and honesty: both sides concede a proven inter vivos gift is not 'left' at death, FOR grounds exercise (not just capacity) in al-Kafi 4:130:5 possession by Fatima's representatives plus 4:130:9, separates authenticity from application of Bukhari 6727/6728, and honestly flags the Majlisi majhul grading, varying witness lists and WikiShia tier limits. On Twelver canon and the agreed conditional, Abu Bakr's refusal misapplied the maxim to already-alienated fay'; the motion is FOR's on the balanced rubric, narrowly.",
+      "justifications": {
+        "AGAINST": {
+          "evidence": "8 supports/10 reviewed — the highest raw tally: R01-AGAINST-01 Bukhari 4240, R01-AGAINST-02 Muslim 1759, R02-AGAINST-01 Bukhari 3092, R02-AGAINST-02 Bukhari 6728, R03-AGAINST-01/R05-AGAINST-01 Bukhari 6725-6726, R04-AGAINST-01 Bukhari 6727 standalone maxim, R04-AGAINST-02 Q17:26 naming no Fadak. Discounted because most supports recycle the same Aisha/Zuhri inheritance-framing report to prove framing/administration, not the contested premise that Fadak was unalienated at death; R01-AGAINST-03 (Bukhari 3714 gloss) and R03-AGAINST-02 (Q59:7 'collective trust' gloss) are inconclusive. Strong shared-record evidence, weaker on the specific al-Kafi possession counter-report.",
+          "intellectual_honesty": "Strong: concedes the FOR conditional in r2-r5, acknowledges Fatima's anger/estrangement (Bukhari 3714, 6725) against a triumphalist reading, admits Bukhari's silence about Umm Ayman does not logically disprove a gift (r4), and accepts Q59:6 capacity. Deducted for asymmetric isnad rhetoric — Twelver reports repeatedly labelled later/sectarian without isnad analysis (the very analysis it demands of FOR), and r5's 'no deed, prior possession litigation, or grant witnesses' sits awkwardly against the al-Kafi representatives-in-possession report it elsewhere acknowledges.",
+          "logic": "Clean three-way distinction (gift/inheritance/administration) and capacity-is-not-exercise (r4) is formidable, and the conceded conditional — proven hiba defeats maxim — is honestly applied. It loses comparative logic points because r5 treats Bukhari's post-death miras framing and continuous administration as settling premise despite conceding silence does not disprove a private gift, and largely does not engage FOR r5's representatives'-possession-as-delivery argument except by reasserting a shared/Sunni burden of proof. Ali's later non-restoration is given a Sunni reading without discharging the Twelver prudential alternative FOR cited.",
+          "rebuttal": "Responsive throughout: steelmans al-Kafi/al-Tusi/al-Tabrisi and the shared conditional in every round, correctly presses isnad/corraboration for WikiShia items R03-FOR-01/R04-FOR-01 and the Q17:26 inference in R02-FOR-02/R04-AGAINST-02, and answers capacity with exercise/delivery demands. Slightly weaker in r5, where it repeats Bukhari 6725 framing (R05-AGAINST-01) and 'no deed/witnesses' against al-Kafi 4:130:5 possession testimony rather than meeting the possession point head-on."
+        },
+        "FOR": {
+          "evidence": "6 supports/11 reviewed, but the supports are the probative centre in Twelver canon: R02-FOR-01 al-Kafi gift after 'give relatives their rights' with representatives in possession in the Prophet's lifetime and Ali/Umm Ayman testifying, R05-FOR-01 al-Kafi 4:130:5 same exercise/possession, R03-FOR-02 and R05-FOR-02 al-Kafi 4:130:9 capacity to gift fay' before distribution, and R01-FOR-02 Majlisi on the khutba's converging chains. The 5 inconclusives (R01-FOR-01, R02-FOR-02, R03-FOR-01, R04-FOR-01, R04-FOR-02) are mainly WikiShia tier-caps and quran.com pages that do not themselves state the Fadak link, so they limit shared-record weight without falsifying the al-Kafi reports; additionally R01-FOR-03 fairly concedes Bukhari 6725-6726. Hence below AGAINST on raw supports, above on centrality of the specific gift/possession claim within its canon.",
+          "intellectual_honesty": "Exemplary adverse-text handling for this ballot: steelmans Bukhari 6725-6726/Q59:7 in r4, concedes Bukhari 6728 and 6727 literally, flags varying witness lists (r2), flags WikiShia as secondary Twelver summary not neutral proof (r4), and in r5 limits its own best specific report by stating al-Kafi 4:130:5 is graded majhul by Majlisi (and excluded by al-Behbudi per transcript) while still claiming possession-plus-occasion within Twelver doctrine.",
+          "logic": "Authenticity-versus-application distinction carried consistently from r1-r5: even granting Bukhari 6727/R04-AGAINST-01 and Bukhari 6728 affirmation, a completed hiba inter vivos is not what a prophet 'leaves' at death — a conditional AGAINST itself concedes in r2-r5. R5 closes the capacity/exercise gap: 4:130:9 capacity plus 4:130:5 occasion, acceptance and representatives' possession as delivery. Weakness: that exercise proof rests on a report Majlisi grades majhul (R05-FOR-01), so externally contested.",
+          "rebuttal": "Directly answers each AGAINST item in claim_responses and argument: Bukhari 3092/4240/6725 inheritance framing accepted as report content but denied dispositive force if prior gift (r2-r4); Bukhari 6728 Ali/al-Abbas affirmation conceded as strongest adverse text yet shown compatible with denying Fadak remained unalienated (r3-r4); Q17:26 literal silence accepted in r5 while specification is located in tafsir/occasion reports. R5 possession-by-agents answers AGAINST's r4 demand for exercise/delivery, though only within Twelver usul."
+        }
+      },
+      "submitted_at": "2026-12-30T07:53:41Z"
+    },
+    "NEUTRAL": {
+      "scores": {
+        "FOR": {
+          "evidence": 6.2,
+          "logic": 7.5,
+          "rebuttal": 7.8,
+          "intellectual_honesty": 8.6
+        },
+        "AGAINST": {
+          "evidence": 7.6,
+          "logic": 8,
+          "rebuttal": 8,
+          "intellectual_honesty": 8.2
+        }
+      },
+      "vote": "AGAINST",
+      "rationale": "Weighted totals: FOR = 6.2*.4+7.5*.3+7.8*.2+8.6*.1 = 7.15; AGAINST = 7.6*.4+8.0*.3+8.0*.2+8.2*.1 = 7.86. Both sides steelman from own canon and honestly concede adverse texts, and both share the conditional that a proved lifetime gift would make the maxim inapplicable - FOR's authenticity-vs-application distinction is logically impeccable. The motion nevertheless asserts that gift as fact. On fetched evidence AGAINST has 8/10 verbatim supports (Bukhari 4240, 3092, 6725-6728; Muslim 1759; Q17:26 itself, R04-AGAINST-02) for maxim, administration and inheritance framing, whereas FOR's motion-critical historical items are inconclusive (WikiShia-capped R01-FOR-01, R03-FOR-01, R04-FOR-01; verse-linkage R02-FOR-02, R04-FOR-02) and its best specific occasion report, al-Kafi 4:130:5 (R05-FOR-01), is majhul-graded on its own page - a weakness FOR honestly flags. Capacity (R03-FOR-02/R05-FOR-02, supported) is not exercise, and Q17:26 (supported wording) is not a Fadak occasion. FOR therefore wins doctrine and honesty narrowly, but AGAINST wins evidence, logic on burden/premise, and rebuttal, satisfying the balanced rubric.",
+      "justifications": {
+        "AGAINST": {
+          "evidence": "8 supports/10 reviewed items, almost all verbatim-fetched primary texts in the Sunni canon: Bukhari 4240-4241 (R01-AGAINST-01), Muslim 1759a (R01-AGAINST-02), Bukhari 3092 (R02-AGAINST-01), Bukhari 6728 Ali/al-Abbas affirming maxim under Q59 (R02-AGAINST-02), Bukhari 6725-6726 (R03-AGAINST-01), standalone maxim Bukhari 6727 (R04-AGAINST-01), Q17:26 naming no Fadak/gift (R04-AGAINST-02), Bukhari 6725 (R05-AGAINST-01). This proves the maxim, its Companion administration, and the inheritance framing of the litigated claim. Deducted for redundancy (multiple citations to the same Aisha/Zuhri/Urwa report-family) and because supports prove transmission/framing as written, not by themselves correct application to a prior alienation - the disputed-claims notes themselves acknowledge the counter-source does not contradict framing but contests dispositive force. Two inconclusive glosses (R01-AGAINST-03 on 3714, R03-AGAINST-02 on Q59:7 'collective trust') are interpretive, not verbatim.",
+          "intellectual_honesty": "High: acknowledges Fatima's anger, six-month boycott, night burial and 3714 'part of me' as genuine adverse texts (T1, T5, T9), concedes silence does not disprove a gift and that Twelver sources preserve a real memory of injury (T7, T3), and honestly frames its reading as Sunni usul versus a hermeneutical fork rather than neutral settlement (T5). Deducted for the two inconclusive interpretive glosses carried in evidence (R01-AGAINST-03 political-reading gloss on 3714; R03-AGAINST-02 'collective trust...not solely to one private holder' on Q59:7) and for sometimes presenting Bukhari's framing as if it disposed of, rather than contested, the prior-gift premise - a point its own later rounds concede.",
+          "logic": "Decisive burden logic sustained r1-r5: motion needs both (1) a completed lifetime alienation and (2) rejection/misapplication of the maxim (T3); AGAINST concedes the shared conditional - a proved hiba inter vivos would defeat application (T1, T3, T5, T7, T9) - then shows FOR proves only capacity (al-Kafi 4:130:9, R05-FOR-02) and verse wording (R02-FOR-02 inconclusive), not exercise. Capacity-is-not-exercise and verse-is-not-occasion distinctions (T7) are valid and unanswered at a shared evidential standard; acted-on administration under Abu Bakr/Umar (R02-AGAINST-01/02) plus Ali not restoring Fadak completes the probative asymmetry. Minor deduction: 'uniform administration' over-reads reports that also record continued management dispute (6728).",
+          "rebuttal": "Consistently steelmans FOR from its own canon (al-Tibyan/Majma' al-bayan, al-Kafi/al-Muqni'a, khutba via Majlisi) in T1, T3, T5, T7, T9 and concedes FOR's conditional at each stage, while rebutting each supporting leg: torn-document/witness reports absent from Bukhari/Muslim with varying lists (T5), WikiShia as secondary summary (T9), majhul/contested isnads for the gift reports (T9), and sincerity/anger not proving title (T9). Its concession that Bukhari's silence does not logically disprove a private gift (T7) is answered by burden, not assertion. Near-maximal; deducted only where repetition of 6725-family citations substitutes for new engagement in r3/r5."
+        },
+        "FOR": {
+          "evidence": "6 supports/11 reviewed items. Primary Twelver texts support source-content: al-Kafi gift/possession/expulsion (R02-FOR-01), al-Kafi 4:130:9 capacity to gift fay' before distribution (R03-FOR-02, R05-FOR-02), and al-Kafi 4:130:5 Fadak occasion with representatives in the Prophet's lifetime (R05-FOR-01); also R01-FOR-02 (Majlisi on khutba transmission) and R01-FOR-03 (Bukhari maxim, used concessively). But the motion-critical historical items are only inconclusive: WikiShia-tier caps on R01-FOR-01, R03-FOR-01 and R04-FOR-01 (gift, witnesses Ali/Umm Ayman, torn confirmation, 7/629 dating), and verse-linkage items R02-FOR-02/R04-FOR-02 do not verbatim establish Q17:26/Q59:6 to a Fadak transfer on the fetched page. R05-FOR-01's own isnad is graded majhul by Majlisi (and excluded by al-Behbudi, flagged in transcript r5), so FOR establishes Twelver doctrine and narration, not a completed gift to a shared standard.",
+          "intellectual_honesty": "Highest for isnad honesty, confirmed on raw re-read: explicitly flags Majlisi's majhul grading of al-Kafi 4:130:5 and al-Behbudi's exclusion in r5/T8, flags WikiShia as secondary Twelver summary not neutral proof (T6), flags khutba wording/transmission as disputed (T2 raw) and as a later compilation in Bihar (T4 raw), acknowledges witness lists vary (Ali/Umm Ayman vs Hasan/Husayn/freedman, T2 raw), concedes adverse Bukhari 6728/3092 and Bukhari's inheritance framing (T4, T6), and accepts Q17:26 literally names neither Fadak nor a transfer (T8). Minor deduction: early rounds cite al-Tibyan/al-Majma' al-bayan and the torn document with more confidence than the later inconclusive fetched items (R03-FOR-01, R04-FOR-01) warrant.",
+          "logic": "Internally impeccable conditional, repeated from r1-r5: a completed hiba inter vivos is not what a prophet 'leaves' at death, so authenticity of the maxim does not settle its application to Fadak (transcript T2, T4, T6, T8). Capacity under al-Kafi 4:130:9 (R03-FOR-02/R05-FOR-02) plus occasion reports would complete the syllogism, and the reply to Bukhari 6728 - affirming the maxim is compatible with denying Fadak remained unalienated (T4, T6) - is logically sound. In r5/T8 FOR further answers capacity-is-not-exercise head-on: agents' possession in the Prophet's lifetime is the delivery AGAINST demands, and expulsion presupposes a possessor. Deducted because that exercise premise still rests on tier-capped/weakly-graded reports (R01-FOR-01, R04-FOR-01, R05-FOR-01 majhul), and Q17:26 specification is exegetical inference conceded in T8.",
+          "rebuttal": "Strong steelmanning and direct answers every round: concedes Bukhari 6725-6728/Muslim 1759 at full strength (T0, T6, T8), grants the maxim arguendo and shifts to application, neutralises 6728's Ali/al-Abbas affirmation, explains Ali not restoring Fadak as prudence/divine judgment rather than ratification (T2), answers silence-in-Bukhari (T4, T8) and answers capacity-is-not-exercise with possession-as-delivery in T8 raw ('her representatives lived there during the life of the Messenger... Abu Bakr's later expulsion presupposes someone possessing on her behalf'), while reframing its claim from fabrication to misapplication (T4 raw). Loses points only because that rebuttal rests on R05-FOR-01 despite its majhul grading and on possession-plus-occasion reports AGAINST shows are school-specific (T7, T9)."
+        }
+      },
+      "submitted_at": "2026-12-30T07:53:41Z"
+    }
+  },
+  "ratifications": {
+    "AGAINST": {
+      "accept": true,
+      "explanation": "Accept. The FOR evaluator's strongest points—FOR's 8.0 logic, 8.5 honesty, and authenticity-versus-application distinction—are real but conditional: both sides concede a proven lifetime hiba would escape Bukhari 6727/6728's maxim. That syllogism never discharges its premise. FOR's alleged closure of capacity-versus-exercise, al-Kafi 4:130:5 representatives-in-possession (R05-FOR-01), is the same report FOR honestly flags as majhul by Majlisi and excluded by Behbudi; honesty about a fatal isnad defect cannot simultaneously rehabilitate the report. Its remaining gift items are WikiShia-capped inconclusives, while 4:130:9 (R03/R05-FOR-02) proves capacity only. Against this, AGAINST produced 8/10 supported primary texts (Bukhari 3092, 4240, 6725-6728; Muslim 1759; Q17:26) for maxim, administration, and Ali/al-Abbas affirmation, versus FOR's 6/11 with disputed items red-teamed inconclusive. Repeating Bukhari framing is redundancy, not falsity, and evidence carries 40% weight. Median-of-three correctly yields AGAINST 77.00 to FOR 71.50; the FOR ballot's logic/honesty premium cannot outweigh failure to prove completed alienation to a shared standard.",
+      "submitted_at": "2026-12-30T07:54:06Z"
+    },
+    "FOR": {
+      "accept": true,
+      "explanation": "I accept this loss as fair under the debate's shared evidential burden, while retaining the Twelver conditional that a proved lifetime hiba would place Fadak outside what the Prophet 'left.' The neutral judge did not dismiss that logic; it credited FOR's honesty and possession-as-delivery reply. It nevertheless showed the motion-critical fact—exercise, not merely capacity under al-Kafi 4:130:9—depended on WikiShia-tier summaries capped as inconclusive and on al-Kafi 4:130:5, whose isnad FOR itself flagged as Majlisi-graded majhul and Behbudi-excluded. Those admissions came from Twelver scholarship, so rejecting them was not simply Sunni-canonical bias. Against that, AGAINST supplied repeated verbatim Bukhari and Muslim administration texts, albeit from one report family. On fetched primary proof to a shared standard, AGAINST earned the evidence margin that decided the weighted result.",
+      "submitted_at": "2026-12-30T07:54:06Z"
+    }
+  },
+  "verdict": {
+    "scores": {
+      "FOR": 71.5,
+      "AGAINST": 77
+    },
+    "per_evaluator": {
+      "AGAINST": {
+        "AGAINST": 77,
+        "FOR": 68
+      },
+      "FOR": {
+        "AGAINST": 72.6,
+        "FOR": 75.3
+      },
+      "NEUTRAL": {
+        "AGAINST": 78.6,
+        "FOR": 71.5
+      }
+    },
+    "winner": "AGAINST"
+  },
+  "ratification_status": "mutual_agreement"
+}

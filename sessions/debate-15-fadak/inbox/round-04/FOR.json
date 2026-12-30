@@ -1,0 +1,44 @@
+{
+  "round": 4,
+  "side": "FOR",
+  "argument": "FOR (Twelver Shia, r4): I steelman the strongest Sunni case first. Bukhari 6725-6726, from Aisha, frames Fatima and al-Abbas seeking their inheritance share in Fadak and Khaybar, Abu Bakr answering 'what we leave is charity' and continuing the Prophet's administration; and Q59:7 does describe fay' as belonging to God and the Messenger for near relatives, orphans, the poor and wayfarers. Conceded plainly: if Fadak remained unalienated fay' at the Prophet's death, and if the demand was for a post-mortem inheritance share, Sunni usul would be right and the maxim would dispose of it. The decisive distinction, sharpened now, is not whether that conditional is sound law — Twelver jurists need not deny it — but whether its premise holds. A completed gift inter vivos is not 'what he leaves'.\n\nOn Twelver canon: WikiShia's Fadak article, summarising al-Kulayni's al-Kafi and al-Mufid's al-Muqni'a, places the grant in Dhu al-Hijja 7/629, after Qur'an 17:26, 'give the near relative his due', with Fatima in possession, Ali and Umm Ayman witnessing, and Abu Bakr first writing confirmation before it was torn. I flag attribution honestly: the Fadakiyya sermon and document reports are Twelver transmissions, contested by Sunni hadith critics, and WikiShia is a secondary summary of that canon, not neutral proof. But within Imami doctrine, Q59:6-7 makes fay' the Prophet's to dispose of in his lifetime — 'whatever the Messenger gives you, take it' — so distribution to categories does not preclude a prior specific allocation to Fatima, any more than a trust's purposes void a settlor's completed transfer. Al-Tusi's al-Tibyan and al-Tabrisi's Majma' al-bayan are cited in that tradition for reading Q17:26 in this window.\n\nHence Abu Bakr's error, on the Shia reading, was application, not necessarily citation: treating as residual inheritance what had already been alienated. Ali and al-Abbas affirming the maxim in Bukhari 6728, disputing only management, is adverse and conceded — but affirming a rule about what prophets leave does not concede Fadak was left unalienated. Authenticity of the maxim and its scope over already-given property are separate questions, and only the second decides Fadak.",
+  "evidence": [
+    {
+      "id": "R04-FOR-01",
+      "round": 4,
+      "side": "FOR",
+      "claim": "WikiShia, citing al-Kafi and al-Muqni'a, dates the Prophet's gift of Fadak to Fatima after Q17:26 in 7/629, with Ali and Umm Ayman witnessing and Abu Bakr's written confirmation torn up.",
+      "source": "https://en.wikishia.net/view/Fadak",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R04-FOR-02",
+      "round": 4,
+      "side": "FOR",
+      "claim": "Q59:6 describes fay' gains turned over to Allah's Messenger, grounding the Twelver claim that the Prophet could dispose of Fadak in his lifetime before collective distribution.",
+      "source": "https://quran.com/59/6",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "claim_responses": [
+    {
+      "evidence_id": "R03-AGAINST-01",
+      "verdict": "disputed",
+      "grounds": "Bukhari 6725-6726's inheritance framing and Abu Bakr's 'what we leave is charity' answer are accepted as that report's content, but disputed as disposing of Fadak: a prior completed gift inter vivos is not something a prophet 'leaves' at death."
+    },
+    {
+      "evidence_id": "R03-AGAINST-02",
+      "verdict": "disputed",
+      "grounds": "Q59:7's fay' categories are accepted as the verse's text, but disputed as excluding a specific lifetime allocation: Q59:6-7 vests disposition in the Messenger, so a prior grant to Fatima precedes, rather than violates, collective distribution of residue."
+    }
+  ],
+  "request_end": false,
+  "improvements": [
+    "Sharpened the decisive distinction for the penultimate round: conceded the Sunni conditional in full, then contested only its premise — authenticity of the maxim versus its application to already-alienated fay'.",
+    "Acknowledged adverse Bukhari 6728 affirmation by Ali and al-Abbas and flagged the sermon/document transmission as contested Twelver attribution, with WikiShia as secondary summary rather than neutral proof.",
+    "Grounded this round in two newly opened sources (WikiShia on Fadak, citing al-Kafi and al-Muqni'a for the 7/629 gift, witnesses and torn confirmation, verified in its gift/possession lines; and Q59:6 for the Prophet's lifetime disposition of fay'), avoiding reuse of Q17:26 and keeping every source within the two-per-side total."
+  ],
+  "submitted_at": "2026-12-30T07:51:29Z"
+}

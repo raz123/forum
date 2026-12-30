@@ -1,0 +1,47 @@
+{
+  "round": 2,
+  "side": "AGAINST",
+  "argument": "AGAINST (Sunni): the motion needs more than Fatima's sincerity or Abu Bakr's error; it needs (1) a completed lifetime alienation of Fadak and (2) rejection of the Prophetic maxim. The strongest Twelver case deserves steelmanning from its own canon: al-Tusi's al-Tibyan and al-Tabrisi's Majma' al-bayan read Q 17:26 in the Fadak window, al-Kulayni's al-Kafi and al-Mufid's al-Muqni'a preserve the document Abu Bakr allegedly wrote and then tore, and Fatima's khutba, as al-Majlisi in Bihar al-Anwar presents it, argues from possession, witnesses Ali and Umm Ayman, and the Prophet's sole fay' title. If that gift were historically proved, I concede the legal point: what a prophet has already given inter vivos is not what he 'leaves' at death, so the maxim would be inapposite. Sunni doctrine, from Ibn Kathir's al-Bidaya wa'l-Nihaya to Ibn Hajar's Fath al-Bari on Bukhari, disputes the premise, not that conditional logic.\n\nFirst, the Sunni reports frame the demand as inheritance: Bukhari 3092 has Fatima ask for 'her share of inheritance' from what the Prophet left of fay', including Khaybar and Fadak, and Bukhari 6725-6726 joins her with al-Abbas seeking their shares from Fadak and Khaybar. Abu Bakr answers with a rule he claims to have heard and with continuity of practice: he will not abandon what the Prophet did. Nothing in those chains records Umm Ayman, a witnessed hiba, or her prior possession displacing the administration the Prophet himself exercised over fay' revenues for family maintenance and public needs.\n\nSecond, Bukhari 6728 supplies the adverse-to-FOR corroboration Sunni jurists stress: Umar publicly reminds Ali and al-Abbas of the maxim, invokes Q 59:6-7 on exclusive fay', and they affirm, 'he said so,' before disputing only management. That does not erase Fatima's anger, her six-month boycott, or the Shia document narrative, which Sunni critics treat as sectarian transmission and Sunni scholars must acknowledge as the Twelver memory of injury; nor does it deny the family's usufruct, since Abu Bakr himself allowed Aal Muhammad provisions from the property. But in Sunni usul, an authentic maxim plus companion practice under Abu Bakr and Umar outweighs a later, school-specific gift report. Thus Fatima may have believed, and Twelver sources may teach, a lifetime gift, yet Abu Bakr's refusal rested on a hadith Sunni evidence accepts and applies to fay' left at death, not on demonstrable fabrication.",
+  "evidence": [
+    {
+      "id": "R02-AGAINST-01",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "Bukhari 3092 frames Fatima's request as inheritance from fay' at Khaybar and Fadak, refused under the prophets-leave-sadaqa maxim, with Umar retaining Khaybar and Fadak as sadaqa under the ruler.",
+      "source": "https://sunnah.com/bukhari:3092",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R02-AGAINST-02",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "Bukhari 6728 reports Umar confronting Ali and al-Abbas with the maxim and Q59 fay', and both affirming the Prophet said it while disputing management.",
+      "source": "https://sunnah.com/bukhari:6728",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "claim_responses": [
+    {
+      "evidence_id": "R01-FOR-01",
+      "verdict": "disputed",
+      "grounds": "Accepted as a description of Twelver presentation in al-Tibyan/Majma' al-bayan and related sources, disputed as historical proof: Sunni Fadak reports frame a post-mortem inheritance share, not a witnessed lifetime gift or Fatima's possession."
+    },
+    {
+      "evidence_id": "R01-FOR-02",
+      "verdict": "accepted",
+      "grounds": "Accepted narrowly that al-Majlisi presents the khutba as famously transmitted; disputed implies Sunni authentication. Transmission fame in Bihar al-Anwar does not settle Sunni rijal assessment or prove the lifetime-gift premise."
+    },
+    {
+      "evidence_id": "R01-FOR-03",
+      "verdict": "accepted",
+      "grounds": "Bukhari 6725-6726 does report Abu Bakr invoking prophets' property as non-inherited sadaqa to Fatima and al-Abbas; the same context frames their demand as shares/inheritance from Fadak and Khaybar."
+    }
+  ],
+  "request_end": false,
+  "improvements": [
+    "Separate descriptive truth about Twelver sources from Sunni historical authentication, and address Bukhari 6728's Ali/al-Abbas affirmation directly."
+  ],
+  "submitted_at": "2026-12-30T07:50:05Z"
+}

@@ -1,0 +1,35 @@
+{
+  "round": 5,
+  "side": "AGAINST",
+  "argument": "I steelman my opponent's best case before closing. On Twelver doctrine summarised from al-Kulayni's al-Kafi and al-Mufid's al-Muqni'a, Q17:26 prompted a lifetime gift of Fadak to Fatima in 7/629, witnessed by Ali and Umm Ayman, and a completed gift is logically not 'what he leaves' at death. If proven, Abu Bakr's maxim would indeed misapply: it governs unbequeathed prophetic property, not property already alienated in his lifetime. I concede that conditional. It does not save the motion, because proof of its premise is disputed.\n\n(a) Gift versus inheritance. Sunni primary narrative presents no deed, prior possession litigation, or grant witnesses; Sahih al-Bukhari 6725, from Aisha via al-Zuhri and Urwa, frames Fatima and al-Abbas seeking 'their inheritance share' in Fadak and Khaybar, and Abu Bakr answering 'our property cannot be inherited, whatever we leave is charity,' adding he would not abandon the procedure he saw the Prophet follow in his lifetime. On the Sunni reading, the claim as litigated after 11/632 was mirath, with Fadak still administered as before. The Twelver gift reports, and the torn written confirmation, come through later Imami transmission with contested isnads; WikiShia is a secondary summary of that canon, not neutral corroboration. Q17:26 commands giving near relatives their due but names neither Fadak, Fatima, nor a transfer. In Sunni usul, displacing continuous administration requires bayyina acceptable across the shared record; a school-internal report does not meet that burden against Bukhari.\n\n(b) Authenticity versus application. In Sunni doctrine, represented by Ibn Hajar's Fath al-Bari, the maxim is authentic and acted upon: Abu Bakr's administration, and Ali and al-Abbas affirming the rule while disputing management, survived challenge. I acknowledge what cuts against me: Fatima's anger and silence until death in Bukhari 6725 show the ruling was experienced as injustice by her, and her sincerity is not in doubt. Sincerity, however, does not prove title.\n\nFinal position: what survives the opponent's best case is only a conditional — a proven lifetime gift would defeat the maxim's application. What does not survive is proof of the gift to a shared standard, nor Q59:6-7, assigning fay' to Allah and His Messenger for stated categories, establishing a prior specific alienation. Authenticity stands; application stands unless the unproven gift is assumed. Therefore, on evidence common to both schools, Fadak remained prophetic sadaqa administered as before, and Abu Bakr's refusal rested on a sound hadith correctly applied to the case as presented.",
+  "evidence": [
+    {
+      "id": "R05-AGAINST-01",
+      "round": 5,
+      "side": "AGAINST",
+      "claim": "Bukhari 6725 frames Fatima and al-Abbas seeking their inheritance share in Fadak and Khaybar, Abu Bakr citing 'our property cannot be inherited' and continuing the Prophet's lifetime administration.",
+      "source": "https://sunnah.com/bukhari:6725",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "claim_responses": [
+    {
+      "evidence_id": "R04-FOR-01",
+      "verdict": "disputed",
+      "grounds": "WikiShia is a secondary summary of contested Twelver transmissions from al-Kafi/al-Muqni'a, not shared proof; Bukhari 6725 frames the post-death demand as inheritance in Fadak/Khaybar with no gift deed, and the torn-confirmation story lacks corroboration in Sunni isnads."
+    },
+    {
+      "evidence_id": "R04-FOR-02",
+      "verdict": "accepted",
+      "grounds": "Accepted only as to Q59:6's textual capacity: fay' is assigned to the Messenger, who could dispose in his lifetime. Disputed as to inference: capacity does not prove a completed specific alienation of Fadak to Fatima; with Q59:7's categories it equally supports continued collective administration absent proven gift."
+    }
+  ],
+  "request_end": true,
+  "improvements": [
+    "FOR could strengthen the gift premise with an early, non-Twelver corroborating transmission or documentary evidence for witnesses and possession, rather than relying on WikiShia's summary of al-Kafi and al-Muqni'a.",
+    "FOR could address directly why Bukhari 6725's framing of the demand as miras, and continuous administration, does not undercut prior alienation if a gift had occurred.",
+    "Both sides could separate more cleanly the conditional logic (a proven gift would not be inherited) from the historical burden of proving that gift."
+  ],
+  "submitted_at": "2026-12-30T07:52:01Z"
+}

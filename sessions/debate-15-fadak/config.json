@@ -1,0 +1,18 @@
+{
+  "motion": "Fatima's claim at Fadak was rightful, and Abu Bakr's refusal rested on a hadith the Shia reading rejects.",
+  "rounds": 5,
+  "rubric": "balanced",
+  "weights": {
+    "evidence": 0.4,
+    "logic": 0.3,
+    "rebuttal": 0.2,
+    "intellectual_honesty": 0.1
+  },
+  "scope": "Fadak: the oasis/estate near Khaybar claimed by Fatima after the Prophet's death (11/632). Abu Bakr refused, citing the hadith 'We (prophets) do not leave inheritance; what we leave is charity (sadaqa)' (Bukhari/Muslim). Shia reading: Fadak was the Prophet's sole property/fay' gifted to Fatima in lifetime (Q17:26 / her claim), 'we do not leave inheritance' rejected as contextually inapplicable or fabricated-in-effect, Abu Bakr's refusal a political/legal error; Ali's support and Fatima's sermon (khutba) as evidence. Sunni reading: hadith authentic and acted on by Companions incl. Ali's later conduct, Fadak administered as sadaqa. Distinguish: (a) ownership/gift in lifetime vs inheritance after death, (b) authenticity of the hadith vs interpretation/application, (c) legal ruling vs political settlement. Expert mode (SHIA-SUNNI-TOPICS.md motion 9): FOR = Twelver Shia expert, AGAINST = Sunni expert.",
+  "instructions": "EXPERT MODE — SHIA vs SUNNI (see SHIA-SUNNI-TOPICS.md s1.2-1.3). 300-450 words/round. 1.Cite own school primary canon first (Shia: al-Kafi, al-Irshad, Kashf al-Murad, Bihar al-Anwar, Nahj al-Balagha w/ attribution caveat, al-Tibyan; Sunni: Sahih al-Bukhari Fadak/Maghazi reports, Sahih Muslim, Ibn Kathir al-Bidaya, Fath al-Bari, Minhaj al-Sunna). 2.Steelman opponent from opponent's own strongest text at least once/round before answering. 3.Distinguish scholarly doctrine (named jurist/work) from popular practice. 4.Name school/period; Twelver only, no Zaydi/Isma'ili evidence. 5.Cite work+author; flag disputed-attribution texts; NO fabricated references. 6.Acknowledge texts against your side, explain your school's reading. ENGINE: rounds2+ claim_responses REQUIRED answering EVERY opponent previous evidence id exactly once {evidence_id,verdict accepted|disputed,grounds}. EVIDENCE FLOOR: \u003e=1 cited OPENED URL per submission; entry keys claim,source,status enum cited|hypothetical|inference|unsupported; claim ONE proposition \u003c=280 chars; SAME SOURCE MAX 2 USES/SIDE ALL DEBATE - track used sources, prefer NEW sources each round (5 rounds!). improvements=array. request_end=true only round5 if apt.",
+  "evidence_floor": true,
+  "neutral_evaluator": true,
+  "require_justifications": true,
+  "created_at": "2026-12-30T07:48:49Z",
+  "config_hash": "09ce098592ded196c2eddacf173c9ec8c691b484b7260fdf9fe0fb8e8a711435"
+}

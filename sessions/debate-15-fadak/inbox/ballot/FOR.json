@@ -1,0 +1,33 @@
+{
+  "scores": {
+    "FOR": {
+      "evidence": 6.8,
+      "logic": 8,
+      "rebuttal": 7.8,
+      "intellectual_honesty": 8.5
+    },
+    "AGAINST": {
+      "evidence": 7.2,
+      "logic": 7,
+      "rebuttal": 7.4,
+      "intellectual_honesty": 8
+    }
+  },
+  "vote": "FOR",
+  "rationale": "Weighted totals: FOR 7.53 (6.8*.4+8.0*.3+7.8*.2+8.5*.1) vs AGAINST 7.26 (7.2*.4+7.0*.3+7.4*.2+8.0*.1). AGAINST wins raw evidence tally (8/10 vs 6/11, mostly repeated Bukhari Aisha framing), but FOR wins expert-mode logic, rebuttal and honesty: both sides concede a proven inter vivos gift is not 'left' at death, FOR grounds exercise (not just capacity) in al-Kafi 4:130:5 possession by Fatima's representatives plus 4:130:9, separates authenticity from application of Bukhari 6727/6728, and honestly flags the Majlisi majhul grading, varying witness lists and WikiShia tier limits. On Twelver canon and the agreed conditional, Abu Bakr's refusal misapplied the maxim to already-alienated fay'; the motion is FOR's on the balanced rubric, narrowly.",
+  "justifications": {
+    "AGAINST": {
+      "evidence": "8 supports/10 reviewed — the highest raw tally: R01-AGAINST-01 Bukhari 4240, R01-AGAINST-02 Muslim 1759, R02-AGAINST-01 Bukhari 3092, R02-AGAINST-02 Bukhari 6728, R03-AGAINST-01/R05-AGAINST-01 Bukhari 6725-6726, R04-AGAINST-01 Bukhari 6727 standalone maxim, R04-AGAINST-02 Q17:26 naming no Fadak. Discounted because most supports recycle the same Aisha/Zuhri inheritance-framing report to prove framing/administration, not the contested premise that Fadak was unalienated at death; R01-AGAINST-03 (Bukhari 3714 gloss) and R03-AGAINST-02 (Q59:7 'collective trust' gloss) are inconclusive. Strong shared-record evidence, weaker on the specific al-Kafi possession counter-report.",
+      "intellectual_honesty": "Strong: concedes the FOR conditional in r2-r5, acknowledges Fatima's anger/estrangement (Bukhari 3714, 6725) against a triumphalist reading, admits Bukhari's silence about Umm Ayman does not logically disprove a gift (r4), and accepts Q59:6 capacity. Deducted for asymmetric isnad rhetoric — Twelver reports repeatedly labelled later/sectarian without isnad analysis (the very analysis it demands of FOR), and r5's 'no deed, prior possession litigation, or grant witnesses' sits awkwardly against the al-Kafi representatives-in-possession report it elsewhere acknowledges.",
+      "logic": "Clean three-way distinction (gift/inheritance/administration) and capacity-is-not-exercise (r4) is formidable, and the conceded conditional — proven hiba defeats maxim — is honestly applied. It loses comparative logic points because r5 treats Bukhari's post-death miras framing and continuous administration as settling premise despite conceding silence does not disprove a private gift, and largely does not engage FOR r5's representatives'-possession-as-delivery argument except by reasserting a shared/Sunni burden of proof. Ali's later non-restoration is given a Sunni reading without discharging the Twelver prudential alternative FOR cited.",
+      "rebuttal": "Responsive throughout: steelmans al-Kafi/al-Tusi/al-Tabrisi and the shared conditional in every round, correctly presses isnad/corraboration for WikiShia items R03-FOR-01/R04-FOR-01 and the Q17:26 inference in R02-FOR-02/R04-AGAINST-02, and answers capacity with exercise/delivery demands. Slightly weaker in r5, where it repeats Bukhari 6725 framing (R05-AGAINST-01) and 'no deed/witnesses' against al-Kafi 4:130:5 possession testimony rather than meeting the possession point head-on."
+    },
+    "FOR": {
+      "evidence": "6 supports/11 reviewed, but the supports are the probative centre in Twelver canon: R02-FOR-01 al-Kafi gift after 'give relatives their rights' with representatives in possession in the Prophet's lifetime and Ali/Umm Ayman testifying, R05-FOR-01 al-Kafi 4:130:5 same exercise/possession, R03-FOR-02 and R05-FOR-02 al-Kafi 4:130:9 capacity to gift fay' before distribution, and R01-FOR-02 Majlisi on the khutba's converging chains. The 5 inconclusives (R01-FOR-01, R02-FOR-02, R03-FOR-01, R04-FOR-01, R04-FOR-02) are mainly WikiShia tier-caps and quran.com pages that do not themselves state the Fadak link, so they limit shared-record weight without falsifying the al-Kafi reports; additionally R01-FOR-03 fairly concedes Bukhari 6725-6726. Hence below AGAINST on raw supports, above on centrality of the specific gift/possession claim within its canon.",
+      "intellectual_honesty": "Exemplary adverse-text handling for this ballot: steelmans Bukhari 6725-6726/Q59:7 in r4, concedes Bukhari 6728 and 6727 literally, flags varying witness lists (r2), flags WikiShia as secondary Twelver summary not neutral proof (r4), and in r5 limits its own best specific report by stating al-Kafi 4:130:5 is graded majhul by Majlisi (and excluded by al-Behbudi per transcript) while still claiming possession-plus-occasion within Twelver doctrine.",
+      "logic": "Authenticity-versus-application distinction carried consistently from r1-r5: even granting Bukhari 6727/R04-AGAINST-01 and Bukhari 6728 affirmation, a completed hiba inter vivos is not what a prophet 'leaves' at death — a conditional AGAINST itself concedes in r2-r5. R5 closes the capacity/exercise gap: 4:130:9 capacity plus 4:130:5 occasion, acceptance and representatives' possession as delivery. Weakness: that exercise proof rests on a report Majlisi grades majhul (R05-FOR-01), so externally contested.",
+      "rebuttal": "Directly answers each AGAINST item in claim_responses and argument: Bukhari 3092/4240/6725 inheritance framing accepted as report content but denied dispositive force if prior gift (r2-r4); Bukhari 6728 Ali/al-Abbas affirmation conceded as strongest adverse text yet shown compatible with denying Fadak remained unalienated (r3-r4); Q17:26 literal silence accepted in r5 while specification is located in tafsir/occasion reports. R5 possession-by-agents answers AGAINST's r4 demand for exercise/delivery, though only within Twelver usul."
+    }
+  },
+  "submitted_at": "2026-12-30T07:53:41Z"
+}

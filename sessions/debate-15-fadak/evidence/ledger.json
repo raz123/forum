@@ -1,0 +1,300 @@
+{
+  "entries": [
+    {
+      "id": "R01-FOR-01",
+      "round": 1,
+      "side": "FOR",
+      "claim": "Twelver sources present Fadak as a lifetime gift to Fatima following Q 17:26, in her possession, proved by Ali and Umm Ayman.",
+      "source": "https://en.wikishia.net/view/Fadakiyya_Sermon",
+      "status": "cited",
+      "review": {
+        "outcome": "inconclusive",
+        "source": "https://en.wikishia.net/view/Fadakiyya_Sermon",
+        "note": "Page does present Fadak as granted after the relatives verse, in Fatima's possession, with Ali and Umm Ayman as witnesses to a gift not inheritance; but WikiShia/encyclopedia tier caps at inconclusive and this establishes only Twelver presentation, not historical proof. Counter-source checked: Bukhari 6725 frames a post-death inheritance request, which does not contradict that Twelver sources present a gift, so mixed/scope, not contradicts.",
+        "reviewed_at": "2026-12-30T07:53:03Z"
+      }
+    },
+    {
+      "id": "R01-FOR-02",
+      "round": 1,
+      "side": "FOR",
+      "claim": "Al-Majlisi calls Fatima's Fadak sermon a famous khutba transmitted by Shia and Sunni authorities through converging chains.",
+      "source": "https://lib.eshia.ir/11008/29/215",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://lib.eshia.ir/11008/29/215",
+        "note": "Majlisi text on page states this khutba is among the famous sermons narrated by al-khassa and al-amma (Shia and Sunni) with converging chains (asānīd mutaḍāfira), matching the claim as written.",
+        "reviewed_at": "2026-12-30T07:53:03Z"
+      }
+    },
+    {
+      "id": "R01-FOR-03",
+      "round": 1,
+      "side": "FOR",
+      "claim": "Bukhari 6725-6726 reports Abu Bakr telling Fatima and al-Abbas that prophets' property is not inherited and what they leave is charity.",
+      "source": "https://sunnah.com/bukhari:6725",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://sunnah.com/bukhari:6725",
+        "note": "Text fetched: Fatima and al-Abbas sought Fadak/Khaybar; Abu Bakr quoted 'Our property cannot be inherited, and whatever we leave is to be spent in charity' and kept Prophetic administration.",
+        "reviewed_at": "2026-12-30T07:53:03Z"
+      }
+    },
+    {
+      "id": "R01-AGAINST-01",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "Bukhari 4240-4241 frames Fatima's request as inheritance from Fadak and Abu Bakr's refusal as citing 'we are not inherited; what we leave is charity'.",
+      "source": "https://sunnah.com/bukhari:4240",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://sunnah.com/bukhari:4240",
+        "note": "Bukhari 4240-4241 asks for Fatima's inheritance from fay' at Medina/Fadak/Khaybar khumus and Abu Bakr refuses citing 'Our property is not inherited. Whatever we leave is Sadaqa.' Counter-source checked: al-Kafi/thaqalayn lifetime-gift account; it does not contradict what Bukhari frames, only disputes its sufficiency as historical settlement, so the framing claim as written is supported.",
+        "reviewed_at": "2026-12-30T07:53:03Z"
+      }
+    },
+    {
+      "id": "R01-AGAINST-02",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "Muslim 1759a independently transmits the same Aisha report, Abu Bakr's hadith citation, and his pledge not to alter the sadaqa from its Prophetic administration.",
+      "source": "https://sunnah.com/muslim:1759",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://sunnah.com/muslim:1759",
+        "note": "Muslim 1759a transmits Aisha's report, Abu Bakr's 'We do not have heirs; what we leave is charity,' and pledge not to change the sadaqa from its Prophetic condition. Counter-source checked: al-Kafi lifetime-gift report; it does not contradict Muslim's transmission content, only its applicability, so supported as written.",
+        "reviewed_at": "2026-12-30T07:53:03Z"
+      }
+    },
+    {
+      "id": "R01-AGAINST-03",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "A text against a purely political reading of anger is Bukhari 3714: 'Fatima is a part of me, and he who makes her angry makes me angry.'",
+      "source": "https://sunnah.com/bukhari:3714",
+      "status": "cited",
+      "review": {
+        "outcome": "inconclusive",
+        "source": "https://sunnah.com/bukhari:3714",
+        "note": "Quote fetched verbatim: 'Fatima is a part of me, and he who makes her angry makes me angry.' The further gloss that this is against a purely political reading of anger is interpretive inference not established verbatim by the hadith text alone, so bundled claim is inconclusive.",
+        "reviewed_at": "2026-12-30T07:53:03Z"
+      }
+    },
+    {
+      "id": "R02-FOR-01",
+      "round": 2,
+      "side": "FOR",
+      "claim": "Al-Kafi, Fay'/Anfal chapter: after 'Give the relatives their rights,' the Prophet gave possession of Fadak to Fatima, her representatives lived there in his lifetime, and Abu Bakr expelled them despite Ali and Umm Ayman testifying for her.",
+      "source": "http://gadir.free.fr/eng/books/Kafi/html/eng/books/hadith/al-kafi/part4/part4-ch130.htm",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "http://gadir.free.fr/eng/books/Kafi/html/eng/books/hadith/al-kafi/part4/part4-ch130.htm",
+        "note": "Al-Kafi chapter text fetched: after 'Give the relatives their rights' revelation specifies giving Fadak possession to Fatima, she accepts, her representatives live there in Prophet's lifetime, Abu Bakr expels them, Ali and Umm Ayman testify for her. Counter-source checked: Bukhari 6725 inheritance framing; it does not contradict al-Kafi's content as a source-content claim, though it contests historical probativity.",
+        "reviewed_at": "2026-12-30T07:53:03Z"
+      }
+    },
+    {
+      "id": "R02-FOR-02",
+      "round": 2,
+      "side": "FOR",
+      "claim": "Qur'an 17:26 commands: 'Give to close relatives their due, as well as the poor and needy travellers,' the verse Twelver exegesis links to the grant of Fadak to Fatima.",
+      "source": "https://quran.com/17/26",
+      "status": "cited",
+      "review": {
+        "outcome": "inconclusive",
+        "source": "https://quran.com/17/26",
+        "note": "Verse wording verified: 'Give to close relatives their due, as well as the poor and needy travellers.' But the page does not link the verse to a Fadak grant; that Twelver exegetical specification is not on the fetched quran.com page. Counter-source checked: Q59:7 collective fay' categories, which do not contradict the verse wording but leave the Fadak link unestablished by this source, so bundled claim is inconclusive.",
+        "reviewed_at": "2026-12-30T07:53:03Z"
+      }
+    },
+    {
+      "id": "R02-AGAINST-01",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "Bukhari 3092 frames Fatima's request as inheritance from fay' at Khaybar and Fadak, refused under the prophets-leave-sadaqa maxim, with Umar retaining Khaybar and Fadak as sadaqa under the ruler.",
+      "source": "https://sunnah.com/bukhari:3092",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://sunnah.com/bukhari:3092",
+        "note": "Bukhari 3092-3093: Fatima asks inheritance share from fay', Khaybar and Fadak, refused under prophets-leave-sadaqa maxim; Umar gives Medina sadaqa to Ali/Abbas but retains Khaybar/Fadak as sadaqa under the ruler. Counter-source checked: al-Kafi prior lifetime gift; it does not contradict Bukhari's framing or Umar's retention as reported, so supported as written.",
+        "reviewed_at": "2026-12-30T07:53:03Z"
+      }
+    },
+    {
+      "id": "R02-AGAINST-02",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "Bukhari 6728 reports Umar confronting Ali and al-Abbas with the maxim and Q59 fay', and both affirming the Prophet said it while disputing management.",
+      "source": "https://sunnah.com/bukhari:6728",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://sunnah.com/bukhari:6728",
+        "note": "Bukhari 6728: Umar invokes maxim and Q59 fay' to Ali and al-Abbas; both affirm Prophet said it; dispute is over management/condition of administration. Counter-source checked: al-Kafi gift account; it does not contradict Ali/al-Abbas affirming the maxim in this report, so supported as written.",
+        "reviewed_at": "2026-12-30T07:53:03Z"
+      }
+    },
+    {
+      "id": "R03-FOR-01",
+      "round": 3,
+      "side": "FOR",
+      "claim": "WikiShia, citing al-Saduq's 'Uyun akhbar al-Rida and al-Tusi's al-Tibyan, reports Shia narrations that after Q17:26 the Prophet gifted Fadak to Fatima and her children.",
+      "source": "https://en.wikishia.net/view/Qur%27an_17:26",
+      "status": "cited",
+      "review": {
+        "outcome": "inconclusive",
+        "source": "https://en.wikishia.net/view/Qur%27an_17:26",
+        "note": "Page does report Shia narrations that after Q17:26 Prophet gifted Fadak to Fatima and her children, with footnote citing al-Saduq Uyun akhbar al-Rida and al-Tusi al-Tibyan; but WikiShia/encyclopedia tier caps at inconclusive for this broader content. Counter-source checked: Bukhari inheritance/administration framing, which does not contradict that WikiShia reports such narrations, so inconclusive rather than contradicts.",
+        "reviewed_at": "2026-12-30T07:53:03Z"
+      }
+    },
+    {
+      "id": "R03-FOR-02",
+      "round": 3,
+      "side": "FOR",
+      "claim": "Al-Kafi 4:130:9 states the Imam, exemplarily the Prophet, may give gifts and grants from fay' before the shares are distributed.",
+      "source": "https://thaqalayn.com/hadith/1/4/130/9",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://thaqalayn.com/hadith/1/4/130/9",
+        "note": "Thaqalayn text fetched: 'The Imam has the right before the distribution to spend from booties, give as gift, grants...' and Messenger referenced; this establishes the general capacity rule as claimed, not that Fadak was exercised. Counter-source checked: Bukhari 6725; it contains no statement contradicting al-Kafi's stated rule.",
+        "reviewed_at": "2026-12-30T07:53:03Z"
+      }
+    },
+    {
+      "id": "R03-AGAINST-01",
+      "round": 3,
+      "side": "AGAINST",
+      "claim": "Bukhari 6725-6726 frames Fatima and al-Abbas requesting their inheritance share, namely Fadak and Khaybar, and Abu Bakr answering with 'what we leave is charity' and continuing the Prophet's administration.",
+      "source": "https://sunnah.com/bukhari:6726",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://sunnah.com/bukhari:6726",
+        "note": "Bukhari 6725-6726 fetched via 6726 URL: Fatima and al-Abbas seek inheritance share in Fadak/Khaybar; Abu Bakr answers 'what we leave is charity' and will not leave Prophetic procedure. Counter-source checked: al-Kafi lifetime gift; it does not contradict Bukhari's framing as written, only its dispositive force.",
+        "reviewed_at": "2026-12-30T07:53:03Z"
+      }
+    },
+    {
+      "id": "R03-AGAINST-02",
+      "round": 3,
+      "side": "AGAINST",
+      "claim": "Q59:7 assigns fay' gains to Allah, the Messenger, near relatives, orphans, the poor and needy travellers, as a collective trust category, not solely to one private holder.",
+      "source": "https://quran.com/59/7",
+      "status": "cited",
+      "review": {
+        "outcome": "inconclusive",
+        "source": "https://quran.com/59/7",
+        "note": "Verse lists fay' gains for Allah, Messenger, close relatives, orphans, poor and needy travellers. The added characterisation 'as a collective trust category, not solely to one private holder' is interpretive gloss not verbatim in the verse. Counter-source checked: Q59:6/thaqalayn 4:130:9 on Messenger/Imam disposition before distribution; mixed scope, does not establish opposite, so inconclusive.",
+        "reviewed_at": "2026-12-30T07:53:03Z"
+      }
+    },
+    {
+      "id": "R04-FOR-01",
+      "round": 4,
+      "side": "FOR",
+      "claim": "WikiShia, citing al-Kafi and al-Muqni'a, dates the Prophet's gift of Fadak to Fatima after Q17:26 in 7/629, with Ali and Umm Ayman witnessing and Abu Bakr's written confirmation torn up.",
+      "source": "https://en.wikishia.net/view/Fadak",
+      "status": "cited",
+      "review": {
+        "outcome": "inconclusive",
+        "source": "https://en.wikishia.net/view/Fadak",
+        "note": "WikiShia page timeline/narrative does mention grant after conquest/Q17:26 context, Ali and Umm Ayman witnessing, and Umar tearing Abu Bakr's written confirmation, citing al-Kafi/al-Muqni'a among notes; but encyclopedia tier caps at inconclusive and this is secondary Twelver presentation. Counter-source checked: Bukhari 6725 inheritance framing with no gift deed; it does not contradict what WikiShia reports, so inconclusive not contradicts.",
+        "reviewed_at": "2026-12-30T07:53:03Z"
+      }
+    },
+    {
+      "id": "R04-FOR-02",
+      "round": 4,
+      "side": "FOR",
+      "claim": "Q59:6 describes fay' gains turned over to Allah's Messenger, grounding the Twelver claim that the Prophet could dispose of Fadak in his lifetime before collective distribution.",
+      "source": "https://quran.com/59/6",
+      "status": "cited",
+      "review": {
+        "outcome": "inconclusive",
+        "source": "https://quran.com/59/6",
+        "note": "Verse verified: gains Allah turned over to His Messenger. The claim that this grounds the specific Twelver lifetime-disposition-before-distribution argument is not stated on quran.com page; bundled verse-plus-inference is not fully verbatim-supported, so inconclusive.",
+        "reviewed_at": "2026-12-30T07:53:03Z"
+      }
+    },
+    {
+      "id": "R04-AGAINST-01",
+      "round": 4,
+      "side": "AGAINST",
+      "claim": "Bukhari 6727, from Aisha, transmits as a standalone Prophetic statement: 'Our (Apostles') property should not be inherited, and whatever we leave, is to be spent in charity.'",
+      "source": "https://sunnah.com/bukhari:6727",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://sunnah.com/bukhari:6727",
+        "note": "Standalone text fetched verbatim: Prophet said 'Our (Apostles') property should not be inherited, and whatever we leave, is to be spent in charity.'",
+        "reviewed_at": "2026-12-30T07:53:03Z"
+      }
+    },
+    {
+      "id": "R04-AGAINST-02",
+      "round": 4,
+      "side": "AGAINST",
+      "claim": "Q17:26 reads 'Give to close relatives their due, as well as the poor and needy travellers' — it names no Fadak, gift, or transfer, so specification to a Fadak grant is exegetical inference.",
+      "source": "https://quran.com/17/26",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://quran.com/17/26",
+        "note": "Fetched verse reads 'Give to close relatives their due, as well as the poor and needy travellers' and names no Fadak, gift or transfer; the narrow textual claim that Fadak specification is exegetical inference from this wording is established by the page text.",
+        "reviewed_at": "2026-12-30T07:53:03Z"
+      }
+    },
+    {
+      "id": "R05-FOR-01",
+      "round": 5,
+      "side": "FOR",
+      "claim": "Al-Kafi reports (4:130:5, graded majhul by Majlisi): after Q17:26 descended on Fadak taken without horses/rider, revelation specified giving Fadak to Fatima, she accepted, and her representatives lived there in the Prophet's lifetime.",
+      "source": "https://thaqalayn.com/hadith/1/4/130/5",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://thaqalayn.com/hadith/1/4/130/5",
+        "note": "Text fetched: Fadak came without horses/riders, verse revealed, Prophet told Fatima Allah commanded giving her possession, she accepted, representatives lived there in his lifetime; grading section on page shows Majlisi grading majhul (Arabic). Supports claim as written.",
+        "reviewed_at": "2026-12-30T07:53:03Z"
+      }
+    },
+    {
+      "id": "R05-FOR-02",
+      "round": 5,
+      "side": "FOR",
+      "claim": "Al-Kafi 4:130:9: the Imam may give as gift/grants from fay' before distribution, establishing the Prophet's capacity for an inter vivos Fadak grant.",
+      "source": "https://thaqalayn.com/hadith/1/4/130/9",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://thaqalayn.com/hadith/1/4/130/9",
+        "note": "Same hadith 9 text: Imam may spend/give as gift and grants from fay' before shares fall/distribution, with Messenger as exemplar in Arabic/English, directly establishing the stated capacity.",
+        "reviewed_at": "2026-12-30T07:53:04Z"
+      }
+    },
+    {
+      "id": "R05-AGAINST-01",
+      "round": 5,
+      "side": "AGAINST",
+      "claim": "Bukhari 6725 frames Fatima and al-Abbas seeking their inheritance share in Fadak and Khaybar, Abu Bakr citing 'our property cannot be inherited' and continuing the Prophet's lifetime administration.",
+      "source": "https://sunnah.com/bukhari:6725",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://sunnah.com/bukhari:6725",
+        "note": "Fetched text: Fatima and al-Abbas seek inheritance share in Fadak/Khaybar, Abu Bakr cites 'our property cannot be inherited' and continues Prophet's lifetime administration.",
+        "reviewed_at": "2026-12-30T07:53:04Z"
+      }
+    }
+  ],
+  "frozen": true,
+  "frozen_at": "2026-12-30T07:53:04Z"
+}
