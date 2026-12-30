@@ -1,0 +1,33 @@
+{
+  "round": 2,
+  "side": "AGAINST",
+  "argument": "Rebuttal 1 — the CRBugBench headline does not show parity. FACT: the paper itself (Yang et al., arXiv 2610.13668, opened this session) says the best agent catches 71.9% of human-verified bugs within its top-five comments, so roughly 28% of bugs humans already caught still slip past the agent's top five. The benchmark measures recall of known bugs only — not false positives, not intent, not style. Its abstract also states agents show 'sharp performance drops on proprietary industry repositories where project context is more often needed' — repositories squarely inside this motion's scope. INTERPRETATION: calling this the 'last mile, not a lifeline' is a prediction, not evidence; the paper's own guidance is to scale review effort to PR complexity, which presupposes human judgment. Rebuttal 2 — the burden shift fails. 'My opponent must show human reviewers currently hold that line better at scale' inverts the motion: obsolete means automated tools cover all four functions at least as well, so FOR owes parity across correctness, security, style, and intent — not merely a rising trend. Extrapolating five months of recall gains to full parity is interpretation, not fact. Rebuttal 3 — the field study (16 tools, 178 repos, 22,000 comments) shows adoption, not adequacy. FACT: it shows usage and that AI comments influence changes. INTERPRETATION: influence is not correctness, and with no human-review counterfactual, comments that drive wrong changes are a hazard, not parity. CONCESSIONS: style, formatting, linting, and dependency scanning are machine-covered; human review suffers fatigue and rubber-stamping; sampling human scrutiny where risk concentrates is good practice. But that equilibrium is a redesigned gate, not obsolescence — deciding where risk concentrates is itself the intent judgment that requires a person with authority to block merge. New fact: Cihan et al. (arXiv 2505.20206, opened this session) tested GPT-4o and Gemini 2.0 Flash on 492 code blocks; correctness was classified correctly only 68.50% and 63.89% of the time, declining without problem descriptions, and the authors propose a human-in-the-loop process. Correctness parity is not established. Assistants have transformed review; the gate remains.",
+  "evidence": [
+    {
+      "id": "R02-AGAINST-01",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "Best review agent catches 71.9% of human-verified bugs within its top-five comments (up from 47.7%) and shows sharp performance drops on proprietary industry repositories where project context is more often needed",
+      "source": "https://arxiv.org/abs/2610.13668",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R02-AGAINST-02",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "GPT-4o and Gemini 2.0 Flash correctly classified code correctness 68.50% and 63.89% of the time on 492 AI-generated code blocks; authors propose a human-in-the-loop LLM code review process",
+      "source": "https://arxiv.org/abs/2505.20206",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "request_end": false,
+  "improvements": [
+    "My correctness-parity numbers (Cihan et al.) come from AI-generated and HumanEval code blocks, not production diffs — opponent can argue limited scope fit.",
+    "I assert CRBugBench lacks false-positive/precision data but did not open the full paper to confirm; only the abstract was checked.",
+    "No direct head-to-head human-vs-AI review study is cited this round; the intent argument remains conceptual (interpretation) rather than empirically measured.",
+    "Conceding 'sampled scrutiny' gives opponent ground to redefine obsolete-as-standard; I counter it but a judge may find the redefinition persuasive."
+  ],
+  "submitted_at": "2026-12-30T05:50:13Z"
+}

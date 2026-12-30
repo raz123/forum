@@ -1,0 +1,19 @@
+{
+  "scores": {
+    "FOR": {
+      "evidence": 7,
+      "logic": 6,
+      "rebuttal": 6.5,
+      "intellectual_honesty": 8
+    },
+    "AGAINST": {
+      "evidence": 7.5,
+      "logic": 8,
+      "rebuttal": 8.5,
+      "intellectual_honesty": 8.5
+    }
+  },
+  "vote": "AGAINST",
+  "rationale": "All 12 ledger supports verify for both sides, so evidence is scored on fit and argumentative use. FOR's CRBugBench and GitHub-Actions citations are accurate but do not clear the motion's four-function bar: the field study shows adoption, not adequacy, and there is no head-to-head human-vs-agent review study. AGAINST's OpenStack/Qt security study (full-text verified, 534 real review files) is the most on-task evidence, and AGAINST turned FOR's own headline (CRBugBench 71.9% top-5, ~28% residual, sharp proprietary-repo drops) plus the new Cihan et al. figures (68.50%/63.89% correctness classification) into a parity-defeating scoreboard. Logic: FOR's cleanest move was showing Pearce et al. studies generation, not review, and the intent-symmetry point (the human diff-reader also lacks off-repo requirements) has force; but FOR accepted the parity burden and then conceded security parity unproven and correctness parity refuted on that task, yet still declared the motion won 'on balance' — a verdict outrunning its own premises. AGAINST's burden-inversion rebuttal (FOR owes parity, not trajectory), its 'adoption is not adequacy' point, and its demonstration that 'sampled escalation' is a re-targeted gate rather than obsolescence (deciding where risk concentrates is itself intent judgment) are the debate's strongest inferences. Rebuttal: AGAINST answered every FOR point by name and got the decisive last functional word; FOR rebutted Pearce and intent well but never neutralized the security gap it conceded. Honesty: both sides ran exceptionally candid improvement lists — FOR's round-3 disclosure even concedes security parity unproven, the definitional nature of its 'obsolete = not applied to every diff' framing, and that its adoption evidence shows usage not adequacy; AGAINST admits its security evidence is dated, that its case partly rests on absence of parity (an argument from ignorance), and that its Cihan figures likely understate agentic performance. The small honesty gap reflects that FOR's disclosures are equally forthright, but its affirmative verdict sits atop gaps it itself conceded as unrefuted. Weighted: FOR 6.70, AGAINST 7.95 — vote AGAINST.",
+  "submitted_at": "2026-12-30T06:02:04Z"
+}

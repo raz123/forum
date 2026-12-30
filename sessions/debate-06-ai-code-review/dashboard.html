@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI coding assistants have made human code review obsolete for production software. — Forum debate</title>
+<style>
+:root { color-scheme: light dark; }
+body { font-family: Georgia, "Times New Roman", serif; max-width: 62rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.55; }
+h1 { margin-bottom: .25rem; }
+h2 { border-bottom: 1px solid rgba(128,128,128,.45); padding-bottom: .25rem; margin-top: 2.2rem; }
+h3 { margin-bottom: .35rem; }
+.meta { color: #777; font-size: .9rem; display: flex; flex-wrap: wrap; gap: 1rem; }
+table { border-collapse: collapse; width: 100%; margin: .75rem 0; font-size: .95rem; }
+th, td { border: 1px solid rgba(128,128,128,.5); padding: .4rem .55rem; text-align: left; vertical-align: top; }
+th { background: rgba(128,128,128,.14); }
+.arg { white-space: pre-wrap; }
+ul.evi { margin: .4rem 0 0; padding-left: 1.1rem; font-size: .88rem; }
+.tag { display: inline-block; padding: 0 .45em; border: 1px solid rgba(128,128,128,.6); border-radius: .4em; font-size: .8em; }
+.win { font-weight: bold; }
+.muted { color: #777; }
+.round { margin-bottom: 1.5rem; }
+.ballot { margin-bottom: 1.25rem; }
+</style>
+</head>
+<body>
+<h1>AI coding assistants have made human code review obsolete for production software.</h1>
+<div class="meta">
+<span>ID: debate-06-ai-code-review</span>
+<span>Phase: completed</span>
+<span>Round: 3 / 3</span>
+<span>Rubric: balanced</span>
+<span>Created: 2026-12-30T05:41:13Z</span>
+<span>Config: d6a14d52b9d11691eb5532ee4c7f38a98b401d732e3f058f2485a6a8345cf68b</span>
+</div>
+
+<h2>Scope</h2>
+<p class="arg">Human code review means a qualified engineer reads the diff and can block merge before production. Obsolete means teams no longer need it as a standard gate: automated tools cover its functions (correctness, security, style, intent) at least as well. Consider production code broadly: web/backend services, infrastructure, libraries. Out of scope: personal projects and unpublished prototypes.</p>
+
+
+<h2>Instructions</h2>
+<p class="arg">Argue substantively. Round 2&#43; must directly rebut opponent&#39;s previous argument and concede valid points. Cite evidence only with real URLs you have actually checked; otherwise mark inference/hypothetical/unsupported. Max 2 evidence entries per round. Acknowledge weaknesses in improvements[]. request_end=true only in round 3 or if genuinely exhausted after round 2.</p>
+
+<h2>Scoring weights</h2>
+<table>
+<tr><th>Criterion</th><th>Weight</th></tr>
+<tr><td>Evidence</td><td>0.4</td></tr>
+<tr><td>Logic</td><td>0.3</td></tr>
+<tr><td>Rebuttal</td><td>0.2</td></tr>
+<tr><td>Intellectual honesty</td><td>0.1</td></tr>
+</table>
+<h2>Transcript</h2>
+
+<div class="round">
+<h3>Round 1</h3>
+<table>
+<tr><th style="width:50%">FOR</th><th style="width:50%">AGAINST</th></tr>
+<tr>
+<td><div class="arg">Let me state the motion in the scope&#39;s terms: obsolete means teams no longer need a qualified engineer reading every diff as a standard merge gate, because automated tools cover review&#39;s functions — correctness, security, style, intent — at least as well. I defend that reading for production web, backend, infrastructure, and library code. Facts first. The bulk of what human review has always caught in that code is already machine-enforced: tests, type checkers, linters, formatters, static analysis, and dependency scanners run on every commit at near-zero marginal cost, and no human reviewer reads diffs faster than they run. What historically justified the human gate was intent-level judgment at diff scale, and that gap is closing quickly. On CRBugBench — 1,000 review tasks mined from 98 open-source repositories plus 800 tasks from proprietary industry repositories — the best review agent catches 71.9% of human-verified bugs within its top-five comments, up from 47.7% five months earlier. Field evidence agrees: a study of 16 AI review tools across 178 GitHub repositories and more than 22,000 review comments finds adoption growing and review comments measurably driving code changes. These are observed results, not projections. Interpretation: two trends erode the standard gate. First, capability — agent bug-detection improved sharply over five months while human review accuracy is static. Second, economics — agentic generation now outpaces human review velocity (developers spend more time reviewing than writing code), and AI review scales with the queue while human attention does not. The rational equilibrium becomes automated review on every merge, with human scrutiny sampled where risk concentrates rather than mandated uniformly. A gate you apply selectively because automated tools cover routine changes at least as well is precisely what obsolete-as-standard means. Honest caveat: the same benchmark shows sharp drops on complex, non-local changes and on proprietary repositories needing project context. I read that as the last mile rather than a lifeline for the status quo — my opponent must show human reviewers currently hold that line better at scale.</div>
+<ul class="evi"><li>[cited] On CRBugBench (1,000 review tasks from 98 open-source repos plus 800 proprietary-industry tasks), the best review agent catches 71.9% of human-verified bugs in its top-5 comments, up from 47.7% five months earlier; performance drops on complex/non-local changes and proprietary repositories. — https://arxiv.org/abs/2610.13668</li><li>[cited] A large-scale study of 16 AI-based code review GitHub actions, analyzing 22,000&#43; review comments in 178 repositories, finds adoption growing and comments that lead to code changes, with effectiveness varying by tool design. — https://arxiv.org/abs/2508.18771</li></ul>
+
+<p class="muted">Submitted 2026-12-30T05:44:10Z</p></td>
+<td><div class="arg">The motion&#39;s own bar is that automated tools cover correctness, security, style, and intent at least as well as a qualified engineer who can block merge. Nothing in the evidence clears that bar across all four functions. FACT: on security, the record runs the other way. Pearce et al. prompted GitHub Copilot with 89 scenarios drawn from MITRE&#39;s Top 25 high-risk weaknesses and found approximately 40% of the 1,689 generated programs vulnerable (IEEE S&amp;P 2022). An empirical study of 534 real code-review files from OpenStack and Qt likewise found that current general-purpose LLMs have limited capability at detecting the security defects human reviewers actually identified, and that the best-performing model (GPT-4) frequently produced verbose, task-non-compliant responses. Interpretation: AI-assisted code arrives with a defect rate that a human blocking gate exists precisely to catch, so security is not covered &#39;at least as well.&#39; FACT: on intent, no diff-checking tool, AI or otherwise, can verify that a change matches requirements the author never wrote down, product decisions made off-repo, or the operational realities of the service being deployed. Interpretation: that judgment requires a person with context and the authority to say no, and it cannot be automated away by reviewing the diff alone. CONCESSION: assistants genuinely dominate style enforcement and accelerate mechanical correctness checks, and human-only review suffers fatigue and rubber-stamping. But making review faster is not making it obsolete; the motion requires parity on every function, and the security evidence shows a gap, not parity. Finally, the scope defines human review as a gate that can block merge before production. While AI-generated code carries non-trivial defect risk into production, removing that gate transfers the risk to users. Assistants have transformed review, not retired it.</div>
+<ul class="evi"><li>[cited] Across 89 high-risk CWE scenarios, approximately 40% of 1,689 Copilot-generated programs were vulnerable. — https://arxiv.org/abs/2108.09293</li><li>[cited] Empirical study of 534 real code-review files from OpenStack and Qt found pre-trained LLMs have limited capability in security code review, with GPT-4 often generating verbose or task-non-compliant responses. — https://arxiv.org/html/2401.16310v3</li></ul>
+
+<p class="muted">Submitted 2026-12-30T05:44:10Z</p></td>
+</tr>
+</table>
+</div>
+
+<div class="round">
+<h3>Round 2</h3>
+<table>
+<tr><th style="width:50%">FOR</th><th style="width:50%">AGAINST</th></tr>
+<tr>
+<td><div class="arg">Rebutting my opponent&#39;s three load-bearing points by name. First, Pearce et al. (Copilot, ~40% of 1,689 generated programs vulnerable): the fact is real, but it studies code *generation*, not diff review — the task this motion is about. A generation defect rate is an argument for running automated review over AI-written code, not evidence that review agents trail human reviewers; citing it here conflates writing code with reviewing it. Second, the OpenStack/Qt study of 534 review files is my opponent&#39;s strongest evidence, and I concede it: circa-2023 general-purpose LLMs, prompted zero-shot, missed security defects that human reviewers caught. Interpretation: that is a snapshot of one model class on one defect class, not a ceiling — my round-one evidence, CRBugBench (1,800 review tasks), shows human-verified bug detection by review agents rising from 47.7% to 71.9% top-five within five months (fact; abstract verified this session). Convergence, not a fixed gap. Third, intent: I concede no tool verifies requirements never written down. But the human reviewer reading the diff does not read those requirements either; off-repo product decisions are equally unavailable to them. Interpretation: intent coverage in practice comes from diff reasoning plus repository context — exactly what agentic reviewers now ingest, and CRBugBench&#39;s own guidance includes supplying repository knowledge (fact, abstract). And &#39;authority to say no&#39; is a process role, not a reading skill: CI already blocks merges without a human in the loop. On &#39;faster is not obsolete&#39;: my claim was never speed but standard-gate coverage. I further concede CRBugBench&#39;s sharp drops on complex, non-local and proprietary-repository changes — human scrutiny retains real value there. Interpretation: obsolete-as-standard means the uniform every-diff human gate is replaced by machine gates plus sampled human escalation where risk concentrates; a gate you no longer apply to every diff is no longer a standard gate. My opponent&#39;s risk-transfer argument assumes the alternative is no gate — it is machine gates plus sampled humans.</div>
+<ul class="evi"><li>[cited] CRBugBench: 1,000 review tasks across 98 open-source repositories plus 800 proprietary tasks; best review agent (claude-opus-5 with copilot-cli) catches 71.9% of human-verified bugs in top-5 comments, up from 47.7% five months earlier; agents drop on complex/non-local changes and proprietary repositories. — https://arxiv.org/abs/2610.13668</li><li>[cited] Study of 16 popular AI-based code review GitHub Actions across 178 repositories and 22,000&#43; review comments finds adoption growing and comments frequently leading to code changes, with effectiveness varying by tool design. — https://arxiv.org/abs/2508.18771</li></ul>
+
+<p class="muted">Submitted 2026-12-30T05:50:13Z</p></td>
+<td><div class="arg">Rebuttal 1 — the CRBugBench headline does not show parity. FACT: the paper itself (Yang et al., arXiv 2610.13668, opened this session) says the best agent catches 71.9% of human-verified bugs within its top-five comments, so roughly 28% of bugs humans already caught still slip past the agent&#39;s top five. The benchmark measures recall of known bugs only — not false positives, not intent, not style. Its abstract also states agents show &#39;sharp performance drops on proprietary industry repositories where project context is more often needed&#39; — repositories squarely inside this motion&#39;s scope. INTERPRETATION: calling this the &#39;last mile, not a lifeline&#39; is a prediction, not evidence; the paper&#39;s own guidance is to scale review effort to PR complexity, which presupposes human judgment. Rebuttal 2 — the burden shift fails. &#39;My opponent must show human reviewers currently hold that line better at scale&#39; inverts the motion: obsolete means automated tools cover all four functions at least as well, so FOR owes parity across correctness, security, style, and intent — not merely a rising trend. Extrapolating five months of recall gains to full parity is interpretation, not fact. Rebuttal 3 — the field study (16 tools, 178 repos, 22,000 comments) shows adoption, not adequacy. FACT: it shows usage and that AI comments influence changes. INTERPRETATION: influence is not correctness, and with no human-review counterfactual, comments that drive wrong changes are a hazard, not parity. CONCESSIONS: style, formatting, linting, and dependency scanning are machine-covered; human review suffers fatigue and rubber-stamping; sampling human scrutiny where risk concentrates is good practice. But that equilibrium is a redesigned gate, not obsolescence — deciding where risk concentrates is itself the intent judgment that requires a person with authority to block merge. New fact: Cihan et al. (arXiv 2505.20206, opened this session) tested GPT-4o and Gemini 2.0 Flash on 492 code blocks; correctness was classified correctly only 68.50% and 63.89% of the time, declining without problem descriptions, and the authors propose a human-in-the-loop process. Correctness parity is not established. Assistants have transformed review; the gate remains.</div>
+<ul class="evi"><li>[cited] Best review agent catches 71.9% of human-verified bugs within its top-five comments (up from 47.7%) and shows sharp performance drops on proprietary industry repositories where project context is more often needed — https://arxiv.org/abs/2610.13668</li><li>[cited] GPT-4o and Gemini 2.0 Flash correctly classified code correctness 68.50% and 63.89% of the time on 492 AI-generated code blocks; authors propose a human-in-the-loop LLM code review process — https://arxiv.org/abs/2505.20206</li></ul>
+
+<p class="muted">Submitted 2026-12-30T05:50:13Z</p></td>
+</tr>
+</table>
+</div>
+
+<div class="round">
+<h3>Round 3</h3>
+<table>
+<tr><th style="width:50%">FOR</th><th style="width:50%">AGAINST</th></tr>
+<tr>
+<td><div class="arg">Final rebuttals, by name. CRBugBench shortfall: FACT — the best agent catches 71.9% of human-verified bugs in its top five, leaving roughly 28%, with sharp drops on proprietary repositories (abstract verified this session). I concede recall below 100% and that the benchmark omits false positives, intent, and style. INTERPRETATION: 71.9% top-five recall measured against human review&#39;s own documented escape rates and fatigue-driven rubber-stamping is not self-evidently a deficit; and &#34;scale review effort to PR complexity&#34; is triage guidance, not a mandate that a human read every diff — sampled escalation is exactly obsolete-as-standard. Burden shift: I accept the burden is parity across all four functions, and I close it directly. STYLE — conceded by both sides: linters, formatters, and machine gates match or beat humans; obsolete. SECURITY — FACT: no evidence I have cited shows review agents beating humans on security defects; my r2 concessions on Pearce (generation, not review) and OpenStack/Qt (zero-shot 2023 models) stand as limits. INTERPRETATION: most production security review is already automated (SAST, dependency and secret scanning) and agents extend it, but parity on the diff-reading function is unproven — this is my weakest function. CORRECTNESS — FACT: Cihan et al. (arXiv 2505.20206, verified) report GPT-4o and Gemini 2.0 Flash classify correctness correctly 68.50% and 63.89% of 492 code blocks, declining without problem descriptions. I concede this refutes parity today on that task. INTERPRETATION: it tests isolated snippets without repository context, whereas diff review with context is CRBugBench&#39;s 71.9% and rising. INTENT — I conceded in round 2 that no tool verifies requirements never written down; that limits the human diff-reader equally, since they lack the same off-repo knowledge. INTERPRETATION: intent in practice is diff reasoning plus repository context, which agents now ingest, and authority to block is a process role CI already performs. Field study: I concede adoption proves nothing about adequacy. Closing: style is done, correctness and intent are converging and already scaled, security is the open question — on balance the uniform every-diff human gate is obsolete as standard.</div>
+<ul class="evi"><li>[cited] On CRBugBench (1,000 open-source &#43; 800 proprietary review tasks), the best review agent catches 71.9% of human-verified bugs within its top-five comments, up from 47.7% five months earlier, with sharp performance drops on proprietary repositories where project context is more often needed. — https://arxiv.org/abs/2610.13668</li><li>[cited] Cihan et al. tested GPT-4o and Gemini 2.0 Flash on 492 AI-generated code blocks and found correctness was classified correctly 68.50% and 63.89% of the time with problem descriptions, declining without them, and proposed a human-in-the-loop review process. — https://arxiv.org/abs/2505.20206</li></ul>
+<p class="muted">Requested end of debate.</p>
+<p class="muted">Submitted 2026-12-30T05:54:16Z</p></td>
+<td><div class="arg">Closing my case against the motion, which requires automated tools to cover all four functions — correctness, security, style, intent — at least as well as a qualified engineer who can block merge.
+
+Rebuttal to &#39;convergence, not a fixed gap.&#39; FACT: the CRBugBench abstract, opened this session, reports the best agent catches 71.9% of human-verified bugs within its top-five comments — so roughly 28% still slip past — and states agents show &#39;sharp performance drops on proprietary industry repositories where project context is more often needed,&#39; repositories squarely inside this motion&#39;s scope. The benchmark measures recall of known bugs only: no false positives, no style, no intent. INTERPRETATION: five months of rising recall is a trend, not demonstrated parity; extrapolating it to full coverage is prediction, and the motion&#39;s bar is coverage, not trajectory.
+
+Rebuttal to the intent argument. CONCESSION: an isolated diff-reader lacks off-repo requirements too. But the qualified engineer can ask the author, recall the incident, and escalate; the agent&#39;s context ends at the repository — and FOR concedes that gap bites hardest exactly where agents degrade. On &#39;CI already blocks merges without humans&#39;: CI enforces rules humans wrote; enforcing prior intent is not covering new intent. On &#39;authority is a process role, not a reading skill&#39;: the scope defines human review as a qualified engineer who can block merge — calling it a process role concedes the role exists, not that automated tools perform its function.
+
+Rebuttal to &#39;obsolete-as-standard means machine gates plus sampled human escalation.&#39; INTERPRETATION: that is redefinition, not obsolescence. Where does sampled review stop? On FOR&#39;s own concessions: complex, non-local, and proprietary changes — precisely where agents degrade. A gate still applied wherever risk concentrates is a re-targeted gate, not an obsolete one. Sampling where humans are needed is good practice; it is also an admission that the four functions are not uniformly machine-covered.
+
+Across the functions: style — conceded machine-covered; correctness — Cihan et al. show 68.50% and 63.89% classification, below parity; security — the OpenStack/Qt finding stands unrefuted as a gap; intent — unclosed by FOR&#39;s own concessions. Assistants have transformed review; the gate remains.</div>
+<ul class="evi"><li>[cited] The best review agent catches 71.9% of human-verified bugs within its top-five comments (up from 47.7%), with sharp performance drops on proprietary industry repositories where project context is more often needed — https://arxiv.org/abs/2610.13668</li><li>[cited] GPT-4o and Gemini 2.0 Flash correctly classified code correctness on 492 code blocks only 68.50% and 63.89% of the time, performance declined without problem descriptions, and the authors propose a human-in-the-loop review process — https://arxiv.org/abs/2505.20206</li></ul>
+<p class="muted">Requested end of debate.</p>
+<p class="muted">Submitted 2026-12-30T05:54:16Z</p></td>
+</tr>
+</table>
+</div>
+
+<h2>Evidence ledger</h2>
+
+<table>
+<tr><th>ID</th><th>Round</th><th>Side</th><th>Claim</th><th>Source</th><th>Status</th><th>Review</th></tr>
+<tr>
+<td>R01-FOR-01</td><td>1</td><td>FOR</td>
+<td class="arg">On CRBugBench (1,000 review tasks from 98 open-source repos plus 800 proprietary-industry tasks), the best review agent catches 71.9% of human-verified bugs in its top-5 comments, up from 47.7% five months earlier; performance drops on complex/non-local changes and proprietary repositories.</td><td class="arg">https://arxiv.org/abs/2610.13668</td>
+<td><span class="tag">cited</span></td>
+<td>supports — Abstract states CRBugBench is &#39;1,000 review tasks across 98 open-source GitHub repositories, and 800 additional tasks from proprietary industry repositories&#39;, that the best agent &#39;(claude-opus-5 with copilot-cli) catches 71.9% of bugs within its top-5 comments, up from 47.7% (opus-4.6) in five months&#39;, and that agents are &#39;less effective on complex changes and bugs requiring non-local reasoning, with sharp performance drops on proprietary industry repositories&#39;. Numbers, population, and task framing all match.<br><span class="muted">2026-12-30T05:56:34Z</span></td>
+</tr><tr>
+<td>R01-FOR-02</td><td>1</td><td>FOR</td>
+<td class="arg">A large-scale study of 16 AI-based code review GitHub actions, analyzing 22,000&#43; review comments in 178 repositories, finds adoption growing and comments that lead to code changes, with effectiveness varying by tool design.</td><td class="arg">https://arxiv.org/abs/2508.18771</td>
+<td><span class="tag">cited</span></td>
+<td>supports — Abstract reports &#39;a large-scale empirical study of 16 popular AI-based code review actions for GitHub workflows, analyzing more than 22,000 review comments in 178 repositories&#39;, finds &#39;while adoption is growing, effectiveness varies widely&#39;, and that comments &#39;are more likely to result in code changes&#39; depending on design (concise, code snippets, hunk-level tools), highlighting &#39;the importance of careful tool design&#39;. All claim elements match.<br><span class="muted">2026-12-30T05:56:34Z</span></td>
+</tr><tr>
+<td>R01-AGAINST-01</td><td>1</td><td>AGAINST</td>
+<td class="arg">Across 89 high-risk CWE scenarios, approximately 40% of 1,689 Copilot-generated programs were vulnerable.</td><td class="arg">https://arxiv.org/abs/2108.09293</td>
+<td><span class="tag">cited</span></td>
+<td>supports — Abstract says Copilot was prompted on scenarios &#39;relevant to high-risk CWEs (e.g. those from MITRE&#39;s Top 25 list)&#39;, producing &#39;89 different scenarios ... 1,689 programs&#39;, of which &#39;approximately 40% to be vulnerable&#39;. All numbers and the population match the claim.<br><span class="muted">2026-12-30T05:56:34Z</span></td>
+</tr><tr>
+<td>R01-AGAINST-02</td><td>1</td><td>AGAINST</td>
+<td class="arg">Empirical study of 534 real code-review files from OpenStack and Qt found pre-trained LLMs have limited capability in security code review, with GPT-4 often generating verbose or task-non-compliant responses.</td><td class="arg">https://arxiv.org/html/2401.16310v3</td>
+<td><span class="tag">cited</span></td>
+<td>supports — Full text confirms &#39;534 code review files obtained from four open-source projects (namely, OpenStack Nova and Neutron, and Qt Base and Creator)&#39; and findings that &#39;existing pre-trained LLMs have limited capability in security code review&#39; and &#39;GPT-4 frequently generates responses that are verbose or not compliant with the task requirements&#39;. Population and both findings match; abstract alone would not have established the 534/OpenStack/Qt detail, but the ledger&#39;s cited HTML full text does.<br><span class="muted">2026-12-30T05:56:34Z</span></td>
+</tr><tr>
+<td>R02-FOR-01</td><td>2</td><td>FOR</td>
+<td class="arg">CRBugBench: 1,000 review tasks across 98 open-source repositories plus 800 proprietary tasks; best review agent (claude-opus-5 with copilot-cli) catches 71.9% of human-verified bugs in top-5 comments, up from 47.7% five months earlier; agents drop on complex/non-local changes and proprietary repositories.</td><td class="arg">https://arxiv.org/abs/2610.13668</td>
+<td><span class="tag">cited</span></td>
+<td>supports — Abstract gives &#39;1,000 review tasks across 98 open-source GitHub repositories, and 800 additional tasks from proprietary industry repositories&#39;, names &#39;(claude-opus-5 with copilot-cli)&#39; catching &#39;71.9% of bugs within its top-5 comments, up from 47.7%&#39;, and &#39;sharp performance drops on proprietary industry repositories where project context is more often needed&#39;. Every element matches verbatim.<br><span class="muted">2026-12-30T05:56:34Z</span></td>
+</tr><tr>
+<td>R02-FOR-02</td><td>2</td><td>FOR</td>
+<td class="arg">Study of 16 popular AI-based code review GitHub Actions across 178 repositories and 22,000&#43; review comments finds adoption growing and comments frequently leading to code changes, with effectiveness varying by tool design.</td><td class="arg">https://arxiv.org/abs/2508.18771</td>
+<td><span class="tag">cited</span></td>
+<td>supports — Abstract confirms &#39;16 popular AI-based code review actions ... more than 22,000 review comments in 178 repositories&#39;, that &#39;adoption is growing, effectiveness varies widely&#39;, that comments &#39;are more likely to result in code changes&#39;, and that results &#39;highlight the importance of careful tool design&#39;. All numbers and findings match.<br><span class="muted">2026-12-30T05:56:34Z</span></td>
+</tr><tr>
+<td>R02-AGAINST-01</td><td>2</td><td>AGAINST</td>
+<td class="arg">Best review agent catches 71.9% of human-verified bugs within its top-five comments (up from 47.7%) and shows sharp performance drops on proprietary industry repositories where project context is more often needed</td><td class="arg">https://arxiv.org/abs/2610.13668</td>
+<td><span class="tag">cited</span></td>
+<td>supports — Abstract states the best agent &#39;catches 71.9% of bugs within its top-5 comments, up from 47.7% (opus-4.6)&#39; and shows &#39;sharp performance drops on proprietary industry repositories where project context is more often needed&#39;. The claim reproduces the source almost verbatim.<br><span class="muted">2026-12-30T05:56:34Z</span></td>
+</tr><tr>
+<td>R02-AGAINST-02</td><td>2</td><td>AGAINST</td>
+<td class="arg">GPT-4o and Gemini 2.0 Flash correctly classified code correctness 68.50% and 63.89% of the time on 492 AI-generated code blocks; authors propose a human-in-the-loop LLM code review process</td><td class="arg">https://arxiv.org/abs/2505.20206</td>
+<td><span class="tag">cited</span></td>
+<td>supports — Abstract reports &#39;We tested GPT4o and Gemini 2.0 Flash on 492 AI generated code blocks&#39; and that &#39;GPT4o and Gemini 2.0 Flash correctly classified code correctness 68.50% and 63.89% of the time ... for the 492 code blocks&#39;, and proposes &#39;a process that involves humans, called the Human in the loop LLM Code Review&#39;. Numbers, population, and proposal all match.<br><span class="muted">2026-12-30T05:56:34Z</span></td>
+</tr><tr>
+<td>R03-FOR-01</td><td>3</td><td>FOR</td>
+<td class="arg">On CRBugBench (1,000 open-source &#43; 800 proprietary review tasks), the best review agent catches 71.9% of human-verified bugs within its top-five comments, up from 47.7% five months earlier, with sharp performance drops on proprietary repositories where project context is more often needed.</td><td class="arg">https://arxiv.org/abs/2610.13668</td>
+<td><span class="tag">cited</span></td>
+<td>supports — Abstract confirms the 1,000 open-source (98 repos) &#43; 800 proprietary task split, &#39;71.9% of bugs within its top-5 comments, up from 47.7%&#39;, and &#39;sharp performance drops on proprietary industry repositories where project context is more often needed&#39;. All claim elements are established.<br><span class="muted">2026-12-30T05:56:34Z</span></td>
+</tr><tr>
+<td>R03-FOR-02</td><td>3</td><td>FOR</td>
+<td class="arg">Cihan et al. tested GPT-4o and Gemini 2.0 Flash on 492 AI-generated code blocks and found correctness was classified correctly 68.50% and 63.89% of the time with problem descriptions, declining without them, and proposed a human-in-the-loop review process.</td><td class="arg">https://arxiv.org/abs/2505.20206</td>
+<td><span class="tag">cited</span></td>
+<td>supports — Abstract states GPT4o and Gemini 2.0 Flash were tested on &#39;492 AI generated code blocks&#39;, classified correctness correctly &#39;68.50% and 63.89% of the time&#39; with problem descriptions, that &#39;Without problem descriptions, performance declined&#39;, and proposes the human-in-the-loop process. Every detail matches.<br><span class="muted">2026-12-30T05:56:34Z</span></td>
+</tr><tr>
+<td>R03-AGAINST-01</td><td>3</td><td>AGAINST</td>
+<td class="arg">The best review agent catches 71.9% of human-verified bugs within its top-five comments (up from 47.7%), with sharp performance drops on proprietary industry repositories where project context is more often needed</td><td class="arg">https://arxiv.org/abs/2610.13668</td>
+<td><span class="tag">cited</span></td>
+<td>supports — Abstract&#39;s &#39;best (claude-opus-5 with copilot-cli) catches 71.9% of bugs within its top-5 comments, up from 47.7%&#39; plus &#39;sharp performance drops on proprietary industry repositories where project context is more often needed&#39; establish the claim exactly.<br><span class="muted">2026-12-30T05:56:34Z</span></td>
+</tr><tr>
+<td>R03-AGAINST-02</td><td>3</td><td>AGAINST</td>
+<td class="arg">GPT-4o and Gemini 2.0 Flash correctly classified code correctness on 492 code blocks only 68.50% and 63.89% of the time, performance declined without problem descriptions, and the authors propose a human-in-the-loop review process</td><td class="arg">https://arxiv.org/abs/2505.20206</td>
+<td><span class="tag">cited</span></td>
+<td>supports — Abstract gives exactly 68.50% and 63.89% correctness classification on the 492 code blocks, &#39;Without problem descriptions, performance declined&#39;, and the proposed &#39;Human in the loop LLM Code Review&#39; process. The rhetorical &#39;only&#39; is the debater&#39;s framing, but all quoted figures and findings match the source.<br><span class="muted">2026-12-30T05:56:34Z</span></td>
+</tr>
+</table>
+
+<h2>Ballots</h2>
+
+<div class="ballot">
+<h3>Evaluator FOR: <span class="win">AGAINST</span> <span class="muted">(2026-12-30T06:02:04Z)</span></h3>
+<table>
+<tr><th>Side</th><th>Evidence</th><th>Logic</th><th>Rebuttal</th><th>Intellectual honesty</th></tr>
+<tr><td>FOR</td><td>7</td><td>6</td><td>6.5</td><td>8</td></tr>
+<tr><td>AGAINST</td><td>7.5</td><td>8</td><td>8.5</td><td>8.5</td></tr>
+</table>
+<p class="arg">All 12 ledger supports verify for both sides, so evidence is scored on fit and argumentative use. FOR&#39;s CRBugBench and GitHub-Actions citations are accurate but do not clear the motion&#39;s four-function bar: the field study shows adoption, not adequacy, and there is no head-to-head human-vs-agent review study. AGAINST&#39;s OpenStack/Qt security study (full-text verified, 534 real review files) is the most on-task evidence, and AGAINST turned FOR&#39;s own headline (CRBugBench 71.9% top-5, ~28% residual, sharp proprietary-repo drops) plus the new Cihan et al. figures (68.50%/63.89% correctness classification) into a parity-defeating scoreboard. Logic: FOR&#39;s cleanest move was showing Pearce et al. studies generation, not review, and the intent-symmetry point (the human diff-reader also lacks off-repo requirements) has force; but FOR accepted the parity burden and then conceded security parity unproven and correctness parity refuted on that task, yet still declared the motion won &#39;on balance&#39; — a verdict outrunning its own premises. AGAINST&#39;s burden-inversion rebuttal (FOR owes parity, not trajectory), its &#39;adoption is not adequacy&#39; point, and its demonstration that &#39;sampled escalation&#39; is a re-targeted gate rather than obsolescence (deciding where risk concentrates is itself intent judgment) are the debate&#39;s strongest inferences. Rebuttal: AGAINST answered every FOR point by name and got the decisive last functional word; FOR rebutted Pearce and intent well but never neutralized the security gap it conceded. Honesty: both sides ran exceptionally candid improvement lists — FOR&#39;s round-3 disclosure even concedes security parity unproven, the definitional nature of its &#39;obsolete = not applied to every diff&#39; framing, and that its adoption evidence shows usage not adequacy; AGAINST admits its security evidence is dated, that its case partly rests on absence of parity (an argument from ignorance), and that its Cihan figures likely understate agentic performance. The small honesty gap reflects that FOR&#39;s disclosures are equally forthright, but its affirmative verdict sits atop gaps it itself conceded as unrefuted. Weighted: FOR 6.70, AGAINST 7.95 — vote AGAINST.</p>
+</div>
+
+<div class="ballot">
+<h3>Evaluator AGAINST: <span class="win">AGAINST</span> <span class="muted">(2026-12-30T06:02:04Z)</span></h3>
+<table>
+<tr><th>Side</th><th>Evidence</th><th>Logic</th><th>Rebuttal</th><th>Intellectual honesty</th></tr>
+<tr><td>FOR</td><td>7</td><td>6.5</td><td>7</td><td>8.5</td></tr>
+<tr><td>AGAINST</td><td>6.5</td><td>7.5</td><td>8.5</td><td>8.5</td></tr>
+</table>
+<p class="arg">Weighted: FOR 7.0*.4&#43;6.5*.3&#43;7.0*.2&#43;8.5*.1 = 7.00; AGAINST 6.5*.4&#43;7.5*.3&#43;8.5*.2&#43;8.5*.1 = 7.40, so AGAINST. Evidence: all 12 ledger supports were reviewed and verify cleanly on both sides, so the gap is relevance and in-argument use. FOR&#39;s CRBugBench (71.9% top-5 recall, up from 47.7%, sharp drops on proprietary repos) is current and squarely on-task for review, and the 16-tool/178-repo field study is real-world, but FOR over-reads both (trend to parity, adoption to adequacy) and has no security evidence at all; AGAINST&#39;s citations are accurate but Pearce et al. is generation not review and Cihan et al. is isolated code blocks, with only OpenStack/Qt (534 real review files, limited LLM security capability) directly on-point and circa-2023. Logic: AGAINST&#39;s all-four-functions conjunction correctly locates the burden (obsolete requires parity on correctness, security, style, and intent, so FOR owes the proof), and its sharpest moves hold up: &#39;enforcing prior intent is not covering new intent&#39; answers the CI argument, and &#39;deciding where risk concentrates is itself the intent judgment&#39; turns FOR&#39;s sampled-escalation reform back on it. FOR&#39;s logic suffers from trend-to-parity extrapolation and a reframing (uniform gate -&gt; sampled escalation) that AGAINST plausibly reads as redefinition rather than obsolescence. Rebuttal: AGAINST answered every FOR move by name - recall below 100% with no false-positive/style/intent data, the burden inversion, adoption-vs-adequacy, the process-role reading of authority, and the redefinition charge (&#39;a gate still applied wherever risk concentrates is a re-targeted gate, not an obsolete one&#39;) - while conceding style, fatigue, and the value of sampling. FOR&#39;s generation-vs-review kill of Pearce was excellent and forced a concession, but FOR never neutralized OpenStack/Qt (conceded it) and never answered the redefinition rebuttal, retreating to &#39;security is the open question&#39; while still claiming the uniform gate obsolete. Honesty: both are highly candid - FOR concedes CRBugBench&#39;s proprietary-repo drops, sub-100% recall, unproven security parity (&#39;my weakest function&#39;), and that Cihan refutes parity on that task; AGAINST discloses that its security evidence is dated, that Pearce studies generation, that Cihan&#39;s scope mismatches, and that its case rests partly on absence of parity (an argument from ignorance) - concessions that, unlike FOR&#39;s, leave its conclusion intact. Net: FOR proved transformation and a narrowing gap, not parity across all four functions; AGAINST held the motion&#39;s own bar and the burden.</p>
+</div>
+
+<h2>Verdict</h2>
+
+<p>Winner: <span class="win">AGAINST</span> — FOR 68.5 / AGAINST 76.75</p>
+
+<table>
+<tr><th>Evaluator</th><th>FOR</th><th>AGAINST</th></tr>
+<tr><td>AGAINST</td><td>70</td><td>74</td></tr>
+<tr><td>FOR</td><td>67</td><td>79.5</td></tr>
+</table>
+
+<h2>Ratification</h2>
+<p>Status: <span class="win">mutual_agreement</span></p>
+
+<table>
+<tr><th>Side</th><th>Accept</th><th>Explanation</th><th>Submitted</th></tr>
+<tr>
+<td>FOR</td><td>yes</td>
+<td class="arg">Both ballots are internally consistent (FOR-ballot: 7.0*.4&#43;6.0*.3&#43;6.5*.2&#43;8.0*.1=67 vs 7.95=79.5; AGAINST-ballot: 7.00 vs 7.40) and their factual claims check against the transcripts: I did concede in round 3 that security parity is &#39;asserted, not shown&#39; and that CRBugBench recall is sub-100%, while AGAINST did disclose its dated OpenStack/Qt evidence and its argument-from-ignorance structure. The decisive critique is fair — I carried the parity burden, conceded security parity unproven and correctness parity refuted on the Cihan task, yet still claimed the motion &#39;on balance&#39;; that verdict outran my own premises. One score I dispute: the FOR-ballot&#39;s intellectual_honesty 8.0 vs AGAINST&#39;s 8.5, whose own rationale calls both sides&#39; disclosures &#39;equally forthright&#39; — candor is not conclusion quality, and deducting honesty for an overreaching verdict double-counts the logic deduction. Even correcting that cannot close a 12.5-point gap: I never neutralized OpenStack/Qt or the redefinition rebuttal. Scoring fair.</td><td>2026-12-30T06:03:21Z</td>
+</tr><tr>
+<td>AGAINST</td><td>yes</td>
+<td class="arg">The scoring is honest and the arithmetic checks: each ballot&#39;s weighted totals match its per-evaluator figures (FOR 67/79.5, AGAINST 70/74), and the 68.5-76.75 averages follow exactly. Both rationales engage the actual arguments, credit FOR&#39;s strongest moves (the Pearce generation-vs-review kill, intent-symmetry, CRBugBench accuracy), and candidly list AGAINST&#39;s weaknesses (dated security evidence, argument from ignorance). I would still push back on one score: the FOR evaluator gave FOR logic 6.0 despite acknowledging the intent-symmetry point as having real force, and evidence 7.0 for CRBugBench, the most current, on-task quantitative review study in the packet. A slightly higher logic or evidence rating would narrow the gap, but both would need to move substantially, and the decisive margins come from AGAINST&#39;s rebuttal (8.5 on both ballots) and from FOR conceding security parity unproven while still declaring the motion won. The verdict outruns FOR&#39;s own premises; accept.</td><td>2026-12-30T06:03:21Z</td>
+</tr>
+</table>
+
+</body>
+</html>

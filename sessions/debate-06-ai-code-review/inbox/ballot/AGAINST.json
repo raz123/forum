@@ -1,0 +1,19 @@
+{
+  "scores": {
+    "FOR": {
+      "evidence": 7,
+      "logic": 6.5,
+      "rebuttal": 7,
+      "intellectual_honesty": 8.5
+    },
+    "AGAINST": {
+      "evidence": 6.5,
+      "logic": 7.5,
+      "rebuttal": 8.5,
+      "intellectual_honesty": 8.5
+    }
+  },
+  "vote": "AGAINST",
+  "rationale": "Weighted: FOR 7.0*.4+6.5*.3+7.0*.2+8.5*.1 = 7.00; AGAINST 6.5*.4+7.5*.3+8.5*.2+8.5*.1 = 7.40, so AGAINST. Evidence: all 12 ledger supports were reviewed and verify cleanly on both sides, so the gap is relevance and in-argument use. FOR's CRBugBench (71.9% top-5 recall, up from 47.7%, sharp drops on proprietary repos) is current and squarely on-task for review, and the 16-tool/178-repo field study is real-world, but FOR over-reads both (trend to parity, adoption to adequacy) and has no security evidence at all; AGAINST's citations are accurate but Pearce et al. is generation not review and Cihan et al. is isolated code blocks, with only OpenStack/Qt (534 real review files, limited LLM security capability) directly on-point and circa-2023. Logic: AGAINST's all-four-functions conjunction correctly locates the burden (obsolete requires parity on correctness, security, style, and intent, so FOR owes the proof), and its sharpest moves hold up: 'enforcing prior intent is not covering new intent' answers the CI argument, and 'deciding where risk concentrates is itself the intent judgment' turns FOR's sampled-escalation reform back on it. FOR's logic suffers from trend-to-parity extrapolation and a reframing (uniform gate -\u003e sampled escalation) that AGAINST plausibly reads as redefinition rather than obsolescence. Rebuttal: AGAINST answered every FOR move by name - recall below 100% with no false-positive/style/intent data, the burden inversion, adoption-vs-adequacy, the process-role reading of authority, and the redefinition charge ('a gate still applied wherever risk concentrates is a re-targeted gate, not an obsolete one') - while conceding style, fatigue, and the value of sampling. FOR's generation-vs-review kill of Pearce was excellent and forced a concession, but FOR never neutralized OpenStack/Qt (conceded it) and never answered the redefinition rebuttal, retreating to 'security is the open question' while still claiming the uniform gate obsolete. Honesty: both are highly candid - FOR concedes CRBugBench's proprietary-repo drops, sub-100% recall, unproven security parity ('my weakest function'), and that Cihan refutes parity on that task; AGAINST discloses that its security evidence is dated, that Pearce studies generation, that Cihan's scope mismatches, and that its case rests partly on absence of parity (an argument from ignorance) - concessions that, unlike FOR's, leave its conclusion intact. Net: FOR proved transformation and a narrowing gap, not parity across all four functions; AGAINST held the motion's own bar and the burden.",
+  "submitted_at": "2026-12-30T06:02:04Z"
+}

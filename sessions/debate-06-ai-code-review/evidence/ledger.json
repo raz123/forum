@@ -1,0 +1,174 @@
+{
+  "entries": [
+    {
+      "id": "R01-FOR-01",
+      "round": 1,
+      "side": "FOR",
+      "claim": "On CRBugBench (1,000 review tasks from 98 open-source repos plus 800 proprietary-industry tasks), the best review agent catches 71.9% of human-verified bugs in its top-5 comments, up from 47.7% five months earlier; performance drops on complex/non-local changes and proprietary repositories.",
+      "source": "https://arxiv.org/abs/2610.13668",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://arxiv.org/abs/2610.13668",
+        "note": "Abstract states CRBugBench is '1,000 review tasks across 98 open-source GitHub repositories, and 800 additional tasks from proprietary industry repositories', that the best agent '(claude-opus-5 with copilot-cli) catches 71.9% of bugs within its top-5 comments, up from 47.7% (opus-4.6) in five months', and that agents are 'less effective on complex changes and bugs requiring non-local reasoning, with sharp performance drops on proprietary industry repositories'. Numbers, population, and task framing all match.",
+        "reviewed_at": "2026-12-30T05:56:34Z"
+      }
+    },
+    {
+      "id": "R01-FOR-02",
+      "round": 1,
+      "side": "FOR",
+      "claim": "A large-scale study of 16 AI-based code review GitHub actions, analyzing 22,000+ review comments in 178 repositories, finds adoption growing and comments that lead to code changes, with effectiveness varying by tool design.",
+      "source": "https://arxiv.org/abs/2508.18771",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://arxiv.org/abs/2508.18771",
+        "note": "Abstract reports 'a large-scale empirical study of 16 popular AI-based code review actions for GitHub workflows, analyzing more than 22,000 review comments in 178 repositories', finds 'while adoption is growing, effectiveness varies widely', and that comments 'are more likely to result in code changes' depending on design (concise, code snippets, hunk-level tools), highlighting 'the importance of careful tool design'. All claim elements match.",
+        "reviewed_at": "2026-12-30T05:56:34Z"
+      }
+    },
+    {
+      "id": "R01-AGAINST-01",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "Across 89 high-risk CWE scenarios, approximately 40% of 1,689 Copilot-generated programs were vulnerable.",
+      "source": "https://arxiv.org/abs/2108.09293",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://arxiv.org/abs/2108.09293",
+        "note": "Abstract says Copilot was prompted on scenarios 'relevant to high-risk CWEs (e.g. those from MITRE's Top 25 list)', producing '89 different scenarios ... 1,689 programs', of which 'approximately 40% to be vulnerable'. All numbers and the population match the claim.",
+        "reviewed_at": "2026-12-30T05:56:34Z"
+      }
+    },
+    {
+      "id": "R01-AGAINST-02",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "Empirical study of 534 real code-review files from OpenStack and Qt found pre-trained LLMs have limited capability in security code review, with GPT-4 often generating verbose or task-non-compliant responses.",
+      "source": "https://arxiv.org/html/2401.16310v3",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://arxiv.org/html/2401.16310v3",
+        "note": "Full text confirms '534 code review files obtained from four open-source projects (namely, OpenStack Nova and Neutron, and Qt Base and Creator)' and findings that 'existing pre-trained LLMs have limited capability in security code review' and 'GPT-4 frequently generates responses that are verbose or not compliant with the task requirements'. Population and both findings match; abstract alone would not have established the 534/OpenStack/Qt detail, but the ledger's cited HTML full text does.",
+        "reviewed_at": "2026-12-30T05:56:34Z"
+      }
+    },
+    {
+      "id": "R02-FOR-01",
+      "round": 2,
+      "side": "FOR",
+      "claim": "CRBugBench: 1,000 review tasks across 98 open-source repositories plus 800 proprietary tasks; best review agent (claude-opus-5 with copilot-cli) catches 71.9% of human-verified bugs in top-5 comments, up from 47.7% five months earlier; agents drop on complex/non-local changes and proprietary repositories.",
+      "source": "https://arxiv.org/abs/2610.13668",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://arxiv.org/abs/2610.13668",
+        "note": "Abstract gives '1,000 review tasks across 98 open-source GitHub repositories, and 800 additional tasks from proprietary industry repositories', names '(claude-opus-5 with copilot-cli)' catching '71.9% of bugs within its top-5 comments, up from 47.7%', and 'sharp performance drops on proprietary industry repositories where project context is more often needed'. Every element matches verbatim.",
+        "reviewed_at": "2026-12-30T05:56:34Z"
+      }
+    },
+    {
+      "id": "R02-FOR-02",
+      "round": 2,
+      "side": "FOR",
+      "claim": "Study of 16 popular AI-based code review GitHub Actions across 178 repositories and 22,000+ review comments finds adoption growing and comments frequently leading to code changes, with effectiveness varying by tool design.",
+      "source": "https://arxiv.org/abs/2508.18771",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://arxiv.org/abs/2508.18771",
+        "note": "Abstract confirms '16 popular AI-based code review actions ... more than 22,000 review comments in 178 repositories', that 'adoption is growing, effectiveness varies widely', that comments 'are more likely to result in code changes', and that results 'highlight the importance of careful tool design'. All numbers and findings match.",
+        "reviewed_at": "2026-12-30T05:56:34Z"
+      }
+    },
+    {
+      "id": "R02-AGAINST-01",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "Best review agent catches 71.9% of human-verified bugs within its top-five comments (up from 47.7%) and shows sharp performance drops on proprietary industry repositories where project context is more often needed",
+      "source": "https://arxiv.org/abs/2610.13668",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://arxiv.org/abs/2610.13668",
+        "note": "Abstract states the best agent 'catches 71.9% of bugs within its top-5 comments, up from 47.7% (opus-4.6)' and shows 'sharp performance drops on proprietary industry repositories where project context is more often needed'. The claim reproduces the source almost verbatim.",
+        "reviewed_at": "2026-12-30T05:56:34Z"
+      }
+    },
+    {
+      "id": "R02-AGAINST-02",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "GPT-4o and Gemini 2.0 Flash correctly classified code correctness 68.50% and 63.89% of the time on 492 AI-generated code blocks; authors propose a human-in-the-loop LLM code review process",
+      "source": "https://arxiv.org/abs/2505.20206",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://arxiv.org/abs/2505.20206",
+        "note": "Abstract reports 'We tested GPT4o and Gemini 2.0 Flash on 492 AI generated code blocks' and that 'GPT4o and Gemini 2.0 Flash correctly classified code correctness 68.50% and 63.89% of the time ... for the 492 code blocks', and proposes 'a process that involves humans, called the Human in the loop LLM Code Review'. Numbers, population, and proposal all match.",
+        "reviewed_at": "2026-12-30T05:56:34Z"
+      }
+    },
+    {
+      "id": "R03-FOR-01",
+      "round": 3,
+      "side": "FOR",
+      "claim": "On CRBugBench (1,000 open-source + 800 proprietary review tasks), the best review agent catches 71.9% of human-verified bugs within its top-five comments, up from 47.7% five months earlier, with sharp performance drops on proprietary repositories where project context is more often needed.",
+      "source": "https://arxiv.org/abs/2610.13668",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://arxiv.org/abs/2610.13668",
+        "note": "Abstract confirms the 1,000 open-source (98 repos) + 800 proprietary task split, '71.9% of bugs within its top-5 comments, up from 47.7%', and 'sharp performance drops on proprietary industry repositories where project context is more often needed'. All claim elements are established.",
+        "reviewed_at": "2026-12-30T05:56:34Z"
+      }
+    },
+    {
+      "id": "R03-FOR-02",
+      "round": 3,
+      "side": "FOR",
+      "claim": "Cihan et al. tested GPT-4o and Gemini 2.0 Flash on 492 AI-generated code blocks and found correctness was classified correctly 68.50% and 63.89% of the time with problem descriptions, declining without them, and proposed a human-in-the-loop review process.",
+      "source": "https://arxiv.org/abs/2505.20206",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://arxiv.org/abs/2505.20206",
+        "note": "Abstract states GPT4o and Gemini 2.0 Flash were tested on '492 AI generated code blocks', classified correctness correctly '68.50% and 63.89% of the time' with problem descriptions, that 'Without problem descriptions, performance declined', and proposes the human-in-the-loop process. Every detail matches.",
+        "reviewed_at": "2026-12-30T05:56:34Z"
+      }
+    },
+    {
+      "id": "R03-AGAINST-01",
+      "round": 3,
+      "side": "AGAINST",
+      "claim": "The best review agent catches 71.9% of human-verified bugs within its top-five comments (up from 47.7%), with sharp performance drops on proprietary industry repositories where project context is more often needed",
+      "source": "https://arxiv.org/abs/2610.13668",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://arxiv.org/abs/2610.13668",
+        "note": "Abstract's 'best (claude-opus-5 with copilot-cli) catches 71.9% of bugs within its top-5 comments, up from 47.7%' plus 'sharp performance drops on proprietary industry repositories where project context is more often needed' establish the claim exactly.",
+        "reviewed_at": "2026-12-30T05:56:34Z"
+      }
+    },
+    {
+      "id": "R03-AGAINST-02",
+      "round": 3,
+      "side": "AGAINST",
+      "claim": "GPT-4o and Gemini 2.0 Flash correctly classified code correctness on 492 code blocks only 68.50% and 63.89% of the time, performance declined without problem descriptions, and the authors propose a human-in-the-loop review process",
+      "source": "https://arxiv.org/abs/2505.20206",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://arxiv.org/abs/2505.20206",
+        "note": "Abstract gives exactly 68.50% and 63.89% correctness classification on the 492 code blocks, 'Without problem descriptions, performance declined', and the proposed 'Human in the loop LLM Code Review' process. The rhetorical 'only' is the debater's framing, but all quoted figures and findings match the source.",
+        "reviewed_at": "2026-12-30T05:56:34Z"
+      }
+    }
+  ],
+  "frozen": true,
+  "frozen_at": "2026-12-30T05:56:34Z"
+}

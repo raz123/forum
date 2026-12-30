@@ -1,0 +1,214 @@
+{
+  "debate_id": "debate-06-ai-code-review",
+  "phase": "completed",
+  "current_round": 3,
+  "config_hash": "d6a14d52b9d11691eb5532ee4c7f38a98b401d732e3f058f2485a6a8345cf68b",
+  "model_config": {},
+  "audit": [
+    {
+      "event": "create",
+      "at": "2026-12-30T05:41:13Z",
+      "detail": "motion=\"AI coding assistants have made human code review obsolete for production software.\" rounds=3 rubric=balanced"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T05:44:10Z",
+      "detail": "round=01 side=FOR evidence=2"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T05:44:10Z",
+      "detail": "round=01 side=AGAINST evidence=2"
+    },
+    {
+      "event": "advance",
+      "at": "2026-12-30T05:44:10Z",
+      "detail": "round=01 phase=debating current_round=2"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T05:50:13Z",
+      "detail": "round=02 side=FOR evidence=2"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T05:50:13Z",
+      "detail": "round=02 side=AGAINST evidence=2"
+    },
+    {
+      "event": "advance",
+      "at": "2026-12-30T05:50:13Z",
+      "detail": "round=02 phase=debating current_round=3"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T05:54:16Z",
+      "detail": "round=03 side=FOR evidence=2"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T05:54:16Z",
+      "detail": "round=03 side=AGAINST evidence=2"
+    },
+    {
+      "event": "advance",
+      "at": "2026-12-30T05:54:16Z",
+      "detail": "round=03 phase=evidence_review current_round=3"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T05:56:34Z",
+      "detail": "id=R01-FOR-01 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T05:56:34Z",
+      "detail": "id=R01-FOR-02 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T05:56:34Z",
+      "detail": "id=R01-AGAINST-01 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T05:56:34Z",
+      "detail": "id=R01-AGAINST-02 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T05:56:34Z",
+      "detail": "id=R02-FOR-01 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T05:56:34Z",
+      "detail": "id=R02-FOR-02 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T05:56:34Z",
+      "detail": "id=R02-AGAINST-01 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T05:56:34Z",
+      "detail": "id=R02-AGAINST-02 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T05:56:34Z",
+      "detail": "id=R03-FOR-01 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T05:56:34Z",
+      "detail": "id=R03-FOR-02 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T05:56:34Z",
+      "detail": "id=R03-AGAINST-01 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T05:56:34Z",
+      "detail": "id=R03-AGAINST-02 outcome=supports"
+    },
+    {
+      "event": "evidence_freeze",
+      "at": "2026-12-30T05:56:34Z",
+      "detail": "ledger frozen; phase=voting"
+    },
+    {
+      "event": "ballot",
+      "at": "2026-12-30T06:02:04Z",
+      "detail": "side=FOR vote=AGAINST"
+    },
+    {
+      "event": "ballot",
+      "at": "2026-12-30T06:02:04Z",
+      "detail": "side=AGAINST vote=AGAINST"
+    },
+    {
+      "event": "ratification",
+      "at": "2026-12-30T06:03:21Z",
+      "detail": "side=FOR accept=true status=\"\""
+    },
+    {
+      "event": "ratification",
+      "at": "2026-12-30T06:03:21Z",
+      "detail": "side=AGAINST accept=true status=\"mutual_agreement\""
+    }
+  ],
+  "ballots": {
+    "AGAINST": {
+      "scores": {
+        "FOR": {
+          "evidence": 7,
+          "logic": 6.5,
+          "rebuttal": 7,
+          "intellectual_honesty": 8.5
+        },
+        "AGAINST": {
+          "evidence": 6.5,
+          "logic": 7.5,
+          "rebuttal": 8.5,
+          "intellectual_honesty": 8.5
+        }
+      },
+      "vote": "AGAINST",
+      "rationale": "Weighted: FOR 7.0*.4+6.5*.3+7.0*.2+8.5*.1 = 7.00; AGAINST 6.5*.4+7.5*.3+8.5*.2+8.5*.1 = 7.40, so AGAINST. Evidence: all 12 ledger supports were reviewed and verify cleanly on both sides, so the gap is relevance and in-argument use. FOR's CRBugBench (71.9% top-5 recall, up from 47.7%, sharp drops on proprietary repos) is current and squarely on-task for review, and the 16-tool/178-repo field study is real-world, but FOR over-reads both (trend to parity, adoption to adequacy) and has no security evidence at all; AGAINST's citations are accurate but Pearce et al. is generation not review and Cihan et al. is isolated code blocks, with only OpenStack/Qt (534 real review files, limited LLM security capability) directly on-point and circa-2023. Logic: AGAINST's all-four-functions conjunction correctly locates the burden (obsolete requires parity on correctness, security, style, and intent, so FOR owes the proof), and its sharpest moves hold up: 'enforcing prior intent is not covering new intent' answers the CI argument, and 'deciding where risk concentrates is itself the intent judgment' turns FOR's sampled-escalation reform back on it. FOR's logic suffers from trend-to-parity extrapolation and a reframing (uniform gate -\u003e sampled escalation) that AGAINST plausibly reads as redefinition rather than obsolescence. Rebuttal: AGAINST answered every FOR move by name - recall below 100% with no false-positive/style/intent data, the burden inversion, adoption-vs-adequacy, the process-role reading of authority, and the redefinition charge ('a gate still applied wherever risk concentrates is a re-targeted gate, not an obsolete one') - while conceding style, fatigue, and the value of sampling. FOR's generation-vs-review kill of Pearce was excellent and forced a concession, but FOR never neutralized OpenStack/Qt (conceded it) and never answered the redefinition rebuttal, retreating to 'security is the open question' while still claiming the uniform gate obsolete. Honesty: both are highly candid - FOR concedes CRBugBench's proprietary-repo drops, sub-100% recall, unproven security parity ('my weakest function'), and that Cihan refutes parity on that task; AGAINST discloses that its security evidence is dated, that Pearce studies generation, that Cihan's scope mismatches, and that its case rests partly on absence of parity (an argument from ignorance) - concessions that, unlike FOR's, leave its conclusion intact. Net: FOR proved transformation and a narrowing gap, not parity across all four functions; AGAINST held the motion's own bar and the burden.",
+      "submitted_at": "2026-12-30T06:02:04Z"
+    },
+    "FOR": {
+      "scores": {
+        "FOR": {
+          "evidence": 7,
+          "logic": 6,
+          "rebuttal": 6.5,
+          "intellectual_honesty": 8
+        },
+        "AGAINST": {
+          "evidence": 7.5,
+          "logic": 8,
+          "rebuttal": 8.5,
+          "intellectual_honesty": 8.5
+        }
+      },
+      "vote": "AGAINST",
+      "rationale": "All 12 ledger supports verify for both sides, so evidence is scored on fit and argumentative use. FOR's CRBugBench and GitHub-Actions citations are accurate but do not clear the motion's four-function bar: the field study shows adoption, not adequacy, and there is no head-to-head human-vs-agent review study. AGAINST's OpenStack/Qt security study (full-text verified, 534 real review files) is the most on-task evidence, and AGAINST turned FOR's own headline (CRBugBench 71.9% top-5, ~28% residual, sharp proprietary-repo drops) plus the new Cihan et al. figures (68.50%/63.89% correctness classification) into a parity-defeating scoreboard. Logic: FOR's cleanest move was showing Pearce et al. studies generation, not review, and the intent-symmetry point (the human diff-reader also lacks off-repo requirements) has force; but FOR accepted the parity burden and then conceded security parity unproven and correctness parity refuted on that task, yet still declared the motion won 'on balance' — a verdict outrunning its own premises. AGAINST's burden-inversion rebuttal (FOR owes parity, not trajectory), its 'adoption is not adequacy' point, and its demonstration that 'sampled escalation' is a re-targeted gate rather than obsolescence (deciding where risk concentrates is itself intent judgment) are the debate's strongest inferences. Rebuttal: AGAINST answered every FOR point by name and got the decisive last functional word; FOR rebutted Pearce and intent well but never neutralized the security gap it conceded. Honesty: both sides ran exceptionally candid improvement lists — FOR's round-3 disclosure even concedes security parity unproven, the definitional nature of its 'obsolete = not applied to every diff' framing, and that its adoption evidence shows usage not adequacy; AGAINST admits its security evidence is dated, that its case partly rests on absence of parity (an argument from ignorance), and that its Cihan figures likely understate agentic performance. The small honesty gap reflects that FOR's disclosures are equally forthright, but its affirmative verdict sits atop gaps it itself conceded as unrefuted. Weighted: FOR 6.70, AGAINST 7.95 — vote AGAINST.",
+      "submitted_at": "2026-12-30T06:02:04Z"
+    }
+  },
+  "ratifications": {
+    "AGAINST": {
+      "accept": true,
+      "explanation": "The scoring is honest and the arithmetic checks: each ballot's weighted totals match its per-evaluator figures (FOR 67/79.5, AGAINST 70/74), and the 68.5-76.75 averages follow exactly. Both rationales engage the actual arguments, credit FOR's strongest moves (the Pearce generation-vs-review kill, intent-symmetry, CRBugBench accuracy), and candidly list AGAINST's weaknesses (dated security evidence, argument from ignorance). I would still push back on one score: the FOR evaluator gave FOR logic 6.0 despite acknowledging the intent-symmetry point as having real force, and evidence 7.0 for CRBugBench, the most current, on-task quantitative review study in the packet. A slightly higher logic or evidence rating would narrow the gap, but both would need to move substantially, and the decisive margins come from AGAINST's rebuttal (8.5 on both ballots) and from FOR conceding security parity unproven while still declaring the motion won. The verdict outruns FOR's own premises; accept.",
+      "submitted_at": "2026-12-30T06:03:21Z"
+    },
+    "FOR": {
+      "accept": true,
+      "explanation": "Both ballots are internally consistent (FOR-ballot: 7.0*.4+6.0*.3+6.5*.2+8.0*.1=67 vs 7.95=79.5; AGAINST-ballot: 7.00 vs 7.40) and their factual claims check against the transcripts: I did concede in round 3 that security parity is 'asserted, not shown' and that CRBugBench recall is sub-100%, while AGAINST did disclose its dated OpenStack/Qt evidence and its argument-from-ignorance structure. The decisive critique is fair — I carried the parity burden, conceded security parity unproven and correctness parity refuted on the Cihan task, yet still claimed the motion 'on balance'; that verdict outran my own premises. One score I dispute: the FOR-ballot's intellectual_honesty 8.0 vs AGAINST's 8.5, whose own rationale calls both sides' disclosures 'equally forthright' — candor is not conclusion quality, and deducting honesty for an overreaching verdict double-counts the logic deduction. Even correcting that cannot close a 12.5-point gap: I never neutralized OpenStack/Qt or the redefinition rebuttal. Scoring fair.",
+      "submitted_at": "2026-12-30T06:03:21Z"
+    }
+  },
+  "verdict": {
+    "scores": {
+      "FOR": 68.5,
+      "AGAINST": 76.75
+    },
+    "per_evaluator": {
+      "AGAINST": {
+        "AGAINST": 74,
+        "FOR": 70
+      },
+      "FOR": {
+        "AGAINST": 79.5,
+        "FOR": 67
+      }
+    },
+    "winner": "AGAINST"
+  },
+  "ratification_status": "mutual_agreement"
+}

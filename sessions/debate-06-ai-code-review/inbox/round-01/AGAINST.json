@@ -1,0 +1,33 @@
+{
+  "round": 1,
+  "side": "AGAINST",
+  "argument": "The motion's own bar is that automated tools cover correctness, security, style, and intent at least as well as a qualified engineer who can block merge. Nothing in the evidence clears that bar across all four functions. FACT: on security, the record runs the other way. Pearce et al. prompted GitHub Copilot with 89 scenarios drawn from MITRE's Top 25 high-risk weaknesses and found approximately 40% of the 1,689 generated programs vulnerable (IEEE S\u0026P 2022). An empirical study of 534 real code-review files from OpenStack and Qt likewise found that current general-purpose LLMs have limited capability at detecting the security defects human reviewers actually identified, and that the best-performing model (GPT-4) frequently produced verbose, task-non-compliant responses. Interpretation: AI-assisted code arrives with a defect rate that a human blocking gate exists precisely to catch, so security is not covered 'at least as well.' FACT: on intent, no diff-checking tool, AI or otherwise, can verify that a change matches requirements the author never wrote down, product decisions made off-repo, or the operational realities of the service being deployed. Interpretation: that judgment requires a person with context and the authority to say no, and it cannot be automated away by reviewing the diff alone. CONCESSION: assistants genuinely dominate style enforcement and accelerate mechanical correctness checks, and human-only review suffers fatigue and rubber-stamping. But making review faster is not making it obsolete; the motion requires parity on every function, and the security evidence shows a gap, not parity. Finally, the scope defines human review as a gate that can block merge before production. While AI-generated code carries non-trivial defect risk into production, removing that gate transfers the risk to users. Assistants have transformed review, not retired it.",
+  "evidence": [
+    {
+      "id": "R01-AGAINST-01",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "Across 89 high-risk CWE scenarios, approximately 40% of 1,689 Copilot-generated programs were vulnerable.",
+      "source": "https://arxiv.org/abs/2108.09293",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R01-AGAINST-02",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "Empirical study of 534 real code-review files from OpenStack and Qt found pre-trained LLMs have limited capability in security code review, with GPT-4 often generating verbose or task-non-compliant responses.",
+      "source": "https://arxiv.org/html/2401.16310v3",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "request_end": false,
+  "improvements": [
+    "The Copilot security study is from 2021 data and predates current assistants; a likely rebuttal is that newer models have closed the gap, which I have not empirically ruled out.",
+    "I lean heavily on security while the motion spans correctness, style, and intent; my evidence for the intent and correctness functions is interpretive rather than measured.",
+    "I assert the intent-review argument structurally but offer no study quantifying how often human reviewers catch intent mismatches that automated review misses.",
+    "I do not address the counterargument that human review itself has documented weaknesses (fatigue, rubber-stamping, inconsistent standards) beyond a brief concession."
+  ],
+  "submitted_at": "2026-12-30T05:44:10Z"
+}

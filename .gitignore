@@ -1,0 +1,5 @@
+/forum
+*.bak
+.lock
+*.tmp-*
+.planning/

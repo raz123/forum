@@ -1,0 +1,33 @@
+{
+  "round": 1,
+  "side": "FOR",
+  "argument": "Let me state the motion in the scope's terms: obsolete means teams no longer need a qualified engineer reading every diff as a standard merge gate, because automated tools cover review's functions — correctness, security, style, intent — at least as well. I defend that reading for production web, backend, infrastructure, and library code. Facts first. The bulk of what human review has always caught in that code is already machine-enforced: tests, type checkers, linters, formatters, static analysis, and dependency scanners run on every commit at near-zero marginal cost, and no human reviewer reads diffs faster than they run. What historically justified the human gate was intent-level judgment at diff scale, and that gap is closing quickly. On CRBugBench — 1,000 review tasks mined from 98 open-source repositories plus 800 tasks from proprietary industry repositories — the best review agent catches 71.9% of human-verified bugs within its top-five comments, up from 47.7% five months earlier. Field evidence agrees: a study of 16 AI review tools across 178 GitHub repositories and more than 22,000 review comments finds adoption growing and review comments measurably driving code changes. These are observed results, not projections. Interpretation: two trends erode the standard gate. First, capability — agent bug-detection improved sharply over five months while human review accuracy is static. Second, economics — agentic generation now outpaces human review velocity (developers spend more time reviewing than writing code), and AI review scales with the queue while human attention does not. The rational equilibrium becomes automated review on every merge, with human scrutiny sampled where risk concentrates rather than mandated uniformly. A gate you apply selectively because automated tools cover routine changes at least as well is precisely what obsolete-as-standard means. Honest caveat: the same benchmark shows sharp drops on complex, non-local changes and on proprietary repositories needing project context. I read that as the last mile rather than a lifeline for the status quo — my opponent must show human reviewers currently hold that line better at scale.",
+  "evidence": [
+    {
+      "id": "R01-FOR-01",
+      "round": 1,
+      "side": "FOR",
+      "claim": "On CRBugBench (1,000 review tasks from 98 open-source repos plus 800 proprietary-industry tasks), the best review agent catches 71.9% of human-verified bugs in its top-5 comments, up from 47.7% five months earlier; performance drops on complex/non-local changes and proprietary repositories.",
+      "source": "https://arxiv.org/abs/2610.13668",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R01-FOR-02",
+      "round": 1,
+      "side": "FOR",
+      "claim": "A large-scale study of 16 AI-based code review GitHub actions, analyzing 22,000+ review comments in 178 repositories, finds adoption growing and comments that lead to code changes, with effectiveness varying by tool design.",
+      "source": "https://arxiv.org/abs/2508.18771",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "request_end": false,
+  "improvements": [
+    "The claim that human reviewers detect relatively few defects (my static-accuracy premise) is inference, not cited evidence; a direct human-vs-agent review comparison would strengthen or weaken it.",
+    "My cited evidence measures bug detection (correctness/security) more than intent and architectural fit, where AI coverage is weakest and the scope's 'intent' criterion is hardest to satisfy.",
+    "CRBugBench's documented drops on complex, non-local changes and proprietary repos is the opposing side's strongest concrete opening; I concede it as a real gap.",
+    "The GitHub Actions study notes effectiveness varies widely by tool design, which can be read against a blanket claim of obsolescence."
+  ],
+  "submitted_at": "2026-12-30T05:44:10Z"
+}

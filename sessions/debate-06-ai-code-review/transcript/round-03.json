@@ -1,0 +1,65 @@
+{
+  "round": 3,
+  "submissions": [
+    {
+      "round": 3,
+      "side": "FOR",
+      "argument": "Final rebuttals, by name. CRBugBench shortfall: FACT — the best agent catches 71.9% of human-verified bugs in its top five, leaving roughly 28%, with sharp drops on proprietary repositories (abstract verified this session). I concede recall below 100% and that the benchmark omits false positives, intent, and style. INTERPRETATION: 71.9% top-five recall measured against human review's own documented escape rates and fatigue-driven rubber-stamping is not self-evidently a deficit; and \"scale review effort to PR complexity\" is triage guidance, not a mandate that a human read every diff — sampled escalation is exactly obsolete-as-standard. Burden shift: I accept the burden is parity across all four functions, and I close it directly. STYLE — conceded by both sides: linters, formatters, and machine gates match or beat humans; obsolete. SECURITY — FACT: no evidence I have cited shows review agents beating humans on security defects; my r2 concessions on Pearce (generation, not review) and OpenStack/Qt (zero-shot 2023 models) stand as limits. INTERPRETATION: most production security review is already automated (SAST, dependency and secret scanning) and agents extend it, but parity on the diff-reading function is unproven — this is my weakest function. CORRECTNESS — FACT: Cihan et al. (arXiv 2505.20206, verified) report GPT-4o and Gemini 2.0 Flash classify correctness correctly 68.50% and 63.89% of 492 code blocks, declining without problem descriptions. I concede this refutes parity today on that task. INTERPRETATION: it tests isolated snippets without repository context, whereas diff review with context is CRBugBench's 71.9% and rising. INTENT — I conceded in round 2 that no tool verifies requirements never written down; that limits the human diff-reader equally, since they lack the same off-repo knowledge. INTERPRETATION: intent in practice is diff reasoning plus repository context, which agents now ingest, and authority to block is a process role CI already performs. Field study: I concede adoption proves nothing about adequacy. Closing: style is done, correctness and intent are converging and already scaled, security is the open question — on balance the uniform every-diff human gate is obsolete as standard.",
+      "evidence": [
+        {
+          "id": "R03-FOR-01",
+          "round": 3,
+          "side": "FOR",
+          "claim": "On CRBugBench (1,000 open-source + 800 proprietary review tasks), the best review agent catches 71.9% of human-verified bugs within its top-five comments, up from 47.7% five months earlier, with sharp performance drops on proprietary repositories where project context is more often needed.",
+          "source": "https://arxiv.org/abs/2610.13668",
+          "status": "cited",
+          "review": null
+        },
+        {
+          "id": "R03-FOR-02",
+          "round": 3,
+          "side": "FOR",
+          "claim": "Cihan et al. tested GPT-4o and Gemini 2.0 Flash on 492 AI-generated code blocks and found correctness was classified correctly 68.50% and 63.89% of the time with problem descriptions, declining without them, and proposed a human-in-the-loop review process.",
+          "source": "https://arxiv.org/abs/2505.20206",
+          "status": "cited",
+          "review": null
+        }
+      ],
+      "request_end": true,
+      "improvements": [
+        "Security parity is asserted, not shown: my best argument there is that existing automated scanners already cover much of the function, which is a claim about tooling history rather than evidence that AI review matches a qualified human on security defects — the OpenStack/Qt result I conceded is the clearest counter-evidence and I never neutralized it. My correctness case leans on CRBugBench's 71.9% recall while the Cihan result (68.50%) is a different task; I interpret the gap as context versus no-context, but I have no head-to-head study of agents versus human reviewers on the same diffs. The intent argument is largely philosophical — 'authority is a process role' — and the opponent can fairly say that deciding where risk concentrates is itself the intent judgment that keeps a person in the gate. The field-study adoption evidence really does show usage, not adequacy, and I conceded that rather than repairing it. My 'obsolete = not applied to every diff' framing is a definitional move; a strict reader could call a redesigned, sampled human gate a preserved standard rather than obsolescence. Finally, all my headline numbers come from two papers and benchmarks on open-source or single-company repositories, so generalization to production software broadly rests on inference."
+      ],
+      "submitted_at": "2026-12-30T05:54:16Z"
+    },
+    {
+      "round": 3,
+      "side": "AGAINST",
+      "argument": "Closing my case against the motion, which requires automated tools to cover all four functions — correctness, security, style, intent — at least as well as a qualified engineer who can block merge.\n\nRebuttal to 'convergence, not a fixed gap.' FACT: the CRBugBench abstract, opened this session, reports the best agent catches 71.9% of human-verified bugs within its top-five comments — so roughly 28% still slip past — and states agents show 'sharp performance drops on proprietary industry repositories where project context is more often needed,' repositories squarely inside this motion's scope. The benchmark measures recall of known bugs only: no false positives, no style, no intent. INTERPRETATION: five months of rising recall is a trend, not demonstrated parity; extrapolating it to full coverage is prediction, and the motion's bar is coverage, not trajectory.\n\nRebuttal to the intent argument. CONCESSION: an isolated diff-reader lacks off-repo requirements too. But the qualified engineer can ask the author, recall the incident, and escalate; the agent's context ends at the repository — and FOR concedes that gap bites hardest exactly where agents degrade. On 'CI already blocks merges without humans': CI enforces rules humans wrote; enforcing prior intent is not covering new intent. On 'authority is a process role, not a reading skill': the scope defines human review as a qualified engineer who can block merge — calling it a process role concedes the role exists, not that automated tools perform its function.\n\nRebuttal to 'obsolete-as-standard means machine gates plus sampled human escalation.' INTERPRETATION: that is redefinition, not obsolescence. Where does sampled review stop? On FOR's own concessions: complex, non-local, and proprietary changes — precisely where agents degrade. A gate still applied wherever risk concentrates is a re-targeted gate, not an obsolete one. Sampling where humans are needed is good practice; it is also an admission that the four functions are not uniformly machine-covered.\n\nAcross the functions: style — conceded machine-covered; correctness — Cihan et al. show 68.50% and 63.89% classification, below parity; security — the OpenStack/Qt finding stands unrefuted as a gap; intent — unclosed by FOR's own concessions. Assistants have transformed review; the gate remains.",
+      "evidence": [
+        {
+          "id": "R03-AGAINST-01",
+          "round": 3,
+          "side": "AGAINST",
+          "claim": "The best review agent catches 71.9% of human-verified bugs within its top-five comments (up from 47.7%), with sharp performance drops on proprietary industry repositories where project context is more often needed",
+          "source": "https://arxiv.org/abs/2610.13668",
+          "status": "cited",
+          "review": null
+        },
+        {
+          "id": "R03-AGAINST-02",
+          "round": 3,
+          "side": "AGAINST",
+          "claim": "GPT-4o and Gemini 2.0 Flash correctly classified code correctness on 492 code blocks only 68.50% and 63.89% of the time, performance declined without problem descriptions, and the authors propose a human-in-the-loop review process",
+          "source": "https://arxiv.org/abs/2505.20206",
+          "status": "cited",
+          "review": null
+        }
+      ],
+      "request_end": true,
+      "improvements": [
+        "Honest weaknesses of my overall case. (1) My strongest security evidence is dated: the OpenStack/Qt result reflects circa-2023 zero-shot general-purpose LLMs, and Pearce et al. studies generation, not review — I leaned on both despite knowing they under-match the motion's task. (2) No head-to-head study exists comparing human reviewers and review agents across all four functions at once, so my case rests substantially on the absence of demonstrated parity rather than on evidence that humans currently outperform agents overall; a rigorous judge could call that an argument from ignorance. (3) My correctness citation (Cihan et al.) tests individual models on isolated code blocks, not agentic reviewers on real diffs, so its 68.50%/63.89% figures likely understate current agentic performance. (4) I concede style is fully machine-covered and never quantified how much of production review volume is style-plus-mechanical correctness; if that share is high, FOR's sampled-escalation equilibrium is more compelling than I credited. (5) I did not find false-positive-rate data for AI review tools, which would have cut either way and would have strengthened or wounded both cases. (6) My 'authority to block merge' point is partly definitional — if the scope's wording were changed, that pillar weakens."
+      ],
+      "submitted_at": "2026-12-30T05:54:16Z"
+    }
+  ]
+}

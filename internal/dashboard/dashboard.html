@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forum — debate dashboard</title>
+<style>
+:root { color-scheme: light dark; }
+body { font-family: Georgia, "Times New Roman", serif; max-width: 62rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.55; }
+h1 { margin-bottom: .25rem; }
+h2 { border-bottom: 1px solid rgba(128,128,128,.45); padding-bottom: .25rem; margin-top: 2rem; }
+ul#session-list { list-style: none; padding: 0; }
+ul#session-list li { padding: .45rem 0; border-bottom: 1px solid rgba(128,128,128,.25); }
+ul#session-list a { text-decoration: none; color: inherit; font-weight: bold; }
+ul#session-list a:hover { text-decoration: underline; }
+.muted { color: #777; }
+.error { color: #b00020; }
+.meta { color: #777; font-size: .9rem; display: flex; flex-wrap: wrap; gap: 1rem; }
+table { border-collapse: collapse; width: 100%; margin: .75rem 0; font-size: .92rem; }
+th, td { border: 1px solid rgba(128,128,128,.5); padding: .35rem .5rem; text-align: left; vertical-align: top; }
+th { background: rgba(128,128,128,.14); }
+.arg { white-space: pre-wrap; }
+.entry { margin-bottom: 1rem; }
+.tag { display: inline-block; padding: 0 .45em; border: 1px solid rgba(128,128,128,.6); border-radius: .4em; font-size: .8em; }
+#detail a.full { display: inline-block; margin: .5rem 0 1rem; }
+</style>
+</head>
+<body>
+<h1>Forum</h1>
+<p class="muted">Local debate dashboard. Data comes from the session API; each session also has a <a href="#">full static report</a> once selected.</p>
+
+<section id="sessions">
+  <h2>Sessions</h2>
+  <p id="sessions-status" class="muted">Loading…</p>
+  <ul id="session-list"></ul>
+</section>
+
+<section id="detail" hidden>
+  <h2 id="d-title"></h2>
+  <div class="meta" id="d-meta"></div>
+  <a class="full" id="d-full" href="#">Open full HTML report</a>
+
+  <h3>Transcript</h3>
+  <div id="d-transcript"></div>
+
+  <h3>Evidence ledger</h3>
+  <div id="d-evidence"></div>
+
+  <h3>Verdict</h3>
+  <div id="d-verdict"></div>
+</section>
+
+<script>
+"use strict";
+
+function el(tag, text, cls) {
+  const node = document.createElement(tag);
+  if (text !== undefined && text !== null) node.textContent = String(text);
+  if (cls) node.className = cls;
+  return node;
+}
+
+async function getJSON(url) {
+  const resp = await fetch(url);
+  if (!resp.ok) {
+    let msg = url + " → HTTP " + resp.status;
+    try {
+      const body = await resp.json();
+      if (body && body.error) msg += ": " + body.error;
+    } catch (_) { /* non-JSON error body */ }
+    throw new Error(msg);
+  }
+  return resp.json();
+}
+
+function showError(target, err) {
+  target.replaceChildren(el("p", err.message || String(err), "error"));
+}
+
+function metaPair(label, value) {
+  const span = el("span");
+  span.append(el("span", label + ": "), el("span", value));
+  return span;
+}
+
+async function showSession(id) {
+  const detail = document.getElementById("detail");
+  detail.hidden = false;
+  document.getElementById("d-title").textContent = id;
+  const base = "/api/sessions/" + encodeURIComponent(id);
+  const t = document.getElementById("d-transcript");
+  try {
+    const [summary, transcript, evidence, verdict] = await Promise.all([
+      getJSON(base),
+      getJSON(base + "/transcript"),
+      getJSON(base + "/evidence"),
+      getJSON(base + "/verdict"),
+    ]);
+
+    const cfg = summary.config || {};
+    const state = summary.state || {};
+    const meta = document.getElementById("d-meta");
+    meta.replaceChildren(
+      metaPair("Motion", cfg.motion || ""),
+      metaPair("Phase", state.phase || ""),
+      metaPair("Round", (state.current_round || 0) + " / " + (cfg.rounds || 0)),
+      metaPair("Rubric", cfg.rubric || ""),
+      metaPair("Created", cfg.created_at || "")
+    );
+
+    const full = document.getElementById("d-full");
+    full.href = "/sessions/" + encodeURIComponent(id) + "/dashboard.html";
+
+    t.replaceChildren();
+    const subs = (transcript && transcript.submissions) || [];
+    if (!subs.length) {
+      t.append(el("p", "No submissions yet.", "muted"));
+    }
+    for (const sub of subs) {
+      const box = el("div", null, "entry");
+      box.append(el("div", "Round " + sub.round + " — " + sub.side, "muted"));
+      box.append(el("div", sub.argument, "arg"));
+      if (Array.isArray(sub.evidence) && sub.evidence.length) {
+        const ul = el("ul");
+        for (const e of sub.evidence) {
+          ul.append(el("li", "[" + e.status + "] " + e.claim + " — " + e.source));
+        }
+        box.append(ul);
+      }
+      if (sub.request_end) box.append(el("div", "Requested end of debate.", "muted"));
+      t.append(box);
+    }
+
+    const ev = document.getElementById("d-evidence");
+    ev.replaceChildren();
+    const entries = (evidence && evidence.entries) || [];
+    if (!entries.length) {
+      ev.append(el("p", "Ledger empty.", "muted"));
+    } else {
+      const table = el("table");
+      const head = el("tr");
+      for (const h of ["ID", "Round", "Side", "Claim", "Source", "Status", "Review"]) {
+        head.append(el("th", h));
+      }
+      table.append(head);
+      for (const e of entries) {
+        const row = el("tr");
+        row.append(el("td", e.id));
+        row.append(el("td", e.round));
+        row.append(el("td", e.side));
+        row.append(el("td", e.claim));
+        row.append(el("td", e.source));
+        const status = el("td");
+        status.append(el("span", e.status, "tag"));
+        row.append(status);
+        row.append(el("td", e.review
+          ? e.review.outcome + (e.review.note ? " — " + e.review.note : "")
+          : "-"));
+        table.append(row);
+      }
+      ev.append(table);
+    }
+
+    const v = document.getElementById("d-verdict");
+    if (verdict && verdict.verdict) {
+      v.replaceChildren(el("p", "Winner: " + verdict.verdict.winner));
+    } else {
+      v.replaceChildren(el("p", "No verdict yet.", "muted"));
+    }
+  } catch (err) {
+    showError(t, err);
+  }
+}
+
+async function loadSessions() {
+  const list = document.getElementById("session-list");
+  const status = document.getElementById("sessions-status");
+  try {
+    const sessions = await getJSON("/api/sessions");
+    status.textContent = sessions.length ? "" : "No sessions yet.";
+    for (const s of sessions) {
+      const li = el("li");
+      const a = el("a", s.motion + " — " + s.id);
+      a.href = "#";
+      a.addEventListener("click", (ev) => {
+        ev.preventDefault();
+        showSession(s.id);
+      });
+      li.append(a, el("span", "  [" + s.phase + " · round " + s.current_round + "]", "muted"));
+      list.append(li);
+    }
+  } catch (err) {
+    showError(status, err);
+  }
+}
+
+loadSessions();
+</script>
+</body>
+</html>
