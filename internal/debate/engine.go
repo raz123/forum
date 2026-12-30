@@ -29,6 +29,20 @@ func ratificationPath(dir string, side string) string {
 }
 
 func validSide(side string) bool { return side == SideFor || side == SideAgainst }
+func validEvaluatorSide(side string, cfg Config) bool {
+	if side == SideNeutral {
+		return cfg.NeutralEvaluator
+	}
+	return validSide(side)
+}
+
+func requiredEvaluators(cfg Config) []string {
+	out := []string{SideFor, SideAgainst}
+	if cfg.NeutralEvaluator {
+		out = append(out, SideNeutral)
+	}
+	return out
+}
 
 // roundTranscript is the on-disk shape of transcript/round-NN.json.
 type roundTranscript struct {
@@ -87,13 +101,16 @@ func Create(dir string, motion string, opts CreateOptions) (*Session, error) {
 	}
 
 	cfg := Config{
-		Motion:       motion,
-		Rounds:       rounds,
-		Rubric:       rubric,
-		Weights:      weights,
-		Scope:        opts.Scope,
-		Instructions: opts.Instructions,
-		CreatedAt:    storage.NowUTC(),
+		Motion:                motion,
+		Rounds:                rounds,
+		Rubric:                rubric,
+		Weights:               weights,
+		Scope:                 opts.Scope,
+		Instructions:          opts.Instructions,
+		EvidenceFloor:         opts.EvidenceFloor,
+		NeutralEvaluator:      opts.NeutralEvaluator,
+		RequireJustifications: opts.RequireJustifications,
+		CreatedAt:             storage.NowUTC(),
 	}
 	cfg.ConfigHash = ConfigHashOf(cfg)
 
@@ -226,6 +243,7 @@ func BuildPacket(s *Session, side string) (Packet, error) {
 		History:        []HistoryEntry{},
 		Instructions:   s.Config.Instructions,
 		RequiredOutput: RequiredOutput{},
+		EvidenceRules:  EvidenceRulesFor(s.Config),
 	}
 	for r := 1; r < round; r++ {
 		for _, sd := range []string{SideFor, SideAgainst} {
@@ -255,6 +273,39 @@ func BuildPacket(s *Session, side string) (Packet, error) {
 	return p, nil
 }
 
+func checkEvidenceFloor(s *Session, side string, round int, sub Submission) error {
+	rules := EvidenceRulesFor(s.Config)
+	hasCited := false
+	counts := map[string]int{}
+	for _, e := range s.Ledger.Entries {
+		if e.Side == side {
+			src := strings.TrimSpace(e.Source)
+			if src != "" {
+				counts[src]++
+			}
+		}
+	}
+	for i, e := range sub.Evidence {
+		if len([]rune(strings.TrimSpace(e.Claim))) > rules.MaxClaimChars {
+			return fmt.Errorf("evidence floor: side %s round %02d evidence[%d] claim exceeds %d chars (%d)", side, round, i, rules.MaxClaimChars, len([]rune(strings.TrimSpace(e.Claim))))
+		}
+		if e.Status == statusCited && strings.TrimSpace(e.Source) != "" {
+			hasCited = true
+		}
+		src := strings.TrimSpace(e.Source)
+		if src != "" {
+			counts[src]++
+			if counts[src] > rules.MaxReusePerSource {
+				return fmt.Errorf("evidence floor: side %s round %02d source %q reused %d times (max %d)", side, round, src, counts[src], rules.MaxReusePerSource)
+			}
+		}
+	}
+	if !hasCited {
+		return fmt.Errorf("evidence floor: side %s round %02d submission must contain at least one cited entry with a non-empty source", side, round)
+	}
+	return nil
+}
+
 // SubmitSubmission validates sub and records it for the current round.
 // The inbox file is created exclusively (O_CREATE|O_EXCL), so a duplicate
 // submission for the same round and side fails loudly. Evidence entries
@@ -277,6 +328,11 @@ func SubmitSubmission(s *Session, side string, sub Submission) (StoredSubmission
 			return errors.New("evidence ledger is frozen")
 		}
 		round := s.State.CurrentRound
+		if s.Config.EvidenceFloor {
+			if err := checkEvidenceFloor(s, side, round, sub); err != nil {
+				return err
+			}
+		}
 		path := submissionPath(s.Dir, round, side)
 		if err := os.MkdirAll(filepath.Dir(path), 0o755); err != nil {
 			return err
@@ -377,8 +433,8 @@ func Advance(s *Session) (string, error) {
 // transcript, the frozen evidence ledger and the required Ballot output.
 // Only the voting phase may build ballot packets.
 func BuildBallotPacket(s *Session, side string) (BallotPacket, error) {
-	if !validSide(side) {
-		return BallotPacket{}, fmt.Errorf("invalid side %q", side)
+	if !validEvaluatorSide(side, s.Config) {
+		return BallotPacket{}, fmt.Errorf("invalid evaluator side %q", side)
 	}
 	if s.State.Phase != PhaseVoting {
 		return BallotPacket{}, fmt.Errorf("ballot packet requires phase %s, current phase is %s", PhaseVoting, s.State.Phase)
@@ -386,6 +442,16 @@ func BuildBallotPacket(s *Session, side string) (BallotPacket, error) {
 	transcript, err := AllSubmissions(s)
 	if err != nil {
 		return BallotPacket{}, err
+	}
+	ro := Ballot{}
+	if s.Config.RequireJustifications {
+		ro.Justifications = map[string]map[string]string{}
+		for _, sd := range []string{SideFor, SideAgainst} {
+			ro.Justifications[sd] = map[string]string{}
+			for _, c := range Criteria {
+				ro.Justifications[sd][c] = fmt.Sprintf("justification for %s %s", sd, c)
+			}
+		}
 	}
 	return BallotPacket{
 		DebateID:       s.State.DebateID,
@@ -396,14 +462,15 @@ func BuildBallotPacket(s *Session, side string) (BallotPacket, error) {
 		Transcript:     transcript,
 		Evidence:       append([]EvidenceEntry{}, s.Ledger.Entries...),
 		Frozen:         s.Ledger.Frozen,
-		RequiredOutput: Ballot{},
+		RequiredOutput: ro,
+		ReviewRubric:   ReviewRubric,
 	}, nil
 }
 
 // SetModelConfig records which model/endpoint served one side. It runs
 // under the session lock, audits the change and persists state.
 func SetModelConfig(s *Session, side string, cfg ModelConfig) error {
-	if !validSide(side) {
+	if side != SideFor && side != SideAgainst && side != SideNeutral {
 		return fmt.Errorf("invalid side %q", side)
 	}
 	return WithLock(s, func() error {
@@ -435,11 +502,20 @@ func SupportedSides(ledger Ledger) map[string]bool {
 // phase moves to ratification; the verdict is returned then, nil while a
 // ballot is still missing.
 func SubmitBallot(s *Session, side string, b Ballot) (*Verdict, error) {
-	if !validSide(side) {
-		return nil, fmt.Errorf("invalid side %q", side)
+	if !validEvaluatorSide(side, s.Config) {
+		return nil, fmt.Errorf("invalid evaluator side %q", side)
 	}
 	if errs := ValidateBallot(b, s.Config.Weights); len(errs) > 0 {
 		return nil, errs
+	}
+	if s.Config.RequireJustifications {
+		for _, sd := range []string{SideFor, SideAgainst} {
+			for _, c := range Criteria {
+				if strings.TrimSpace(b.Justifications[sd][c]) == "" {
+					return nil, fmt.Errorf("justifications required: missing justifications.%s.%s", sd, c)
+				}
+			}
+		}
 	}
 	var verdict *Verdict
 	err := WithLock(s, func() error {
@@ -475,7 +551,13 @@ func SubmitBallot(s *Session, side string, b Ballot) (*Verdict, error) {
 			return err
 		}
 		s.State.Ballots[side] = b
-		if len(s.State.Ballots) >= 2 {
+		complete := true
+		for _, req := range requiredEvaluators(s.Config) {
+			if _, ok := s.State.Ballots[req]; !ok {
+				complete = false
+			}
+		}
+		if complete {
 			v := ComputeVerdict(s.State.Ballots, s.Config.Weights)
 			s.State.Verdict = &v
 			s.State.Phase = PhaseRatification
@@ -667,6 +749,15 @@ func ExportMarkdown(s *Session) (string, error) {
 		mdCell(s.Config.Rubric), w.Evidence, w.Logic, w.Rebuttal, w.IntellectualHonesty)
 	fmt.Fprintf(&b, "- Phase: %s\n", s.State.Phase)
 	fmt.Fprintf(&b, "- Rounds: %d (current %d)\n", s.Config.Rounds, s.State.CurrentRound)
+	if s.Config.EvidenceFloor || s.Config.NeutralEvaluator || s.Config.RequireJustifications {
+		fmt.Fprintf(&b, "- Quality gates: evidence_floor=%t neutral_evaluator=%t require_justifications=%t\n",
+			s.Config.EvidenceFloor, s.Config.NeutralEvaluator, s.Config.RequireJustifications)
+	}
+	for _, side := range []string{SideFor, SideAgainst, SideNeutral} {
+		if mc, ok := s.State.ModelConfig[side]; ok && (mc.Model != "" || mc.Endpoint != "") {
+			fmt.Fprintf(&b, "- Model (%s): %s (%s, %s)\n", side, mdCell(mc.Model), mdCell(mc.Endpoint), mc.At)
+		}
+	}
 	if v := s.State.Verdict; v != nil {
 		fmt.Fprintf(&b, "- Verdict: winner **%s** (FOR %.2f — AGAINST %.2f)\n", v.Winner, v.Scores.FOR, v.Scores.AGAINST)
 	} else {
@@ -708,7 +799,7 @@ func ExportMarkdown(s *Session) (string, error) {
 	}
 
 	b.WriteString("\n## Ballots\n")
-	for _, side := range []string{SideFor, SideAgainst} {
+	for _, side := range []string{SideFor, SideAgainst, SideNeutral} {
 		ballot, ok := s.State.Ballots[side]
 		if !ok {
 			continue
@@ -725,6 +816,16 @@ func ExportMarkdown(s *Session) (string, error) {
 			}
 			fmt.Fprintf(&b, "| %s | %.10g | %.10g | %.10g | %.10g |\n",
 				sd, sc.Evidence, sc.Logic, sc.Rebuttal, sc.IntellectualHonesty)
+		}
+		if len(ballot.Justifications) > 0 {
+			b.WriteString("\nJustifications:\n")
+			for _, sd := range []string{SideFor, SideAgainst} {
+				for _, c := range Criteria {
+					if txt := ballot.Justifications[sd][c]; strings.TrimSpace(txt) != "" {
+						fmt.Fprintf(&b, "- %s %s: %s\n", sd, c, mdCell(txt))
+					}
+				}
+			}
 		}
 	}
 

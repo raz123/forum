@@ -20,20 +20,21 @@ import (
 	"forum/internal/dashboard"
 	"forum/internal/debate"
 	"forum/internal/evidence"
+	"forum/internal/storage"
 )
 
 const usage = `forum — file-based forum debate engine
 
 Usage:
-  forum new <dir> <motion> [--rounds N] [--rubric balanced|logical] [--scope S] [--instructions I]
+  forum new <dir> <motion> [--rounds N] [--rubric balanced|logical] [--scope S] [--instructions I] [--evidence-floor|--no-evidence-floor] [--neutral-evaluator] [--require-justifications|--no-require-justifications]
   forum status <dir>
   forum packet --side FOR|AGAINST <dir>
-  forum submit --side FOR|AGAINST --file <submission.json> <dir>
+  forum submit --side FOR|AGAINST --file <submission.json> [--model NAME] <dir>
   forum advance <dir>
   forum evidence-review --id <ID> --outcome supports|contradicts|inconclusive|unreviewed [--source S] [--note N] <dir>
   forum evidence-freeze <dir>
-  forum ballot-packet --side FOR|AGAINST <dir>
-  forum submit-ballot --side FOR|AGAINST --file <ballot.json> <dir>
+  forum ballot-packet --side FOR|AGAINST|NEUTRAL <dir>
+  forum submit-ballot --side FOR|AGAINST|NEUTRAL --file <ballot.json> [--model NAME] <dir>
   forum submit-ratification --side FOR|AGAINST --file <ratification.json> <dir>
   forum dashboard <dir> [--out <file>]
   forum export <dir> [--out <file>]
@@ -131,6 +132,21 @@ func requireSide(side string) {
 	}
 }
 
+func requireEvaluatorSide(side string) {
+	if side != debate.SideFor && side != debate.SideAgainst && side != debate.SideNeutral {
+		usageErr(fmt.Sprintf("--side must be %s, %s or %s, got %q", debate.SideFor, debate.SideAgainst, debate.SideNeutral, side))
+	}
+}
+
+func recordModel(s *debate.Session, side, model string) {
+	if model == "" {
+		return
+	}
+	if err := debate.SetModelConfig(s, side, debate.ModelConfig{Endpoint: "manual", Model: model, At: storage.NowUTC()}); err != nil {
+		die(err)
+	}
+}
+
 func oneDir(rest []string, cmd string) string {
 	if len(rest) != 1 {
 		usageErr(fmt.Sprintf("%s takes exactly one session <dir>", cmd))
@@ -163,15 +179,25 @@ func main() {
 		rubric := fs.String("rubric", "", "rubric: balanced (default) or logical")
 		scope := fs.String("scope", "", "scope of the debate")
 		instructions := fs.String("instructions", "", "extra instructions for the agents")
-		rest := parse(fs, args)
+		evidenceFloor := fs.Bool("evidence-floor", true, "require evidence floor (default true)")
+		noEvidenceFloor := fs.Bool("no-evidence-floor", false, "disable evidence floor")
+		neutralEvaluator := fs.Bool("neutral-evaluator", false, "require a NEUTRAL evaluator ballot")
+		requireJustifications := fs.Bool("require-justifications", true, "require ballot justifications (default true)")
+		noRequireJustifications := fs.Bool("no-require-justifications", false, "do not require ballot justifications")
+		rest := parse(fs, args, "evidence-floor", "no-evidence-floor", "neutral-evaluator", "require-justifications", "no-require-justifications")
 		if len(rest) < 2 {
 			usageErr("new takes <dir> <motion>")
 		}
+		ef := *evidenceFloor && !*noEvidenceFloor
+		rj := *requireJustifications && !*noRequireJustifications
 		s, err := debate.Create(rest[0], strings.Join(rest[1:], " "), debate.CreateOptions{
-			Rounds:       *rounds,
-			Rubric:       *rubric,
-			Scope:        *scope,
-			Instructions: *instructions,
+			Rounds:                *rounds,
+			Rubric:                *rubric,
+			Scope:                 *scope,
+			Instructions:          *instructions,
+			EvidenceFloor:         ef,
+			NeutralEvaluator:      *neutralEvaluator,
+			RequireJustifications: rj,
 		})
 		if err != nil {
 			die(err)
@@ -199,7 +225,11 @@ func main() {
 			frozen = "yes"
 		}
 		fmt.Printf("ledger: %d entries, frozen: %s\n", len(s.Ledger.Entries), frozen)
-		fmt.Printf("ballots: %d/2\n", len(s.State.Ballots))
+		expectedBallots := 2
+		if s.Config.NeutralEvaluator {
+			expectedBallots = 3
+		}
+		fmt.Printf("ballots: %d/%d\n", len(s.State.Ballots), expectedBallots)
 		if v := s.State.Verdict; v != nil {
 			fmt.Printf("verdict: winner %s (FOR %.2f, AGAINST %.2f)\n", v.Winner, v.Scores.FOR, v.Scores.AGAINST)
 		} else {
@@ -233,6 +263,7 @@ func main() {
 		fs := flag.NewFlagSet("submit", flag.ContinueOnError)
 		side := fs.String("side", "", "FOR or AGAINST")
 		file := fs.String("file", "", "path to the submission JSON")
+		model := fs.String("model", "", "model name to record as provenance")
 		rest := parse(fs, args)
 		if *side == "" || *file == "" {
 			usageErr("submit requires --side and --file")
@@ -250,6 +281,7 @@ func main() {
 		if err != nil {
 			die(err)
 		}
+		recordModel(s, *side, *model)
 		printJSON(stored)
 
 	case "advance":
@@ -298,12 +330,12 @@ func main() {
 
 	case "ballot-packet":
 		fs := flag.NewFlagSet("ballot-packet", flag.ContinueOnError)
-		side := fs.String("side", "", "FOR or AGAINST")
+		side := fs.String("side", "", "FOR, AGAINST or NEUTRAL")
 		rest := parse(fs, args)
 		if *side == "" {
 			usageErr("ballot-packet requires --side")
 		}
-		requireSide(*side)
+		requireEvaluatorSide(*side)
 		s, err := debate.LoadSession(oneDir(rest, "ballot-packet"))
 		if err != nil {
 			die(err)
@@ -316,13 +348,14 @@ func main() {
 
 	case "submit-ballot":
 		fs := flag.NewFlagSet("submit-ballot", flag.ContinueOnError)
-		side := fs.String("side", "", "FOR or AGAINST")
+		side := fs.String("side", "", "FOR, AGAINST or NEUTRAL")
 		file := fs.String("file", "", "path to the ballot JSON")
+		model := fs.String("model", "", "model name to record as provenance")
 		rest := parse(fs, args)
 		if *side == "" || *file == "" {
 			usageErr("submit-ballot requires --side and --file")
 		}
-		requireSide(*side)
+		requireEvaluatorSide(*side)
 		s, err := debate.LoadSession(oneDir(rest, "submit-ballot"))
 		if err != nil {
 			die(err)
@@ -335,6 +368,7 @@ func main() {
 		if err != nil {
 			die(err)
 		}
+		recordModel(s, *side, *model)
 		if v == nil {
 			fmt.Println("ballot recorded; awaiting the other ballot")
 		} else {

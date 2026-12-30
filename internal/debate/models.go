@@ -32,7 +32,19 @@ const (
 const (
 	SideFor     = "FOR"
 	SideAgainst = "AGAINST"
+	SideNeutral = "NEUTRAL"
 )
+
+// Criteria in ballot justifications / rubric order.
+var Criteria = []string{"evidence", "logic", "rebuttal", "intellectual_honesty"}
+
+// ReviewRubric is the evidence-review standard shown to balloters.
+const ReviewRubric = `Evidence review standard:
+- A bundled or multi-part claim is inconclusive unless every subclaim is verbatim-supported by the fetched source text.
+- Meta-descriptions ("the page describes X") support only factual content actually established on the page, not the broader proposition the claim asserts.
+- Source tiers: Wikipedia, encyclopedia articles, and fatwa-Q&A sites alone support at most "inconclusive", unless the claim is narrowly factual (e.g. exact wording or grading shown on the page).
+- Uncited claims are unreviewed and never support a side.
+- "supports" requires fetched text that establishes the specific claim, including any numbers or population figures the claim states.`
 
 // Weights holds the per-criterion rubric weights. All four must sum to 1.
 type Weights struct {
@@ -45,14 +57,17 @@ type Weights struct {
 // Config is the immutable debate configuration, written once to
 // config.json at creation and never modified afterwards.
 type Config struct {
-	Motion       string  `json:"motion"`
-	Rounds       int     `json:"rounds"`
-	Rubric       string  `json:"rubric"`
-	Weights      Weights `json:"weights"`
-	Scope        string  `json:"scope"`
-	Instructions string  `json:"instructions"`
-	CreatedAt    string  `json:"created_at"`
-	ConfigHash   string  `json:"config_hash"`
+	Motion                string  `json:"motion"`
+	Rounds                int     `json:"rounds"`
+	Rubric                string  `json:"rubric"`
+	Weights               Weights `json:"weights"`
+	Scope                 string  `json:"scope"`
+	Instructions          string  `json:"instructions"`
+	EvidenceFloor         bool    `json:"evidence_floor,omitempty"`
+	NeutralEvaluator      bool    `json:"neutral_evaluator,omitempty"`
+	RequireJustifications bool    `json:"require_justifications,omitempty"`
+	CreatedAt             string  `json:"created_at"`
+	ConfigHash            string  `json:"config_hash"`
 }
 
 // ModelConfig records which model/endpoint served one side. Secrets are
@@ -154,6 +169,23 @@ type RequiredOutput struct {
 	Improvements []string        `json:"improvements"`
 }
 
+// EvidenceRules describes the evidence constraints a packet recipient must meet.
+type EvidenceRules struct {
+	MinCitedPerRound  int  `json:"min_cited_per_round"`
+	MaxClaimChars     int  `json:"max_claim_chars"`
+	MaxReusePerSource int  `json:"max_reuse_per_source"`
+	OneClaimPerEntry  bool `json:"one_claim_per_entry"`
+}
+
+// EvidenceRulesFor returns the rules reflecting cfg.
+func EvidenceRulesFor(cfg Config) EvidenceRules {
+	r := EvidenceRules{MaxClaimChars: 280, MaxReusePerSource: 2, OneClaimPerEntry: true}
+	if cfg.EvidenceFloor {
+		r.MinCitedPerRound = 1
+	}
+	return r
+}
+
 // Packet is the blind prompt for one side in the current round. It never
 // contains current-round opponent material, ballots or ratifications.
 type Packet struct {
@@ -169,6 +201,7 @@ type Packet struct {
 	History                  []HistoryEntry `json:"history"`
 	Instructions             string         `json:"instructions"`
 	RequiredOutput           RequiredOutput `json:"required_output"`
+	EvidenceRules            EvidenceRules  `json:"evidence_rules"`
 }
 
 // SideScores are the four criterion scores (0..10) for one debate side.
@@ -187,10 +220,11 @@ type BallotScores struct {
 
 // Ballot is one evaluator's complete vote.
 type Ballot struct {
-	Scores      BallotScores `json:"scores"`
-	Vote        string       `json:"vote"`
-	Rationale   string       `json:"rationale"`
-	SubmittedAt string       `json:"submitted_at"`
+	Scores         BallotScores                 `json:"scores"`
+	Vote           string                       `json:"vote"`
+	Rationale      string                       `json:"rationale"`
+	Justifications map[string]map[string]string `json:"justifications,omitempty"`
+	SubmittedAt    string                       `json:"submitted_at"`
 }
 
 // BallotPacket is the judging prompt: full transcript plus frozen evidence.
@@ -204,6 +238,7 @@ type BallotPacket struct {
 	Evidence       []EvidenceEntry    `json:"evidence"`
 	Frozen         bool               `json:"frozen"`
 	RequiredOutput Ballot             `json:"required_output"`
+	ReviewRubric   string             `json:"review_rubric"`
 }
 
 // VerdictScores are the final 0..100 scores per side.
@@ -239,10 +274,13 @@ type Session struct {
 
 // CreateOptions carries the optional arguments of Create.
 type CreateOptions struct {
-	Rounds       int
-	Rubric       string
-	Scope        string
-	Instructions string
+	Rounds                int
+	Rubric                string
+	Scope                 string
+	Instructions          string
+	EvidenceFloor         bool
+	NeutralEvaluator      bool
+	RequireJustifications bool
 }
 
 // ValidationError is one validation problem with a JSON-ish path.
@@ -273,7 +311,9 @@ func (v ValidationErrors) Error() string {
 // digest over "motion|rounds|rubric|w1|w2|w3|w4|scope|instructions", where
 // each weight is formatted with %.10g. created_at and config_hash are
 // excluded, so the hash is stable across copies of the config and detects
-// any post-hoc edit of the substantive fields.
+// any post-hoc edit of the substantive fields. The P0 bools are appended
+// only when true (|ef=1|ne=1|rj=1 segments, fixed order), so all-false
+// (legacy) configs hash identically to the pre-P0 canonical form.
 func ConfigHashOf(c Config) string {
 	h := sha256.New()
 	w := c.Weights
@@ -281,6 +321,15 @@ func ConfigHashOf(c Config) string {
 		c.Motion, c.Rounds, c.Rubric,
 		w.Evidence, w.Logic, w.Rebuttal, w.IntellectualHonesty,
 		c.Scope, c.Instructions)
+	if c.EvidenceFloor {
+		fmt.Fprint(h, "|ef=1")
+	}
+	if c.NeutralEvaluator {
+		fmt.Fprint(h, "|ne=1")
+	}
+	if c.RequireJustifications {
+		fmt.Fprint(h, "|rj=1")
+	}
 	return hex.EncodeToString(h.Sum(nil))
 }
 

@@ -83,6 +83,9 @@ func RunRoundBallots(ctx context.Context, forAgent, againstAgent BallotAgent, pa
 //
 // Ballot mode (ballotMode=true): requires the voting phase; fetches both
 // ballots concurrently, stores them, and records model config.
+// With a neutral evaluator configured, ballot mode submits only FOR and
+// AGAINST; the verdict simply stays pending (no hang) until a NEUTRAL
+// ballot is submitted through another path. No neutral HTTP plumbing exists.
 //
 // Endpoint credentials are passed in; they are never logged.
 func RunHTTP(ctx context.Context, s *debate.Session, forURL, againstURL, authFor, authAgainst string, ballotMode bool) error {

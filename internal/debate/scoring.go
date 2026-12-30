@@ -58,8 +58,10 @@ func weightedSum(s SideScores, w Weights) float64 {
 // pure, deterministic function: evaluators are visited in sorted key
 // order. For each evaluator and side the raw weighted sum (0..10) is
 // scaled to 0..100 and rounded to two decimals; the final score per side
-// is the mean over the evaluators present, rounded to two decimals. The
-// winner is FOR, AGAINST or TIE, decided by comparing the rounded finals.
+// is the mean over 1-2 evaluators, or the median over >=3 evaluators
+// (odd: middle value; even: mean of the two middles), rounded to two
+// decimals. The winner is FOR, AGAINST or TIE, decided by comparing the
+// rounded finals.
 func ComputeVerdict(ballots map[string]Ballot, w Weights) Verdict {
 	v := Verdict{PerEvaluator: map[string]map[string]float64{}}
 
@@ -69,8 +71,7 @@ func ComputeVerdict(ballots map[string]Ballot, w Weights) Verdict {
 	}
 	sort.Strings(keys)
 
-	var sumFOR, sumAGAINST float64
-	n := 0
+	var fors, againsts []float64
 	for _, k := range keys {
 		b := ballots[k]
 		evalFOR := round2(weightedSum(b.Scores.FOR, w) * 10)
@@ -79,13 +80,12 @@ func ComputeVerdict(ballots map[string]Ballot, w Weights) Verdict {
 			SideFor:     evalFOR,
 			SideAgainst: evalAGAINST,
 		}
-		sumFOR += evalFOR
-		sumAGAINST += evalAGAINST
-		n++
+		fors = append(fors, evalFOR)
+		againsts = append(againsts, evalAGAINST)
 	}
-	if n > 0 {
-		v.Scores.FOR = round2(sumFOR / float64(n))
-		v.Scores.AGAINST = round2(sumAGAINST / float64(n))
+	if len(fors) > 0 {
+		v.Scores.FOR = round2(aggregate(fors))
+		v.Scores.AGAINST = round2(aggregate(againsts))
 	}
 	switch {
 	case v.Scores.FOR > v.Scores.AGAINST:
@@ -96,4 +96,22 @@ func ComputeVerdict(ballots map[string]Ballot, w Weights) Verdict {
 		v.Winner = "TIE"
 	}
 	return v
+}
+
+// aggregate returns the mean for 1-2 values, the median for >=3.
+func aggregate(vals []float64) float64 {
+	if len(vals) < 3 {
+		sum := 0.0
+		for _, v := range vals {
+			sum += v
+		}
+		return sum / float64(len(vals))
+	}
+	s := append([]float64{}, vals...)
+	sort.Float64s(s)
+	mid := len(s) / 2
+	if len(s)%2 == 1 {
+		return s[mid]
+	}
+	return (s[mid-1] + s[mid]) / 2
 }

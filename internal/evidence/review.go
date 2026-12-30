@@ -7,6 +7,9 @@ import (
 	"forum/internal/storage"
 )
 
+// ReviewRubric is the evidence-review standard (defined in debate to avoid an import cycle).
+const ReviewRubric = debate.ReviewRubric
+
 // ReviewEvidence records the adjudication of one ledger entry. It requires
 // phase evidence_review with an unfrozen ledger and an outcome from
 // {supports, contradicts, inconclusive, unreviewed}; source defaults to

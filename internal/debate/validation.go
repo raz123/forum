@@ -84,6 +84,27 @@ func ValidateBallot(b Ballot, weights Weights) ValidationErrors {
 			Msg:  fmt.Sprintf("invalid vote %q (want FOR or AGAINST)", b.Vote),
 		})
 	}
+	if len(b.Justifications) > 0 {
+		validCrit := map[string]bool{}
+		for _, c := range Criteria {
+			validCrit[c] = true
+		}
+		for side, crits := range b.Justifications {
+			if side != SideFor && side != SideAgainst {
+				errs = append(errs, ValidationError{Path: "justifications", Msg: fmt.Sprintf("invalid side %q (want FOR or AGAINST)", side)})
+				continue
+			}
+			for crit, text := range crits {
+				if !validCrit[crit] {
+					errs = append(errs, ValidationError{Path: fmt.Sprintf("justifications.%s", side), Msg: fmt.Sprintf("invalid criterion %q", crit)})
+					continue
+				}
+				if strings.TrimSpace(text) == "" {
+					errs = append(errs, ValidationError{Path: fmt.Sprintf("justifications.%s.%s", side, crit), Msg: "must be non-empty"})
+				}
+			}
+		}
+	}
 	if strings.TrimSpace(b.Rationale) == "" {
 		errs = append(errs, ValidationError{Path: "rationale", Msg: "must be non-empty"})
 	}

@@ -37,6 +37,13 @@ type ratifyRow struct {
 	SubmittedAt string
 }
 
+type modelRow struct {
+	Side     string
+	Model    string
+	Endpoint string
+	At       string
+}
+
 // view is the template model for a rendered session.
 type view struct {
 	DebateID           string
@@ -55,6 +62,7 @@ type view struct {
 	Ballots            []ballotRow
 	Verdict            *debate.Verdict
 	RatificationStatus string
+	Models             []modelRow
 	Ratifications      []ratifyRow
 }
 
@@ -138,6 +146,11 @@ func buildView(s *debate.Session) (view, error) {
 
 	v.Ballots = sortedBallots(s.State.Ballots)
 	v.Ratifications = sortedRatifications(s.State.Ratifications)
+	for _, side := range []string{debate.SideFor, debate.SideAgainst, debate.SideNeutral} {
+		if mc, ok := s.State.ModelConfig[side]; ok && (mc.Model != "" || mc.Endpoint != "") {
+			v.Models = append(v.Models, modelRow{Side: side, Model: mc.Model, Endpoint: mc.Endpoint, At: mc.At})
+		}
+	}
 	return v, nil
 }
 
@@ -236,6 +249,13 @@ ul.evi { margin: .4rem 0 0; padding-left: 1.1rem; font-size: .88rem; }
 {{range .Weights}}<tr><td>{{.Label}}</td><td>{{.Value}}</td></tr>
 {{end}}</table>
 <h2>Transcript</h2>
+{{if .Models}}
+<h2>Model provenance</h2>
+<table>
+<tr><th>Side</th><th>Model</th><th>Endpoint</th><th>At</th></tr>
+{{range .Models}}<tr><td>{{.Side}}</td><td>{{.Model}}</td><td>{{.Endpoint}}</td><td>{{.At}}</td></tr>
+{{end}}</table>
+{{end}}
 {{if .Transcript}}{{range .Transcript}}
 <div class="round">
 <h3>Round {{.Round}}</h3>
@@ -276,6 +296,7 @@ ul.evi { margin: .4rem 0 0; padding-left: 1.1rem; font-size: .88rem; }
 <tr><td>AGAINST</td><td>{{.Ballot.Scores.AGAINST.Evidence}}</td><td>{{.Ballot.Scores.AGAINST.Logic}}</td><td>{{.Ballot.Scores.AGAINST.Rebuttal}}</td><td>{{.Ballot.Scores.AGAINST.IntellectualHonesty}}</td></tr>
 </table>
 <p class="arg">{{.Ballot.Rationale}}</p>
+{{if .Ballot.Justifications}}<ul class="evi">{{range $sd, $crits := .Ballot.Justifications}}{{range $crit, $txt := $crits}}<li>{{$sd}} {{$crit}}: {{$txt}}</li>{{end}}{{end}}</ul>{{end}}
 </div>
 {{end}}{{else}}<p class="muted">No ballots yet.</p>{{end}}
 <h2>Verdict</h2>

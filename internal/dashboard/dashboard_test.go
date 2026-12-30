@@ -210,3 +210,66 @@ func TestServerEndpoints(t *testing.T) {
 		}
 	})
 }
+
+func TestRenderNeutralBallot(t *testing.T) {
+	dir := filepath.Join(t.TempDir(), "debate")
+	s, err := debate.Create(dir, "neutral motion", debate.CreateOptions{Rounds: 1, NeutralEvaluator: true})
+	if err != nil {
+		t.Fatalf("Create: %v", err)
+	}
+	mustSubmit(t, s, debate.SideFor, debate.Submission{Argument: "for argument"})
+	mustSubmit(t, s, debate.SideAgainst, debate.Submission{Argument: "against argument"})
+	if _, err := debate.Advance(s); err != nil {
+		t.Fatal(err)
+	}
+	if err := evidence.FreezeEvidence(s); err != nil {
+		t.Fatal(err)
+	}
+	mk := func(vote string, fv, av float64) debate.Ballot {
+		m := func(v float64) debate.SideScores {
+			return debate.SideScores{Evidence: v, Logic: v, Rebuttal: v, IntellectualHonesty: v}
+		}
+		b := debate.Ballot{Scores: debate.BallotScores{FOR: m(fv), AGAINST: m(av)}, Vote: vote, Rationale: "r"}
+		b.Justifications = map[string]map[string]string{
+			"FOR":     {"evidence": "for-evidence-just"},
+			"AGAINST": {"evidence": "against-evidence-just"},
+		}
+		return b
+	}
+	if _, err := debate.SubmitBallot(s, debate.SideFor, mk(debate.SideFor, 5, 5)); err != nil {
+		t.Fatal(err)
+	}
+	if _, err := debate.SubmitBallot(s, debate.SideAgainst, mk(debate.SideAgainst, 5, 5)); err != nil {
+		t.Fatal(err)
+	}
+	v, err := debate.SubmitBallot(s, debate.SideNeutral, mk(debate.SideFor, 5, 5))
+	if err != nil || v == nil {
+		t.Fatalf("neutral ballot v=%v err=%v", v, err)
+	}
+	if err := debate.SetModelConfig(s, debate.SideFor, debate.ModelConfig{Endpoint: "manual", Model: "smoke-model", At: "2026-12-30T00:00:00Z"}); err != nil {
+		t.Fatal(err)
+	}
+	html, err := Render(s)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if !strings.Contains(html, "NEUTRAL") {
+		t.Error("dashboard missing NEUTRAL evaluator")
+	}
+	if !strings.Contains(html, "for-evidence-just") {
+		t.Error("dashboard missing justifications")
+	}
+	if !strings.Contains(html, "smoke-model") {
+		t.Error("dashboard missing model provenance")
+	}
+	md, err := debate.ExportMarkdown(s)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if !strings.Contains(md, "NEUTRAL") || !strings.Contains(md, "for-evidence-just") {
+		t.Error("export missing NEUTRAL ballot / justifications")
+	}
+	if !strings.Contains(md, "smoke-model") {
+		t.Error("export missing model provenance")
+	}
+}

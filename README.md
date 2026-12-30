@@ -320,8 +320,9 @@ Scoring pipeline (deterministic, no clocks or randomness):
 
 1. **Per evaluator, per side:** `Σ(weight × criterion)` × 10, rounded to 2
    decimal places (half away from zero).
-2. **Final side score:** mean of the evaluators' scores for that side,
-   rounded to 2 decimal places.
+2. **Final side score:** with two evaluators, the mean of their scores for
+   that side; with three (optional neutral evaluator, see Quality gates),
+   the median — robust to one partisan outlier. Rounded to 2 decimal places.
 3. **Winner:** the side with the higher rounded final; exactly equal finals
    produce `TIE`.
 
@@ -342,6 +343,41 @@ The verdict is recomputable from the stored ballots at any time —
 - **Ballot cap:** a side with no `supports` review may not receive an
   evidence score above 5 in any ballot — such a ballot is rejected with an
   error naming the side. `contradicts` does not count as support.
+- **Evidence floor (quality-gated sessions):** when enabled in the frozen
+  config, every submission must contain at least one `cited` entry with a
+  source, each claim is one proposition of at most 280 characters, and the
+  same source may be used at most twice per side per debate. Packets carry
+  these rules as `evidence_rules`. Sessions created before this gate existed
+  (or with `--no-evidence-floor`) are unaffected.
+- **Review rubric:** bundled multi-part claims are `inconclusive` unless
+  every subclaim is established by the fetched source; meta-descriptions
+  ("the page describes…") support only the factual content actually shown;
+  uncited (`inference`/`hypothetical`) claims are `unreviewed`, never
+  `supports`. The rubric text travels in every ballot packet
+  (`review_rubric`).
+
+## Quality gates
+
+New CLI sessions default to `evidence_floor=true` and
+`require_justifications=true` (disable with `--no-evidence-floor` /
+`--no-require-justifications`); library-created sessions default to off for
+compatibility, and pre-existing session configs verify unchanged.
+
+- **Neutral evaluator (`--neutral-evaluator`):** a third independent ballot
+  from side `NEUTRAL`; the verdict waits for it and uses the median of three
+  per side (see Scoring rubrics). Manual mode: submit it like any ballot
+  (`ballot-packet --side NEUTRAL`, `submit-ballot --side NEUTRAL`).
+  `run-http --ballot` submits FOR/AGAINST ballots only and will not complete
+  a neutral-gated verdict by itself.
+- **Criterion justifications:** when required, a ballot must carry a
+  non-empty justification for every criterion of both sides
+  (`justifications: {FOR: {evidence: …, logic: …}, AGAINST: {…}}`), so scores
+  are anchored to specific transcript/evidence references.
+- **Model provenance:** manual submits accept `--model NAME`
+  (`submit --model …`, `submit-ballot --model …`), recorded per side in
+  `state.json` `model_config` (`endpoint: "manual"`) and rendered in the
+  dashboard/export. Record it for every agent run — two calls to the same
+  model are not independent merely because their labels differ.
 
 ## Phases
 
