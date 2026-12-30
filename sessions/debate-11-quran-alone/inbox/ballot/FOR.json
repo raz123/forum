@@ -1,0 +1,33 @@
+{
+  "scores": {
+    "FOR": {
+      "evidence": 6.5,
+      "logic": 7,
+      "rebuttal": 7,
+      "intellectual_honesty": 9.5
+    },
+    "AGAINST": {
+      "evidence": 8,
+      "logic": 9,
+      "rebuttal": 8.5,
+      "intellectual_honesty": 8.5
+    }
+  },
+  "vote": "AGAINST",
+  "rationale": "Weighted totals (evidence 0.4, logic 0.3, rebuttal 0.2, intellectual_honesty 0.1): FOR = 0.4*6.5 + 0.3*7.0 + 0.2*7.0 + 0.1*9.5 = 7.05; AGAINST = 0.4*8.0 + 0.3*9.0 + 0.2*8.5 + 0.1*8.5 = 8.45. FOR has the cleaner evidence ledger (6 supports vs AGAINST's 5 supports + 1 inconclusive) and the debate's most honest concessions, and its source-vs-codebook and descriptive-vs-normative distinctions are genuine advances. But those concessions concede AGAINST's ritual-specificity case on its own terms: the Quran alone does not state rak'ah counts, invalidators, zakat nisab/rates or uniform hajj sequence, and AGAINST's unanswered point is that once inherited practice fixes those validity-determining details, the fixing functions normatively — so FOR's 'thinner sufficiency' reads as a retreat from the motion as worded rather than a fulfilment of it. AGAINST therefore wins on weighted score.",
+  "justifications": {
+    "AGAINST": {
+      "evidence": "Five AGAINST items were reviewed 'supports' and one 'inconclusive' (R03-AGAINST-02, where 33:21's qualified audience was relabelled 'believers'), so the raw ledger is 5 supports + 1 inconclusive versus FOR's 6 supports. AGAINST nonetheless earns the higher evidence score because its supported items go to the centre of the motion: R01-AGAINST-01 (16:44 explanatory role), R01-AGAINST-02 (commanded prayer/zakat without Zuhr rak'ahs or nisab, albeit from a fatwa-Q\u0026A source whose weight is limited), R02-AGAINST-01 (4:80), R02-AGAINST-02 (33:21 excellent example, fully supported in R2), and R03-AGAINST-01 (4:59 referral).",
+      "intellectual_honesty": "High throughout: R1 fairly steelmans the Quranist position, R2 concedes the Quran commands core worships and calls itself detailed (6:38, 6:114, 16:89), concedes 59:7's fay' context and that not every attributed report is automatically binding, and R3 concedes prayer times are specified (17:78, 11:114) and that authentication/reliability remain a separate unresolved problem. Deducted slightly for the R03-AGAINST-02 audience overstatement and for not yet defending transmission reliability.",
+      "logic": "AGAINST's core distinction — between the Quran commanding that an act is obligatory and specifying its constitutive, validity-determining details — is the strongest logical move in the debate and survives FOR's replies. Its R3 formulation that obligations as practiced include validity, omission and liability attaching to determinate forms directly meets FOR's source-vs-codebook distinction without assuming every hadith is authentic or reliable.",
+      "rebuttal": "AGAINST rebuts each FOR move in turn: R1 steelmans Quranist readings of 6:38/16:89/18:54 and 64:12 before pressing ritual underspecification; R2 concedes the fay' context of 59:7 and that not every report binds, then turns to 4:59/16:44/4:80/33:21; R3 answers FOR's timing verses and descriptive-history claim head-on, arguing once communal memory fixes counts, invalidators, nisab and hajj sequence the fixing is normative. This is more complete rebuttal coverage than FOR's, though it leaves isnad reliability undefended (as its own R1 improvements note)."
+    },
+    "FOR": {
+      "evidence": "All six FOR items were reviewed 'supports', including R01-FOR-01 (16:89 explanation/guide/mercy), R02-FOR-01/02 (17:78, 11:114 prayer times), and R03-FOR-01/02 (64:12 clear delivery, 4:80 not a keeper). Credit is however capped because these support narrow textual claims and rebuttal points, not the central sufficiency proposition itself: no FOR evidence establishes rak'ah counts, zakat nisab/rates or hajj sequence, which FOR concedes in R2/R3 are absent from the text alone.",
+      "intellectual_honesty": "Exemplary and repeated: R1 concedes sufficiency-for-obligation is weaker than sufficiency-for-uniform-ritual; R2 concedes rak'ah counts, totals, invalidators, nisab/percentage and livestock rules are unstated and derivations are underdetermined; R3 repeats the concession and states the case FOR loses on the codebook reading. FOR also steelmans 4:59, 59:7 and 16:44 in R1 before contesting them.",
+      "logic": "R1-R3 build a coherent distinction between sufficiency as normative source and sufficiency as a uniform codebook, and between a living Messenger's bayan (16:44) and posthumous hadith authority. The logic is weakened by its dependence on re-scoping the motion: R3 concedes 'if sufficiency means mechanically reproducing traditional ritual validity unaided, FOR loses', and AGAINST plausibly replies that determinate validity conditions are part of the obligations the motion asks about.",
+      "rebuttal": "FOR directly engages AGAINST's strongest points across rounds: R2 answers delegation and adds the timing verses 17:78/11:114, and R3 names the institutional objection (post-Prophetic transmission via 4:59, 16:44, 4:80, 33:21) and answers it with the epistemic-descriptive vs normative-transmission distinction. It scores below AGAINST because that answer asserts rather than proves that communal fixation of contested ritual details can remain merely descriptive while still deciding validity."
+    }
+  },
+  "submitted_at": "2026-12-30T06:55:11Z"
+}

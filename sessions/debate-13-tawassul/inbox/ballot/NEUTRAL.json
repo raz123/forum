@@ -1,0 +1,33 @@
+{
+  "scores": {
+    "FOR": {
+      "evidence": 7,
+      "logic": 7,
+      "rebuttal": 7,
+      "intellectual_honesty": 9
+    },
+    "AGAINST": {
+      "evidence": 8,
+      "logic": 9,
+      "rebuttal": 9,
+      "intellectual_honesty": 9
+    }
+  },
+  "vote": "AGAINST",
+  "rationale": "Weighted totals (integer scores): FOR 7.2, AGAINST 8.6 (evidence 0.4, logic 0.3, rebuttal 0.2, intellectual_honesty 0.1). Applying the review rubric, all 12 evidence items are reviewed 'supports', but most support only narrow source-content claims (exact Q5:35 wording, the blind man's formula in the Prophet's lifetime, narrative context, or what a fatwa/Q\u0026A page states) rather than the broader motion. FOR establishes a coherent, God-directed form (d) distinct from petitioning the deceased as independent granter (c), and a taught formula addressed to God. However FOR expressly concedes Q5:35 alone does not specify a deceased person's rank and that the Tabarani post-death Uthman ibn Hunayf report is graded weak, leaving the decisive post-death warrant resting on a scholarly argument (IslamQA, fatwa-Q\u0026A tier, narrowly factual only) rather than sound precedent. AGAINST's contextual evidence from Tirmidhi 3578 and Bukhari 1010 directly anchors the precedents in living supplication, and its logic correctly separates coherence/permission for the intercessor from revealed authorisation for petitioners to invoke by rank after death. That burden-of-warrant gap, conceded in substance by FOR, decides the weighted vote for AGAINST.",
+  "justifications": {
+    "AGAINST": {
+      "evidence": "6/6 AGAINST items reviewed 'supports' on narrow claims, including primary-text context: Q5:35 sequence and lack of specification of a deceased essence (R01-AGAINST-01, R02-AGAINST-01), Tirmidhi blind man first asking the living Prophet who offers to supplicate before teaching the formula (R02-AGAINST-02, R03-AGAINST-01), and Bukhari 1010 Umar asking living-present al-Abbas to invoke Allah for rain (R03-AGAINST-02). R01-AGAINST-02 (IslamWeb fatwa) counts only as narrow exact source-content under the tier rubric. Overall the primary narrative-context evidence is marginally more directly probative of the precedents' scope than FOR's secondary post-death reports, though neither side's narrow evidence alone proves the full theological proposition.",
+      "intellectual_honesty": "Very high (9.0). AGAINST steelmans Ash'ari/Maturidi/Sufi permissibility, concedes (a) and (b), real God-permitted intercession, dependent mediation not breaching tawhid, the God-directed grammar of the blind man's formula, and that tafsir glosses and Q17:57 neediness do not exclude mediation. It frames prohibition as tawhid-protective/warrant-based rather than accusing all practitioners of shirk, and does not deny prophets' honour or Judgment Day intercession. Slight deduction only for pressing the al-Abbas/silence inference as 'telling' beyond strict logical entailment, though it acknowledges its cumulative character.",
+      "logic": "Strongest logical structure: distinguishes (a)/(b) licit living precedents from (c) petitioning the dead and (d) posthumous invocation by rank; insists a general noun (wasila), God's permission of intercession, and neediness-compatible mediation do not by themselves specify a petitioner formula after death; and frames Companion practice (Umar choosing living al-Abbas after the Prophet's death) as probative pattern for a worship act requiring revelation. This correctly shifts burden to positive warrant rather than coherence. Minor overreach risk in treating silence/choice as telling, which AGAINST appropriately presents as cumulative rather than deductive.",
+      "rebuttal": "AGAINST concedes FOR's valid points (grammar is God-directed, (d) is not (c), neediness compatible with mediation, tafsir gloss does not exhaust wasila) and then shows they establish coherence, not authorisation. It answers the formula argument with its living-request context, the intercession argument with permission-for-intercessor vs permission-for-petitioners, and al-Abbas as (b) not (d). Its rebuttal survives FOR's concessions (Q5:35 insufficient alone, Tabarani weak) which leave the motion's posthumous claim unproved."
+    },
+    "FOR": {
+      "evidence": "6/6 FOR items reviewed 'supports' on narrow claims: Q5:35 wording (R01-FOR-01), Tirmidhi/Ibn Majah formula asking God by the Prophet and for his accepted intercession (R01-FOR-02, R02-FOR-01, R03-FOR-01), SeekersGuidance reporting Uthman ibn Hunayf teaching the formula after the passing citing Tabarani (R02-FOR-02), and IslamQA arguing no life/after-passing difference (R03-FOR-02). Under the rubric the last two are fatwa/Q\u0026A or secondary source-content claims supporting at most the narrow factual proposition that those pages say this, not sound post-death precedent; FOR itself later concedes the Tabarani narration is graded weak by al-Albani. Strong for the lifetime formula, insufficient for decisive posthumous warrant.",
+      "intellectual_honesty": "High (9). FOR steelmans Ibn Taymiyya/Salafi critique, distinguishes and rejects (c), concedes AGAINST's prudential blur risk, expressly concedes Q5:35 alone is insufficient and the Tabarani post-death report is weak, and narrows its claim to God-addressed, God-granting tawassul. Slight deduction because earlier rounds presented the SeekersGuidance/Tabarani report and 'not expressly restricted' inference more strongly than the later concessions sustain.",
+      "logic": "FOR usefully distinguishes forms (a)-(d), defends only God-directed (d), and argues an unrestricted wasila in Q5:35 plus the taught formula's lack of an express life-only restriction. But FOR concedes Q5:35 alone does not prove inclusion of a deceased person's rank, and moves from 'no textual expiry' / 'death does not obviously annul rank' to legitimacy. That is absence-of-exclusion rather than positive specification, which AGAINST correctly identifies as the missing step given worship requires warrant. Coherent and tawhid-intended, not logically demonstrative of authorisation.",
+      "rebuttal": "FOR rebuts well: a tafsir gloss naming obedience does not exhaust wasila, Q17:57 neediness is compatible with God-permitted mediation, using al-Abbas does not logically forbid other means, and the self-recited God-addressed grammar matters. It also concedes routinised (d) can blur into (c). However its key rebuttals show AGAINST's points are not exclusions rather than supplying the required post-death specification, and its strongest precedent (Uthman ibn Hunayf) is conceded weak. Effective defensive rebuttal, unanswered burden on warrant."
+    }
+  },
+  "submitted_at": "2026-12-30T07:04:52Z"
+}

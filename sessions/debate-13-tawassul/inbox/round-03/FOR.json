@@ -1,0 +1,32 @@
+{
+  "round": 3,
+  "side": "FOR",
+  "argument": "[Rebuttal to AGAINST r2] AGAINST narrows the dispute rightly: not whether (d) is coherent or tawhid-intended, but whether it is a revealed means. I accept that test. Where we differ is what counts as specification. AGAINST demands a post-death precedent labelled as such; but the Prophet's taught formula contains no life-only restriction.\n\n[Concession] AGAINST is right on two limits I now concede without reserve. First, Q5:35 alone—'seek the wasila'—does not by itself prove that a deceased person's rank is included; an unrestricted noun needs a specifying instance. Second, the Tabarani narration in which Uthman ibn Hunayf teaches the formula after the Prophet's death is graded weak by al-Albani, so I will not rest legitimacy on it as sound precedent. I also reaffirm: (c), petitioning the deceased as independent granter, is illegitimate.\n\n[Rebuttal: the formula specifies the means] The specification is the blind man's du'a itself: 'O Allah, I ask You and turn towards You by Your Prophet Muhammad... accept his intercession for me.' AGAINST stresses the living request preceding it, yet the Prophet offered two options—supplicate, or teach patience—and chose to teach a self-recited formula addressed to God. The operative act the petitioner performs is (d)'s grammar, not (b)'s request for a living mouth. Nothing in the text makes the wasila expire with presence; the burden lies on the differentiator to produce that restriction. As one scholarly summary puts it, there is no difference between tawassul in life and after passing, because his station with God exists in both, and tawassul implies no influence belonging to the Prophet himself.\n\n[Rebuttal: intercession and al-Abbas] AGAINST separates permission for the intercessor from permission to invoke. But if God appoints an intercessor and the Prophet teaches believers to ask God to accept his intercession, invocation is asking God concerning that appointed mediation—not granting the deceased independent agency. Umar's turn to al-Abbas after the Prophet's death likewise shows Companions could move beyond the deceased Prophet's person to another righteous means for rain; it does not prove they regarded God-directed tawassul by rank as closed, only that they chose a living supplicant on that occasion.\n\n[Closing distinction] (a) by deeds and (b) through a living person's du'a remain licit; (c) directing petition to the dead as granter remains excluded. (d), supplicating God by a deceased prophet's or righteous person's God-given rank and intercession, is legitimate within those bounds—God addressed, God granting, the deceased neither worshipped nor treated as independent. AGAINST has secured caution about routinisation and weak narrations; it has not secured exclusion of the taught, God-directed formula after death.",
+  "evidence": [
+    {
+      "id": "R03-FOR-01",
+      "round": 3,
+      "side": "FOR",
+      "claim": "Ibn Majah 1385 narrates the Prophet teaching the blind man a supplication addressed to Allah, asking Him to accept Muhammad's intercession.",
+      "source": "https://sunnah.com/ibnmajah:1385",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R03-FOR-02",
+      "round": 3,
+      "side": "FOR",
+      "claim": "IslamQA's Shafi'i answer argues no textual difference between tawassul during the Prophet's life and after his passing, since his station before God persists.",
+      "source": "https://islamqa.org/shafii/qibla-shafii/34232/tawassul-through-the-prophet-allah-bless-him-and-give-him-peace-and-awliya/",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "request_end": true,
+  "improvements": [
+    "Conceded the Tabarani post-death narration is graded weak by al-Albani and should not bear the case alone.",
+    "Conceded Q5:35's unrestricted wasila needs a specifying instance rather than proving (d) by itself.",
+    "Narrowed legitimacy to God-directed (d) only, excluding (c) petition to the deceased as independent granter."
+  ],
+  "submitted_at": "2026-12-30T07:03:49Z"
+}

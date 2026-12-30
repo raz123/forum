@@ -1,0 +1,32 @@
+{
+  "round": 1,
+  "side": "AGAINST",
+  "argument": "Steelmanned permissibility first: Ash'ari, Maturidi and Sufi advocates argue from Q5:35 'seek the wasila to Him,' Q17:57, God's granting of intercession, the blind man's hadith, and Umar seeking rain through al-Abbas. On their reading, honouring a prophet's rank and asking God by that rank - not worshipping the person - is a licit means of nearness. That motive - love of the righteous and hope in intercession - is intelligible and often sincere.\n\nYet legitimacy requires a sound proof for this specific devotional act, and the proof fails when forms are distinguished. (a) Tawassul by one's righteous deeds, faith, and obedience, and by love of the righteous, is uncontested: the deed is one's own presented means. (b) Asking a living righteous person to supplicate for you is likewise attested: the living person actually makes du'a. (c) Addressing petitionary prayer directly to the deceased - asking him to relieve, heal, or intercede now - directs a form of worship to other than God and, for the respondent, treats the dead as presently responsive mediators; Ibn Taymiyya's critique is strongest here. (d) Tawassul bi-dhat, swearing or supplicating God 'by the essence/rank' of a deceased person after death, is the disputed practice at issue: it does not ask a living intercessor to pray, but invokes status itself as leverage.\n\nThe strongest prohibition case is cumulative. Acts of worship require revealed warrant; absence in the Companions' practice after the Prophet's death is therefore probative, not a mere argument from silence. Q5:35 precedes wasila with taqwa and, in the cited tafsir tradition, wasila is explained by obedience and avoidance of prohibitions - it does not specify a deceased person's essence. Q17:57 says even those invoked seek a means to their Lord, supporting their neediness rather than independent mediation. Umar's rain prayer through al-Abbas proves (b), not (d): he sought the living uncle's supplication, although the Prophet, whose rank surpasses al-Abbas, had died - a telling choice if (d) were known and licit. The blind man similarly asked the living Prophet to pray for him. Posthumous-status reports relied on for (d) are, on the opposing hadith critique, weak or misapplied, while their chains and scope remain contested even by permissive scholars.\n\nThere is also a tawhid-protective rationale distinct from accusing every practitioner of shirk: routinising (d) blurs into (c), teaches laypeople to approach God habitually through deceased mediators, and normalises grave-directed petition. Prohibition here need not deny God's power to honour intercession on Judgment Day, nor disparage prophets; it denies that a reliable text transfers living-person du'a into posthumous invocation by essence. Forms (a) and (b) suffice for love and benefit without inventing (d).",
+  "evidence": [
+    {
+      "id": "R01-AGAINST-01",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "Quran.com's translation of Q5:35 renders wasila as 'the means of approach to Him' following the command to fear Allah, without specifying a deceased person's essence.",
+      "source": "https://quran.com/al-maidah/35/translation/203",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R01-AGAINST-02",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "IslamWeb's fatwa states Umar's rain tawassul through al-Abbas was through the living man's supplication, not his person, after the Prophet had died.",
+      "source": "https://islamweb.net/en/fatwa/17593/tawassul-seeking-intercession-is-prohibited-in-principle-unless-proven-otherwise",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "request_end": false,
+  "improvements": [
+    "Provide a primary hadith-critical source grading the Adam and blind-man narrations rather than relying on a fatwa summary.",
+    "Open a tafsir source for Q5:35 and Q17:57 to document the obedience interpretation directly.",
+    "Distinguish sharper still between asking God by a person's rank and requesting the deceased's own intercession in rebuttal."
+  ],
+  "submitted_at": "2026-12-30T07:03:49Z"
+}

@@ -1,0 +1,174 @@
+{
+  "entries": [
+    {
+      "id": "R01-FOR-01",
+      "round": 1,
+      "side": "FOR",
+      "claim": "Q5:35 instructs believers to seek what brings them closer to God (al-wasila).",
+      "source": "https://quran.com/al-maidah/35",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://quran.com/al-maidah/35",
+        "note": "Fetched Quran.com 5:35 text/translation reads: 'O believers! Be mindful of Allah and seek what brings you closer to Him and struggle in His Way, so you may be successful.' This directly establishes the narrow claim that Q5:35 instructs believers to seek what brings them closer to God (al-wasila); it does not by itself specify a tawassul form.",
+        "reviewed_at": "2026-12-30T07:03:51Z"
+      }
+    },
+    {
+      "id": "R01-FOR-02",
+      "round": 1,
+      "side": "FOR",
+      "claim": "Tirmidhi 3578 teaches a supplicant to ask God by His Prophet Muhammad and for his accepted intercession.",
+      "source": "https://sunnah.com/tirmidhi:3578",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://sunnah.com/tirmidhi:3578",
+        "note": "Fetched Tirmidhi 3578 taught formula: 'O Allah, I ask You and turn towards You by Your Prophet Muhammad... Indeed, I have turned to my Lord, by means of You, concerning this need of mine... so O Allah so accept his intercession for me.' Both asking God by the Prophet and asking acceptance of his intercession are present.",
+        "reviewed_at": "2026-12-30T07:03:51Z"
+      }
+    },
+    {
+      "id": "R01-AGAINST-01",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "Quran.com's translation of Q5:35 renders wasila as 'the means of approach to Him' following the command to fear Allah, without specifying a deceased person's essence.",
+      "source": "https://quran.com/al-maidah/35/translation/203",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://quran.com/al-maidah/35/translation/203",
+        "note": "Fetched translation 203 reads in full: 'O you who believe! Do your duty to Allah and fear Him. And seek the means of approach to Him, and strive hard in His Cause...' Thus it renders wasila as 'the means of approach to Him' after the fear command, and the complete short verse text contains no specification of a deceased person's essence.",
+        "reviewed_at": "2026-12-30T07:03:51Z"
+      }
+    },
+    {
+      "id": "R01-AGAINST-02",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "IslamWeb's fatwa states Umar's rain tawassul through al-Abbas was through the living man's supplication, not his person, after the Prophet had died.",
+      "source": "https://islamweb.net/en/fatwa/17593/tawassul-seeking-intercession-is-prohibited-in-principle-unless-proven-otherwise",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://islamweb.net/en/fatwa/17593/tawassul-seeking-intercession-is-prohibited-in-principle-unless-proven-otherwise",
+        "note": "As a narrow source-content claim (fatwa tier), fetched IslamWeb fatwa 17593 states the Umar/al-Abbas hadith occurred 'after the Prophet...had died' and 'Tawassul here was made through the supplication of a living righteous man who was present, not through his person.' Both subclaims match verbatim substance.",
+        "reviewed_at": "2026-12-30T07:03:51Z"
+      }
+    },
+    {
+      "id": "R02-FOR-01",
+      "round": 2,
+      "side": "FOR",
+      "claim": "Tirmidhi 3578 teaches the blind man to say: 'O Allah, I ask You and turn towards You by Your Prophet Muhammad... O Allah accept his intercession for me.'",
+      "source": "https://sunnah.com/tirmidhi:3578",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://sunnah.com/tirmidhi:3578",
+        "note": "Fetched Tirmidhi 3578 gives the taught wording: 'O Allah, I ask You and turn towards You by Your Prophet Muhammad ( ), the Prophet of Mercy. Indeed, I have turned to my Lord, by means of You, concerning this need of mine, so that it can be resolved, so O Allah so accept his intercession for me.' The claim's quoted elements are all present.",
+        "reviewed_at": "2026-12-30T07:03:51Z"
+      }
+    },
+    {
+      "id": "R02-FOR-02",
+      "round": 2,
+      "side": "FOR",
+      "claim": "SeekersGuidance states Uthman ibn Hunayf taught the blind man's supplication during Uthman's caliphate, turning through the Prophet after his passing, citing Tabarani.",
+      "source": "https://seekersguidance.org/answers/islamic-belief/is-istighatha-seeking-help-through-a-prophet-or-a-righteous-believer-shirk/",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://seekersguidance.org/answers/islamic-belief/is-istighatha-seeking-help-through-a-prophet-or-a-righteous-believer-shirk/",
+        "note": "As a narrow source-content claim, fetched SeekersGuidance states: 'in the caliphate of Uthman ibn Affan... Uthman ibn Hunayf taught a man in need to pray with the very supplication the Prophet...had taught the blind man, turning through the Prophet after his passing' and cites '[Tabarani, al-Mu'jam al-Saghir...]'. All subclaims present.",
+        "reviewed_at": "2026-12-30T07:03:51Z"
+      }
+    },
+    {
+      "id": "R02-AGAINST-01",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "Q5:35 commands believers to be mindful of Allah and seek what brings them closer to Him, then struggle in His way.",
+      "source": "https://quran.com/al-maidah/35",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://quran.com/al-maidah/35",
+        "note": "Fetched Quran.com 5:35: 'O believers! Be mindful of Allah and seek what brings you closer to Him and struggle in His Way, so you may be successful.' Be-mindful, seek-closer, then struggle sequence matches the claim.",
+        "reviewed_at": "2026-12-30T07:03:52Z"
+      }
+    },
+    {
+      "id": "R02-AGAINST-02",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "In the blind man's narration, he asks the living Prophet to supplicate for healing, and the Prophet offers to supplicate before teaching the formula.",
+      "source": "https://sunnah.com/tirmidhi:3578",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://sunnah.com/tirmidhi:3578",
+        "note": "Fetched Tirmidhi 3578 narrative: blind man came to Prophet saying 'Supplicate to Allah to heal me'; Prophet said 'If you wish I will supplicate for you...'; man said 'Then supplicate to Him'; Prophet then ordered wudu and taught the formula. Asking, offer-before-teaching, and sequence are established; the encounter is presented in the Prophet's lifetime.",
+        "reviewed_at": "2026-12-30T07:03:52Z"
+      }
+    },
+    {
+      "id": "R03-FOR-01",
+      "round": 3,
+      "side": "FOR",
+      "claim": "Ibn Majah 1385 narrates the Prophet teaching the blind man a supplication addressed to Allah, asking Him to accept Muhammad's intercession.",
+      "source": "https://sunnah.com/ibnmajah:1385",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://sunnah.com/ibnmajah:1385",
+        "note": "Fetched Ibn Majah 1385: Prophet told blind man perform ablution, pray two rak'ah, and say supplication including 'I ask of You and I turn my face towards You by virtue of ... Muhammad the Prophet of mercy... O Allah, accept his intercession concerning me.' Teaching, Allah-addressed supplication, and Muhammad-intercession request all present.",
+        "reviewed_at": "2026-12-30T07:03:52Z"
+      }
+    },
+    {
+      "id": "R03-FOR-02",
+      "round": 3,
+      "side": "FOR",
+      "claim": "IslamQA's Shafi'i answer argues no textual difference between tawassul during the Prophet's life and after his passing, since his station before God persists.",
+      "source": "https://islamqa.org/shafii/qibla-shafii/34232/tawassul-through-the-prophet-allah-bless-him-and-give-him-peace-and-awliya/",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://islamqa.org/shafii/qibla-shafii/34232/tawassul-through-the-prophet-allah-bless-him-and-give-him-peace-and-awliya/",
+        "note": "As a narrow source-content claim, fetched IslamQA Shafi'i answer states: 'There is no difference between the tawassul made during the life the Prophet...and after his passing away... because... supplicating by means of the high station of the Prophet... His station exists during his life and after his death.' No-difference and persisting-station rationale both present.",
+        "reviewed_at": "2026-12-30T07:03:52Z"
+      }
+    },
+    {
+      "id": "R03-AGAINST-01",
+      "round": 3,
+      "side": "AGAINST",
+      "claim": "In Tirmidhi 3578 the blind man first asks the living Prophet to supplicate to Allah for healing; only then is he taught wudu and the formula seeking God by the Prophet.",
+      "source": "https://sunnah.com/tirmidhi:3578",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://sunnah.com/tirmidhi:3578",
+        "note": "Fetched text sequence is: blind man asks Prophet to supplicate for healing, Prophet offers/counters patient option, man insists, Prophet orders complete wudu, then teaches formula 'I ask You and turn towards You by Your Prophet Muhammad...accept his intercession for me.' All bundled sequence elements present.",
+        "reviewed_at": "2026-12-30T07:03:52Z"
+      }
+    },
+    {
+      "id": "R03-AGAINST-02",
+      "round": 3,
+      "side": "AGAINST",
+      "claim": "In Bukhari 1010 Umar asks the living al-Abbas ibn Abd al-Muttalib to invoke Allah for rain, saying 'now we ask his uncle to invoke You for rain.'",
+      "source": "https://sunnah.com/bukhari:1010",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://sunnah.com/bukhari:1010",
+        "note": "Fetched Bukhari 1010: 'Whenever drought threatened them, Umar bin Al-Khattab, used to ask Al-Abbas bin Abdul Muttalib to invoke Allah for rain. He used to say... now we ask his uncle to invoke You for rain. O Allah! Bless us with rain.' Asking al-Abbas to invoke and the quoted wording match; asking him presents him as living/present.",
+        "reviewed_at": "2026-12-30T07:03:52Z"
+      }
+    }
+  ],
+  "frozen": true,
+  "frozen_at": "2026-12-30T07:03:52Z"
+}

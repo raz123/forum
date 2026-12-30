@@ -1,0 +1,32 @@
+{
+  "round": 2,
+  "side": "AGAINST",
+  "argument": "FOR's steelman is fair, and I concede its central distinction: tawassul bi-dhat after death, form (d), addressed to God by a deceased person's rank, is not identical to form (c), petitioning the deceased as an independent granter. I also concede that intercession is real by God's permission, that (a) tawassul by one's own deeds and (b) asking a living righteous person to pray are legitimate, and that FOR rejects bypassing God. The narrower dispute is whether a God-directed intention makes posthumous invocation by rank a revealed means.\n\nFOR argues first that Q5:35 commands seeking al-wasila without restricting it to deeds. But an unrestricted noun does not identify every later devotional use. The verse places wasila within mindfulness of Allah, seeking nearness, and struggle in His way: it commands a means to God, yet the means must be God-appointed. FOR moves from 'not expressly restricted' to 'includes a deceased person's rank,' but that inclusion is the proposition needing proof.\n\nFOR's strongest point is the blind man's formula: 'O Allah, I ask You and turn towards You by Your Prophet Muhammad... accept his intercession for me.' Its grammar is God-directed, and Muhammad is not named granter. Yet context limits the inference. The man came to the living Prophet, asked him to supplicate, and the Prophet offered to supplicate or teach patience; only then came wudu and the formula. The narrative combines (b), present request and presence, with turning to God. It does not show the Companions using that formula after the Prophet's death, absent living du'a and instruction.\n\nIntercession has the same gap. The Qur'an establishes that God may permit a honoured person to intercede; it does not establish that believers may now invoke that rank as a prescribed formula. Permission for the intercessor is not permission for every human invocation of the intercessor. Death 'not obviously annulling' rank is too weak: lack of obvious annulment is not positive warrant, particularly where worship requires revelation.\n\nFinally, Umar's rain prayer through al-Abbas helps FOR only if severed from its circumstance. Umar sought a living man's supplication while the Prophet, higher in rank, had died. FOR calls this proof that standing aids seeking, but the salient feature is al-Abbas's living du'a. Choosing the living uncle over tawassul by the deceased Prophet cuts against transferring (b) into (d).\n\nFOR has shown (d) is coherent and tawhid-intended, not that it is authorised. Coherence is necessary; revealed specification is decisive. Until a sound post-death precedent is produced, (a) and (b) remain licit means, while (d) remains an unproved extension.",
+  "evidence": [
+    {
+      "id": "R02-AGAINST-01",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "Q5:35 commands believers to be mindful of Allah and seek what brings them closer to Him, then struggle in His way.",
+      "source": "https://quran.com/al-maidah/35",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R02-AGAINST-02",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "In the blind man's narration, he asks the living Prophet to supplicate for healing, and the Prophet offers to supplicate before teaching the formula.",
+      "source": "https://sunnah.com/tirmidhi:3578",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "request_end": false,
+  "improvements": [
+    "Provide a sound, specifically post-death precedent for tawassul bi-dhat rather than relying only on living-person examples.",
+    "Explain why permission for divinely granted intercession authorises a present devotional formula invoking the deceased person's rank.",
+    "Address Umar's choice of the living al-Abbas after the Prophet's death as evidence about the earliest practice."
+  ],
+  "submitted_at": "2026-12-30T07:03:49Z"
+}

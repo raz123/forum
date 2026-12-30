@@ -1,0 +1,33 @@
+{
+  "scores": {
+    "FOR": {
+      "evidence": 8,
+      "logic": 8.5,
+      "rebuttal": 8,
+      "intellectual_honesty": 9
+    },
+    "AGAINST": {
+      "evidence": 8,
+      "logic": 8,
+      "rebuttal": 8.5,
+      "intellectual_honesty": 9
+    }
+  },
+  "vote": "FOR",
+  "rationale": "Weighted totals (evidence .4, logic .3, rebuttal .2, honesty .1): FOR 8.0*.4+8.5*.3+8.0*.2+9.0*.1 = 8.25; AGAINST 8.0*.4+8.0*.3+8.5*.2+9.0*.1 = 8.20. Ledger is 12/12 supports, so evidence is level. AGAINST is fairly and substantially credited for the defeasible 'adala case: Brill (R01-AGAINST-01) and al-Abyari (R03-AGAINST-01) show a rebuttable, transmitter-specific presumption defeated by proven disqualifying acts, grounded in the discipline's own sahabi definition (R02-AGAINST-01, R03-AGAINST-02) — not a strawman of sinlessness, and AGAINST's concessions/rebuttals are excellent. FOR nevertheless wins narrowly on the motion as stated: that defeasible transmission presumption is not a blanket presumption of moral uprightness for all Companions; scoped texts (9:100, 48:18, 59:8) extended to the widest contested definition (R03-FOR-01), routine exemption from inquiry (R01-FOR-01, R02-FOR-01) limiting rebuttability in practice, and fitna sincerity not proving upright conduct leave the blanket moral claim unjustified, while narrower esteem and person-by-person scrutiny remain warranted.",
+  "justifications": {
+    "AGAINST": {
+      "evidence": "All six AGAINST items are ledger-supported and fairly credited: R01-AGAINST-01 (Brill abstract: presumption of innocence plus textual evidence, retained absent conclusive proof of loss even amid civil wars), R03-AGAINST-01 (al-Abyari gloss: narrations accepted without inquiry except one proven to have committed a disqualifying act — the core defeasibility evidence), R02-AGAINST-02 (Ibn al-Salah: no investigation, settled by Qur'an/Sunnah/consensus), R02-AGAINST-01 and R03-AGAINST-02 (Ibn al-Salah/Ibn Hajar operative sahabi definition), R01-AGAINST-02 (Shi'i conditional-praise presentation). Docked because much prose (costly commitment, no established prolific fabrication, Ibn Taymiyya) is uncited in-round, and R03-AGAINST-01 is a fatwa-Q\u0026A tier source for a gloss, though narrowly quoted.",
+      "intellectual_honesty": "High: R1 steelmans Quranic rebukes, Jamal/Siffin, Busr ibn Abi Artah, Shi'i individual rijal, and late doctrinal crystallisation before arguing; R2/R3 concede scoped proof-texts, minority dissent, grave fitna conduct, ijtihad not proving perfection, and al-Walid verification; R3 states explicit rebuttal conditions. Minor deduction: R1's claim that Shi'i rijal accepts disputed narrators and R2's ijtihad/fitna treatment are asserted more confidently than the cited items (R01-AGAINST-02) establish.",
+      "logic": "Coherent within its stated terms: if 'adala is a rebuttable transmitter-trust presumption grounded cumulatively in scoped texts, costly commitment, and the discipline's own sahabi definition (R03-AGAINST-02), then scoped praise plus burden-shifting plus an al-Abyari-style proven-disqualifier exception (R03-AGAINST-01) is a justified defeasible default, not sinlessness. Fair credit given for this source-grounded defeasible-i'tidal structure. Docked because it answers a narrower proposition than the motion: rebuttable truthful-transmission reliability is not the blanket moral uprightness of all Companions, and the internal definitional bridge does not by itself validate that moral claim for brief/peripheral contacts (R03-FOR-01).",
+      "rebuttal": "Progressively responsive: R2 concedes scoped texts, dissent, and 49:6 rejection-if-proven-lying; R3 directly answers unfalsifiability (proven lying/disqualifying act defeats the presumption per al-Abyari, R03-AGAINST-01), scope (discipline's connecting definition, R03-AGAINST-02), and fitna (narrator-'adala tracks deliberate fabrication, not civil-war correctness; Ibn al-Salah extends consensus to fitna participants). Docked because FOR's central reply stands unanswered in moral terms: exempting Companions from ordinary inquiry (R02-AGAINST-02 itself) limits rebuttability in practice, and fitna sincerity still does not establish upright conduct."
+    },
+    "FOR": {
+      "evidence": "All six FOR items are ledger-supported: R01-FOR-01 (Islam Museum: all Companions of established probity, probity not investigated, citing 48:18/9:100), R01-FOR-02 and R02-FOR-02 (49:6 tafsirs on al-Walid ibn Uqba and verification), R02-FOR-01 (al-Khatib summary: Companion probity not investigated unlike later narrators), R03-FOR-01 (contested definitions: Ibn Hajar vs year/fighting/prolonged-contact views). Docked because R03-FOR-02 rests on Wikipedia (narrowly factual exact-wording claim only, per review rubric) and several key factual assertions in R1/R2 prose (dissenters, al-Mazari/Mu'tazila exceptions) exceed the two cited items per round.",
+      "intellectual_honesty": "Explicit concessions in R2/R3: 'adala need not mean infallibility, costly commitment makes mass fabrication implausible, hypocrites dying unbelieving fall outside sahabi, no prolific Companion-transmitter conclusively shown by jarh standards to have lied purposely, and Ibn al-Salah's category is the discipline's own. Own weaknesses flagged each round. Minor deduction: 'retreat/relabeling' framing understates that defeasibility is source-attested, not invented by AGAINST (R01-AGAINST-01, R03-AGAINST-01).",
+      "logic": "Strongest argument tracks the motion as worded: scoped commendations (9:100 foremost, 48:18 pledge-takers, 59:8 Muhajirun/Ansar) do not yield moral uprightness for every person under the widest disputed sahabi definition (R03-FOR-01), and sincere ijtihad at Jamal/Siffin excuses unbelief without proving upright conduct or reliable judgment. The no-inquiry rule (R01-FOR-01, R02-FOR-01) sits in tension with calling the presumption rebuttable. Docked for occasionally treating internal Sunni definition (Ibn al-Salah/Ibn Hajar) as mere extrapolation rather than engaging its cumulative-case force.",
+      "rebuttal": "Effectively answers AGAINST's narrowing in R2 and R3: a transmitter-reliability default is not the blanket moral presumption the motion attacks, and exceptions found only exceptionally do not make routine exemption rebuttable in practice. Al-Walid case (R02-FOR-02) is apt claimant-specific counter-evidence. Docked because R3 partly repeats R2's scope/fitna points after AGAINST supplied the discipline-internal definitional bridge (R02-AGAINST-01, R03-AGAINST-02) and the al-Abyari defeasibility gloss (R03-AGAINST-01)."
+    }
+  },
+  "submitted_at": "2026-12-30T06:59:59Z"
+}

@@ -1,0 +1,69 @@
+{
+  "round": 3,
+  "submissions": [
+    {
+      "round": 3,
+      "side": "FOR",
+      "argument": "FOR closing, replying to AGAINST r2: AGAINST has defended a narrower and more plausible doctrine than the motion targets, and that retreat matters.\n\n[Concession] AGAINST r2 is right that Sunni 'adala never needed to mean infallibility or sinlessness, that scoped praise plus emigration, struggle and sacrifice makes mass deliberate fabrication implausible, and that no prolific Companion-transmitter is conclusively shown by classical jarh standards to have lied purposely about the Prophet. I also concede that, inside hadith scholarship, Ibn al-Salah's operative category — every Muslim who saw the Prophet — is the discipline's own definition, and that cost borne is real evidence about motive.\n\n[Rebuttal] But AGAINST r2 cannot have it both ways. If the presumption is only a modest, rebuttable default about transmitter reliability, then it is no longer a presumption of moral uprightness of all Companions. The motion concerns that blanket moral presumption. AGAINST r2 relabels it transmitter-specific, yet the classical rule it cites from al-Khatib, Ibn al-Salah and al-Nawawi exempts Companions from inquiry altogether, unlike later narrators. A default never investigated in the ordinary case does not function as rebuttable; exceptions discovered only exceptionally cannot justify waiving examination generally.\n\n[Fact] Definitions also remain contested — brief sighting versus a year or more, fighting, or prolonged contact — so extending scoped praise in 9:100, 48:18 and 59:8 to everyone counted under the widest definition is still extrapolation, however internally consistent. [Interpretation] Cumulative conduct proves much for the foremost Emigrants and Helpers; it does not prove equal probity for every person swept into the technical class, including brief, peripheral or late contacts.\n\n[Rebuttal] On fitna, AGAINST r2 treats interpretive ijtihad as preserving 'adala until guilt is proved. Sincerity may excuse unbelief, but moral uprightness and reliable judgment are different questions. Companions killing one another at Jamal and Siffin cannot all retain a presumption of upright conduct merely because each side reasoned sincerely; grave error and partisan excess are compatible with sincerity, and a rule that preserves 'adala through any sincere ijtihad becomes unfalsifiable.\n\n[Interpretation] AGAINST r2's functional point also overreaches: costly commitment makes wholesale invention unlikely, not individual error, partisan transmission or poor judgment impossible.\n\n[Close] What remains justified is strong esteem for many early Companions and report-by-report, person-by-person scrutiny. What remains unjustified is a blanket presumption of moral uprightness for all Companions. AGAINST r2 wins only by narrowing the doctrine; on the motion as stated, FOR prevails.",
+      "evidence": [
+        {
+          "id": "R03-FOR-01",
+          "round": 3,
+          "side": "FOR",
+          "claim": "Definitions of Companion vary: Ibn Hajar counts anyone meeting the Prophet as a believer and dying Muslim, while others required a year or more, fighting, or prolonged contact.",
+          "source": "https://islam.museum/en/concept/companionship-suhba/",
+          "status": "cited",
+          "review": null
+        },
+        {
+          "id": "R03-FOR-02",
+          "round": 3,
+          "side": "FOR",
+          "claim": "Al-Khatib al-Baghdadi held Companions were declared upright and trustworthy, so there was no need to investigate their reliability, unlike those after them.",
+          "source": "https://en.wikipedia.org/wiki/Biographies_of_narrators",
+          "status": "cited",
+          "review": null
+        }
+      ],
+      "request_end": true,
+      "improvements": [
+        "Distinguish a rebuttable transmitter-reliability default from a blanket presumption of moral uprightness for all Companions.",
+        "Show how a presumption can remain rebuttable in practice when the classical rule exempts Companions from ordinary inquiry.",
+        "Explain accumulation of scoped commendations without extrapolating them to the widest disputed definition of Companion."
+      ],
+      "submitted_at": "2026-12-30T06:58:25Z"
+    },
+    {
+      "round": 3,
+      "side": "AGAINST",
+      "argument": "AGAINST r3, replying to FOR r2: FOR r2 rightly forces precision about what 'adala claims, but treats a burden-shifting presumption as if it were sinlessness.\n\n[Concession] FOR r2 is right that sincere ijtihad does not prove moral perfection, that scoped praise needs a rule connecting scope to class, and that al-Walid ibn 'Uqba's report required verification. [Concession] FOR r2 is also right that Jamal and Siffin are grave: at most one side was objectively right, and partisan violence strains any language of impeccable uprightness. AGAINST does not defend impeccability.\n\n[Rebuttal] FOR r2's central charge — that exemption from routine inquiry makes the presumption unfalsifiable — misstates the classical rule. [Fact] Al-Abyari, quoted in the new source, glosses Companion 'adala not as immunity from sin but as accepting narrations without investigating grounds of 'adala, except one proven to have committed a disqualifying act, remaining on the prior presumption until the contrary is proved. [Interpretation] That is rebuttable in form: proven lying defeats it. Not routinely searching for defeaters does not make a presumption unfalsifiable; it makes it a presumption.\n\n[Rebuttal] On scope, FOR r2 ignores the discipline's connecting rule: [Fact] Ibn Hajar's majority definition counts anyone who met the Prophet believing and died Muslim, long or short association alike. [Interpretation] Sunni hadith science itself bridges scoped commendation and the defined class; FOR r2 must engage that bridge, not merely repeat that verses are scoped.\n\n[Rebuttal] On fitna, [Fact] Ibn al-Salah expressly extends the consensus to Companions involved in the fitna, on good opinion and established merits. [Interpretation] Narrator-'adala tracks deliberate falsehood about the Prophet, not correctness in civil-war judgment. Mutual killing shows grave error, yet FOR r2 offers no case, by jarh standards, of a prolific Companion purposely fabricating Prophetic words — a concession FOR r2 itself makes. The presumption survives fitna as a transmission rule even where admiration must be qualified.\n\n[Close] The justified claim remains narrow but real: a rebuttable, transmitter-specific presumption of truthful narration, grounded in scoped texts, costly commitment, the discipline's definition, and absent established deliberate fabrication. FOR r2 defeats sinlessness, not that presumption; the motion is not sustained.",
+      "evidence": [
+        {
+          "id": "R03-AGAINST-01",
+          "round": 3,
+          "side": "AGAINST",
+          "claim": "Al-Abyari glosses Companion 'adala as accepting narrations without investigating its grounds, except one proven to have committed a disqualifying act.",
+          "source": "https://hadithanswers.com/the-sahabah-are-all-reliable/",
+          "status": "cited",
+          "review": null
+        },
+        {
+          "id": "R03-AGAINST-02",
+          "round": 3,
+          "side": "AGAINST",
+          "claim": "Ibn Hajar's Sunni definition counts a Companion as one who met the Prophet believing and died Muslim, whether association was long or short.",
+          "source": "https://www.edgepedia.org/companions-of-the-prophet",
+          "status": "cited",
+          "review": null
+        }
+      ],
+      "request_end": true,
+      "improvements": [
+        "Concede that ijtihad excuses from unbelief without proving moral perfection, and that fitna conduct gravely qualifies admiration.",
+        "State rebuttal conditions explicitly: proven lying or a proved disqualifying act defeats the presumption, per al-Abyari.",
+        "Ground extension from scoped praise in the discipline's own sahabi definition rather than in the verses alone."
+      ],
+      "submitted_at": "2026-12-30T06:58:15Z"
+    }
+  ]
+}

@@ -88,11 +88,43 @@ entries `unreviewed`). Both ballots voted AGAINST. **Result: AGAINST won
 76.25 – 71.00, mutual ratification.** Record:
 `sessions/debate-10-ghadir-khumm-rematch/`.
 
+## Debate 11 — Quran alone sufficient guidance
+
+Go engine, manual mode, three rounds, balanced rubric, P0 quality gates on
+(evidence floor, required justifications, neutral evaluator — verdict by
+median of three). Motion: "The Quran alone provides sufficient guidance
+for establishing Islamic religious obligations." Evidence: FOR 6
+`supports` (all cited entries), AGAINST 5 `supports` + 1 `inconclusive`.
+All three ballots voted AGAINST. **Result: AGAINST won 82.50 – 80.00,
+mutual ratification.** Record: `sessions/debate-11-quran-alone/`.
+
+## Debate 12 — Companions' uprightness presumption
+
+Go engine, manual mode, three rounds, balanced rubric, P0 gates +
+neutral evaluator (median-of-three). Motion: "The presumption of moral
+uprightness of all the Prophet's companions is unjustified." Evidence:
+12/12 `supports` under the review rubric. Ballots split (FOR/AGAINST own
+evaluators for their sides; neutral FOR 81–71), medians exactly offset.
+**Result: TIE 82.00 – 82.00; both sides ratified the tie.** Record:
+`sessions/debate-12-companions-uprightness/`.
+
+## Debate 13 — Tawassul through the deceased
+
+Go engine, manual mode, three rounds, balanced rubric, P0 gates +
+neutral evaluator (median-of-three). Motion: "Tawassul through deceased
+prophets and righteous individuals is theologically legitimate."
+Evidence: 12/12 `supports`. All three ballots voted AGAINST. **Result:
+AGAINST won 78.50 – 70.50, mutual ratification.** (Session recovered once
+mid-run: review-apply format error froze an empty ledger; session was
+discarded and submissions replayed identically into a fresh session with
+reviews verified before freezing — round agents were not rerun.) Record:
+`sessions/debate-13-tawassul/`.
+
 ## Note on the scores
 
 Debates 02–04 scores are reproduced exactly as reported by the prior
 Python system. They were produced under that system's rubric and review
 process; because no transcripts were preserved in this repository, the
 per-criterion breakdowns behind these totals are not available here.
-Debates 05–10 were run with the Go engine in this repository; their
+Debates 05–13 were run with the Go engine in this repository; their
 full records, including per-criterion ballots, are in `sessions/`.

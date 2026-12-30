@@ -1,0 +1,32 @@
+{
+  "round": 1,
+  "side": "AGAINST",
+  "argument": "AGAINST: The blanket presumption of companion 'adala is justified, if 'adala is understood as Sunni hadith scholarship defines it: a rebuttable presumption of truthful transmission, not infallibility or sinlessness.\n\n[Steelmanned qualifications] Critics have real cases. The Quran rebukes some believers—at Uhud (3:152), over raised voices (49:1-2), and in the ifk episode (24:11)—and condemns hypocrites among contemporaries. Sunni tradition itself records grave fitna-era wrongdoing: Companions fought at Jamal and Siffin, and figures such as Busr ibn Abi Artah were accused of atrocities. Shi'i rijal therefore rightly refuses to infer reliability from companionship alone; Imami scholars evaluate narrators individually and distinguish Alid loyalists from opponents. Historical critics add that the fully crystallized doctrine of 'adala al-sahaba emerged in the 5th/11th century, partly to protect transmission after civil wars. A crude claim that everyone who saw the Prophet was morally exemplary cannot survive this evidence.\n\n[Thesis] But the motion attacks a presumption, and presumptions are justified when baseline evidence is strong and the burden properly shifts. Sunni 'adala rests on a cumulative case, not one verse: Quranic praise of the Muhajirun and Ansar as truthful (59:8), God's pleasure with the foremost Emigrants and Helpers (9:100), and the pledge verse (48:10, 48:18). Classically, al-Khatib al-Baghdadi and Ibn Taymiyya treat this as corroborated by costly commitment—emigration, forfeited property, fighting kin, risking life—which makes deliberate fabrication of the Prophet's words implausible en masse. No prolific Companion-transmitter is established, by jarh wa-ta'dil standards, to have purposely lied about the Prophet, though individuals erred and sinned. That is exactly what narrator-'adala asserts.\n\n[Rebuttal] The qualifications limit, but do not defeat, the presumption. Hypocrites and apostates who died unbelieving fall outside the technical definition of sahabi (met the Prophet believing, died Muslim); named sinners lose standing when specific jarh is proved. Fitna participation, on the Sunni Murji'i-inflected epistemology, is ambiguous evidence: sincere but mistaken ijtihad is not fisq destroying transmission-trust, and conclusive proof of loss of 'adala is lacking for most participants. Shi'i selective trust, tied to loyalty to 'Ali, answers a theological question about rightful allegiance; it does not show non-Alid Companions fabricated hadith, and Shi'i rijal itself accepts disputed narrators when testimony to reliability exists. Remove the presumption and isnad criticism becomes unworkable for the founding generation: every report would need impossible direct proof of inner rectitude. Keeping a rebuttable, transmitter-specific presumption—strong for most Companions, defeasible by proven lying or disqualifying conduct—is therefore warranted.",
+  "evidence": [
+    {
+      "id": "R01-AGAINST-01",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "Sunni scholars grounded companion 'adala in presumption of innocence plus textual evidence, retaining it absent conclusive proof of loss, even amid civil wars.",
+      "source": "https://brill.com/view/journals/arab/60/3-4/article-p272_2.xml",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R01-AGAINST-02",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "Shi'i presentation holds Quranic praise of companions conditional on obedience, cites verses criticizing some companions, and rejects blanket immunity from scrutiny.",
+      "source": "https://cims.almahdi.edu/wp-content/uploads/2019/09/11-Sahaba-Shia-perspective.pdf",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "request_end": false,
+  "improvements": [
+    "Define 'adala at the outset as transmitter-trustworthiness, not infallibility, to prevent strawman rebuttal.",
+    "Concede fitna, hypocrite, and individual jarh cases before arguing the presumption is rebuttable rather than absolute.",
+    "In later rounds, answer named Companion cases (e.g. Abu Hurayra, Mu'awiya, Jamal/Siffin participants) with narrator-specific evidence."
+  ],
+  "submitted_at": "2026-12-30T06:56:47Z"
+}

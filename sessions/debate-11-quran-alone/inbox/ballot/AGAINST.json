@@ -1,0 +1,33 @@
+{
+  "scores": {
+    "FOR": {
+      "evidence": 9,
+      "logic": 7,
+      "rebuttal": 7,
+      "intellectual_honesty": 9
+    },
+    "AGAINST": {
+      "evidence": 8,
+      "logic": 8.5,
+      "rebuttal": 8.5,
+      "intellectual_honesty": 8
+    }
+  },
+  "vote": "AGAINST",
+  "rationale": "Weighted (evidence .4, logic .3, rebuttal .2, honesty .1): FOR 8.0 vs AGAINST 8.25. FOR wins evidence narrowly (6/6 supports vs 5 supports + 1 inconclusive) and honesty, and earns real credit in R2-R3 for the descriptive-source vs normative-source distinction and for 64:12/4:80 limiting the Messenger to clear delivery. But AGAINST wins logic and rebuttal: once conceded ritual details (rak'ahs, invalidators, nisab/rates, hajj sequence) are fixed by transmitted practice to determine valid obligation, that transmission functions normatively regardless of label, and 4:59 referral / 16:44 bayan / 33:21 example operate post-Prophet only through such transmission. FOR's thinner sufficiency-as-source-of-obligation narrows the motion, which asks whether determinate religious obligations are established. Hence AGAINST weighted winner despite FOR's cleaner evidence ledger.",
+  "justifications": {
+    "AGAINST": {
+      "evidence": "5 supports + 1 inconclusive of 6: R01-AGAINST-01 (16:44), R01-AGAINST-02 (IslamQA on absent rak'ah/nisab specification - supports per review though a fatwa-Q\u0026A tier), R02-AGAINST-01 (4:80), R02-AGAINST-02 (33:21 detailed wording), R03-AGAINST-01 (4:59) support; R03-AGAINST-02 downgraded inconclusive because 33:21 qualifies its audience ('whoever hopes in Allah...') and the claim substitutes 'believers'. Hence below FOR despite most claims verbatim.",
+      "intellectual_honesty": "High: R1 steelmans Quranists (6:38, 16:89, 18:54, narrow 64:12 reading); R2 concedes core worship commands, 59:7 fay' context and that not every hadith is automatically binding; R3 concedes prayer times, 16:44 explaining revelation not a second scripture, and that authentication/reliability remains a separate unproven problem. Deducted for R03-AGAINST-02's broader 'believers' audience gloss (the sole inconclusive) and for occasional framing FOR's thinner sufficiency purely as retreat.",
+      "logic": "Strongest inference chain: distinguishing commanding an act from specifying its constitutive validity details (R1), then showing 4:59 referral and 16:44 bayan require a living explainer whose guidance reaches later believers only via transmitted explanation/practice (R2-R3). Determinate obligations include validity/omission/liability, so Quran alone mandating 'pray' does not alone establish the complete obligation. Slight deduction: R3 'only through transmission' and 33:21 broadening lean beyond the cited wording.",
+      "rebuttal": "Directly rebuts each FOR move: R3 answers the R2 bayan/times/practice-as-history triad point-by-point, conceding 17:78/11:114 times and core duties while showing each concession does not settle rak'ahs, invalidators, nisab or sequence; exposes the descriptive/normative relabelling when communal memory fixes contested validity details. R2's institutional question ('refer to Allah and His Messenger' after the Messenger's death) is never answered except by that contested distinction. Best rebuttal performance."
+    },
+    "FOR": {
+      "evidence": "6/6 cited claims reviewed supports with no inconclusive: R01-FOR-01 (16:89), R01-FOR-02 (4:59), R02-FOR-01 (17:78), R02-FOR-02 (11:114), R03-FOR-01 (64:12), R03-FOR-02 (4:80) all verbatim-matched. Highest evidence score, though each verse supports only its narrow wording, not sufficiency itself.",
+      "intellectual_honesty": "Exemplary concessions: R1 steelmans the traditionalist use of 4:59/59:7/16:44 before answering; R2 and R3 repeatedly concede rak'ah counts, invalidators, nisab/rates, livestock and hajj sequence are not fixed by text alone and that contested Quranist derivations show underdetermination. No evidence overclaim found in reviews.",
+      "logic": "Coherent core: Quran commands belief/prayer/zakat/fasting/hajj and times (R1; 17:78, 11:114 in R2), and obedience texts can be read as delivery not legislation (64:12, 4:80 in R3). Loses logic points for narrowing 'establishing obligations' to sufficiency-as-source-of-obligation versus sufficiency-as-codebook in R2-R3, which assumes rather than proves that validity-determining details are not part of the obligation.",
+      "rebuttal": "Strong targeted rebuttals: R2 distinguishes explaining revealed content to contemporaries (16:44) from creating posthumous transmissible legislation, and R3 fairly earns credit for the descriptive-evidence vs normative-authority distinction - inherited practice may show how early believers implemented a duty without itself creating it. Also the comparative-mediation point (traditionalism also needs fallible selection). Falls short because it never answers AGAINST's R2/R3 institutional point: when that descriptive memory is what decides valid prayer/zakat/hajj in practice, relabelling does not stop it functioning normatively."
+    }
+  },
+  "submitted_at": "2026-12-30T06:54:52Z"
+}

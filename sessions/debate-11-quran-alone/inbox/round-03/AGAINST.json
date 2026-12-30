@@ -1,0 +1,31 @@
+{
+  "round": 3,
+  "side": "AGAINST",
+  "argument": "[Rebuttal — FOR] FOR's r2 case rests on three moves: 16:44 makes the Prophet explain revelation rather than create a second transmissible source; the Quran does specify prayer's times in 17:78 and 11:114; and inherited practice is merely descriptive history unless one chooses to treat it as binding. Each move narrows the motion as scoped, and together they concede the insufficiency AGAINST alleges.\n\n[Concession] FOR is right that the Quran is not silent on prayer's temporal structure: 17:78 and 11:114 do command prayer at specified dayparts, and the core duties of prayer, zakat, fasting, and pilgrimage are Quranically mandated. [Concession] FOR is also right that 16:44 describes explanation of what is revealed, not a second scripture, and that not every hadith report is automatically binding.\n\n[Rebuttal — FOR on bayan and transmission] But explanation addressed to the first community still required a living explainer, and 4:59's continuing command to refer disputes to Allah and His Messenger can guide later believers only through transmitted accounts of that explanation and practice. [Interpretation] FOR's step from contemporaneous bayan to later non-normative history assumes precisely what is disputed: that embodied implementation can be received as merely descriptive while still deciding what counts as valid prayer, valid fasting, or due zakat. [Interpretation] Once communal memory fixes rak'ah counts, purity conditions, invalidators, nisab, rates, or hajj sequence—and FOR concedes the text does not state these—the fixing is normative in function whatever label is placed on it. [Fact] Quran 33:21 presents the Messenger as an excellent example, a category tied to conduct rather than sentences alone. [Interpretation] Prayer times therefore answer when worship occurs, not how many rak'ahs constitute Zuhr, what invalidates prayer, when zakat is due, or which pilgrimage acts are obligatory.\n\n[Rebuttal — FOR on 'source-of-obligation'] FOR distinguishes sufficiency-as-source-of-obligation from sufficiency-as-codebook, but the motion asks whether the Quran alone establishes Islamic religious obligations, and obligations as practiced include validity, omission, and liability attaching to determinate forms. [Interpretation] 'Pray' establishes that prayer is owed; it does not unaided establish the complete obligation to pray in the form whose omission traditional law treats as deficient or sinful. FOR's thinner sufficiency is therefore a retreat from the motion, not a fulfilment of it.\n\n[Concession] This argument does not prove each hadith authentic or every transmitted detail reliable; authentication remains a separate problem. [Interpretation] It proves only that the Quran itself delegates an explanatory and exemplary Messenger-function whose preservation across generations requires Sunnah transmission functioning normatively. [Conclusion] The Quran alone mandates worship and supplies principles, but determinate Islamic obligations require that extra-Quranic specification; the motion therefore fails.",
+  "evidence": [
+    {
+      "id": "R03-AGAINST-01",
+      "round": 3,
+      "side": "AGAINST",
+      "claim": "Quran 4:59 commands obeying the Messenger and referring disputes to Allah and His Messenger.",
+      "source": "https://quran.com/an-nisa/59",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R03-AGAINST-02",
+      "round": 3,
+      "side": "AGAINST",
+      "claim": "Quran 33:21 presents the Messenger of Allah as an excellent example for believers.",
+      "source": "https://quran.com/al-ahzab/21",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "request_end": true,
+  "improvements": [
+    "FOR should address how post-Prophetic referral in 4:59 operates without normatively transmitted explanation or practice.",
+    "FOR should state whether determinate validity conditions are themselves religious obligations or merely optional traditional precision."
+  ],
+  "submitted_at": "2026-12-30T06:54:09Z"
+}

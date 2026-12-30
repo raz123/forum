@@ -1,0 +1,18 @@
+{
+  "motion": "Tawassul through deceased prophets and righteous individuals is theologically legitimate.",
+  "rounds": 3,
+  "rubric": "balanced",
+  "weights": {
+    "evidence": 0.4,
+    "logic": 0.3,
+    "rebuttal": 0.2,
+    "intellectual_honesty": 0.1
+  },
+  "scope": "Tawassul: seeking nearness to God through deceased prophets/righteous individuals (their rank, intercession, supplicating God by virtue of them). Distinguish: (a) by righteous deeds/love, (b) asking a living righteous person to pray for you, (c) petitioning the deceased directly, (d) tawassul bi-dhat after death. Legitimate: theologically permissible, not merely historically practiced. Represent Ash'ari/Sufi/Maturidi permissibility (Q5:35 wasila, Q17:57, blind-man hadith, Umar via Abbas) and Ibn Taymiyya/Salafi critiques accurately.",
+  "instructions": "EVIDENCE FLOOR replay: submissions identical to recovered debate-13 files in /tmp/d13.",
+  "evidence_floor": true,
+  "neutral_evaluator": true,
+  "require_justifications": true,
+  "created_at": "2026-12-30T07:03:49Z",
+  "config_hash": "b2ca8db8d4aba762b39ebd6c99374102aa3b0525bfc6ac932231712fe7d5a2ed"
+}

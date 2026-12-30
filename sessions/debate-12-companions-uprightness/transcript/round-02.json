@@ -1,0 +1,69 @@
+{
+  "round": 2,
+  "submissions": [
+    {
+      "round": 2,
+      "side": "FOR",
+      "argument": "FOR: AGAINST has improved the doctrine by narrowing it, but that narrowing concedes much of the motion.\n\n[Concession] AGAINST is right that Sunni 'adala need not mean infallibility or sinlessness, that costly commitment makes mass deliberate fabrication implausible, and that hypocrites who died unbelieving fall outside the technical sahabi definition. I also concede that no prolific Companion-transmitter is conclusively established, by classical jarh standards, to have lied purposely about the Prophet. Esteem for many Companions is therefore warranted.\n\n[Rebuttal] But AGAINST cannot rescue a blanket presumption by calling it merely rebuttable. Classical practice, as AGAINST's own authorities present it, exempts the Companion transmitter from investigation altogether, unlike post-Companion narrators. A presumption that cannot be investigated in the ordinary case is not functioning as a modest burden-shift; it is a categorical exemption. AGAINST says named sinners lose standing when specific jarh is proved, yet the doctrine's point is precisely that no inquiry is made that would normally prove or disprove it.\n\n[Fact] The supporting texts are repeatedly scoped: the foremost Emigrants and Helpers, those at the pledge, particular praised groups. AGAINST calls this cumulative, but accumulation of scoped commendations still does not yield probity for every person counted a Companion under competing definitions ranging from a brief sighting to sustained companionship and campaigning. Transferred to the whole class, praise becomes extrapolation.\n\n[Interpretation] AGAINST's treatment of fitna proves too much. Sincere ijtihad may excuse a believer from unbelief, but the motion concerns moral uprightness and trustworthiness, not salvation. Companions killing one another at Jamal and Siffin cannot all be presumed morally upright in the relevant conduct simply because each may have reasoned sincerely; sincerity is compatible with grave error, partisan excess, and unreliable judgment under conflict. If ijtihad automatically preserves 'adala, the presumption becomes unfalsifiable.\n\n[Fact] The Qur'anic verification episode concerning al-Walid ibn 'Uqba shows even a Companion emissary's consequential report being checked rather than accepted on status alone. That is the claimant-specific approach AGAINST's blanket rule waives.\n\n[Advance] The justified position is narrower: strong esteem for the early Muhajirun and Ansar, scrutiny proportionate to each transmitter and report, and no automatic exemption based solely on companionship. AGAINST defends that narrower practice only by relabelling the blanket doctrine rebuttable. Once exceptions for fitna participants, disputed definitions, sinful transmitters, and verified reports are admitted, the blanket presumption of moral uprightness for all Companions remains unjustified.",
+      "evidence": [
+        {
+          "id": "R02-FOR-01",
+          "round": 2,
+          "side": "FOR",
+          "claim": "Summarizing al-Khatib, Islam Museum states a Companion transmitter's probity is not investigated, unlike later narrators.",
+          "source": "https://islam.museum/en/concept/adalat-al-sahaba/",
+          "status": "cited",
+          "review": null
+        },
+        {
+          "id": "R02-FOR-02",
+          "round": 2,
+          "side": "FOR",
+          "claim": "Tafsirs of Qur'an 49:6 report al-Walid ibn Uqba falsely claimed Banu al-Mustaliq refused zakat and sought to kill him; the verse commands verification.",
+          "source": "https://quranx.com/Tafsirs/49.6",
+          "status": "cited",
+          "review": null
+        }
+      ],
+      "request_end": false,
+      "improvements": [
+        "Distinguish a rebuttable evidentiary prior from the classical rule exempting Companion transmitters from inquiry, and defend only the former explicitly.",
+        "Specify whether fitna participation defeats, reduces, or merely qualifies the presumption, without treating sincere ijtihad as automatic proof of uprightness.",
+        "Address claimant-specific verification in the al-Walid episode of Qur'an 49:6 rather than relying only on scoped collective praise."
+      ],
+      "submitted_at": "2026-12-30T06:57:33Z"
+    },
+    {
+      "round": 2,
+      "side": "AGAINST",
+      "argument": "AGAINST r2, replying to FOR r1: FOR narrows the question, then attacks a stronger claim than the Sunni presumption makes.\n\n[Concession] FOR r1 is right that several proof-texts are scoped — to the foremost Emigrants and Helpers (9:100), those at the pledge (48:18), or the Muhajirun and Ansar (59:8) — and that Sunni sources report dissent: al-Khatib records those who held Companions upright only until the intra-Companion wars, al-Mazari restricted the class to those who stayed, honoured and supported the Prophet, and others excepted fighters against Ali. [Concession] FOR is also right that commentators on 49:6 allow rejection if a Companion were proven to have lied, and that sincerity in fitna-era ijtihad does not by itself prove accuracy. A crude doctrine of universal sinlessness cannot survive those points, and AGAINST does not defend it.\n\n[Fact] What Sunni scholarship defends is narrower: al-Khatib, Ibn al-Salah and al-Nawawi treat a Companion narrator's probity as established without inquiry, while al-Abyari insists this means reports are accepted without inquiry, not protection from sin. [Fact] Ibn al-Salah reports the hadith scholars' operative definition — every Muslim who saw the Prophet counts as a Companion. [Interpretation] That answers FOR's extrapolation charge inside the system: extending praise to every counted Companion applies the discipline's own category, which FOR must engage rather than replace with al-Mazari's minority definition.\n\n[Interpretation] FOR's cumulative-case problem remains. Even if each verse is scoped, FOR r1 must explain why scoped commendation plus emigration, struggle, sacrifice and killing of kin for the faith, plus mass transmission through them, plus the absence — on jarh standards — of an established case of a prolific Companion deliberately fabricating Prophetic words, does not justify shifting the burden. [Inference] A presumption is justified when the baseline is strong and defeasible, not indefeasible; the exceptions FOR cites — proven lying, fighters after the wars on dissenting views — show rebuttability, not absence of warrant. [Interpretation] Al-Khatib's reply to the fitna dissenters makes the same point: wartime conduct admitting interpretation and ijtihad leaves the presumption intact until something removing it is proven. [Interpretation] FOR calls the functional argument circular, but necessity joined to costly commitment is evidence about motive, not mere reliance: those who paid maximal costs were unlikely en masse to invent his words.\n\n[Interpretation] Therefore AGAINST advances a precise thesis: the presumption is justified as a rebuttable, transmitter-specific default for hadith reliability, grounded cumulatively in text, conduct and transmission history. FOR has defeated infallibility and exposed real qualifications, but has not shown that default unjustified.",
+      "evidence": [
+        {
+          "id": "R02-AGAINST-01",
+          "round": 2,
+          "side": "AGAINST",
+          "claim": "Ibn al-Salah reports hadith scholars count every Muslim who saw the Prophet as a Companion.",
+          "source": "https://islam.museum/en/concept/adalat-al-sahaba/",
+          "status": "cited",
+          "review": null
+        },
+        {
+          "id": "R02-AGAINST-02",
+          "round": 2,
+          "side": "AGAINST",
+          "claim": "Ibn al-Salah says no investigation is undertaken into any Companion's adala, this being settled by Qur'an, Sunnah and consensus of those whose view counts.",
+          "source": "https://mahajjah.com/section-three-the-consensus-of-the-ummah-regarding-the-adalah-of-the-sahabah/",
+          "status": "cited",
+          "review": null
+        }
+      ],
+      "request_end": false,
+      "improvements": [
+        "Concede scoped proof-texts, minority dissent and fitna qualifications explicitly instead of defending sinlessness.",
+        "Distinguish a rebuttable transmitter-reliability presumption from moral infallibility throughout.",
+        "Answer FOR r1's extrapolation and circularity charges with the discipline's own sahabi definition and cumulative costly-commitment evidence."
+      ],
+      "submitted_at": "2026-12-30T06:57:33Z"
+    }
+  ]
+}

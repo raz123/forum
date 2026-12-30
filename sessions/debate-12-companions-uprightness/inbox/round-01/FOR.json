@@ -1,0 +1,32 @@
+{
+  "round": 1,
+  "side": "FOR",
+  "argument": "[Fact] Majority Sunni doctrine, as stated by al-Khatib al-Baghdadi, Ibn al-Salah and al-Nawawi, is that all Companions are upright (ʿudul): a Companion transmitter's probity is not investigated, unlike later narrators. [Fact] Its stated bases include Qur'an 3:110, 2:143, 48:18 on the pledge under the tree, 9:100 on the first forerunners among Emigrants and Helpers, 56:10, 59:8-9, hadiths praising the Prophet's generation and forbidding cursing Companions, and their emigration, struggle and sacrifice. [Fact] Al-Khatib also gives a functional argument, echoed by Abu Zurʿa al-Razi: the Qur'an and Sunna reached us through them, so wounding them would undermine transmission. [Fact] Sunni expositors qualify this: Companions are not held infallible, may sin and repent, and al-Abyari explains ʿadala to mean reports are accepted without inquiry into its grounds, not protection from sin.\n\n[Interpretation] None of that warrants the blanket presumption in the motion. First, [Fact] several proof-texts are scoped—to forerunners, Helpers, or those at the pledge—while the doctrine extends probity to everyone counted a Companion, a category itself disputed between mere sighting and sustained companionship. [Interpretation] Transferring praise of a defined group to every brief visitor is not textual fidelity but extrapolation. Second, [Fact] Sunni sources themselves record dissenters who held Companions upright until the intra-Companion wars, after which participants must be examined, plus later qualifications by al-Mazari and the Muʿtazila excepting fighters against ʿAli. [Interpretation] A rule needing such exceptions cannot be treated as an unexamined universal, especially when opposing camps fought: mutual killing is compatible with sincere ijtihad, but sincerity does not prove moral uprightness or accurate transmission in every case. Third, [Fact] commentary on Qur'an 49:6 notes the episode of al-Walid ibn ʿUqba's unverified report and says that if a Companion were proven to lie, his report could be rejected. [Interpretation] Even within Sunni tafsir, narrator reliability remains claim-specific; unverified is not synonymous with upright. Finally, [Interpretation] the functional argument is circular: we must trust them because they transmitted is a reason for caution about collapsing the system, not evidence that each transmitter was upright. Esteem for many early Companions can stand; what is unjustified is converting esteem and scoped commendation into a blanket default exempting any individual from scrutiny.",
+  "evidence": [
+    {
+      "id": "R01-FOR-01",
+      "round": 1,
+      "side": "FOR",
+      "claim": "[Fact] Majority Sunni doctrine holds all Companions upright and does not investigate a Companion narrator's probity, citing verses including Q 48:18 and 9:100 and reports praising that generation.",
+      "source": "https://islam.museum/en/concept/adalat-al-sahaba/",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R01-FOR-02",
+      "round": 1,
+      "side": "FOR",
+      "claim": "[Fact] Qur'an 49:6 requires verification of an evildoer's news; its tafsir discussion links the verse to al-Walid ibn ʿUqba's report and debates a Companion's possible fisq.",
+      "source": "https://quran.com/al-hujurat/6/tafsirs/en-tafsir-maarif-ul-quran",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "request_end": false,
+  "improvements": [
+    "Weakness: the fitna argument must distinguish sincere interpretive error from loss of uprightness more rigorously in later rounds.",
+    "Weakness: Shiʿi rijal distinctions were not developed; a fuller account would strengthen comparative grounding.",
+    "Weakness: the scope of definition-of-Companion disputes needs primary-source citation beyond summarized doctrine."
+  ],
+  "submitted_at": "2026-12-30T06:56:47Z"
+}

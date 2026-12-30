@@ -1,0 +1,174 @@
+{
+  "entries": [
+    {
+      "id": "R01-FOR-01",
+      "round": 1,
+      "side": "FOR",
+      "claim": "Quran 16:89 calls the Book an explanation of all things, a guide and a mercy.",
+      "source": "https://quran.com/an-nahl/89",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://quran.com/an-nahl/89",
+        "note": "Page translation: 'We have revealed to you the Book as an explanation of all things, a guide, a mercy, and good news for those who submit' — explanation, guide and mercy all stated.",
+        "reviewed_at": "2026-12-30T06:54:33Z"
+      }
+    },
+    {
+      "id": "R01-FOR-02",
+      "round": 1,
+      "side": "FOR",
+      "claim": "Quran 4:59 commands obedience to God and the Messenger and referral of disputes to God and His Messenger.",
+      "source": "https://quran.com/an-nisa/59",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://quran.com/an-nisa/59",
+        "note": "Page: 'Obey Allah and obey the Messenger...' and 'Should you disagree on anything, then refer it to Allah and His Messenger' — obedience and referral both stated.",
+        "reviewed_at": "2026-12-30T06:54:33Z"
+      }
+    },
+    {
+      "id": "R01-AGAINST-01",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "Q 16:44 says the Reminder was sent so the Prophet may explain to people what was revealed to them.",
+      "source": "https://quran.com/an-nahl/44/translation/clearquran-with-tafsir",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://quran.com/an-nahl/44/translation/clearquran-with-tafsir",
+        "note": "Page: 'We have sent down to you the Reminder, so that you may explain to people what has been revealed for them' — matches claim.",
+        "reviewed_at": "2026-12-30T06:54:33Z"
+      }
+    },
+    {
+      "id": "R01-AGAINST-02",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "The Quran commands prayer and zakat but does not state how many rak'ahs Zuhr has or zakat's minimum threshold.",
+      "source": "https://islamqa.info/en/answers/93111",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://islamqa.info/en/answers/93111",
+        "note": "Page asserts: 'How many rak'ahs do I pray in Zuhr? What is the minimum threshold at which zakaah becomes obligatory?... he will never find the answer... Allah instructed him to pray and... give zakaah' — both command and absence asserted by source.",
+        "reviewed_at": "2026-12-30T06:54:33Z"
+      }
+    },
+    {
+      "id": "R02-FOR-01",
+      "round": 2,
+      "side": "FOR",
+      "claim": "Quran 17:78 commands prayer from the sun's decline until night's darkness and the dawn prayer, specifying prayer times in the text.",
+      "source": "https://quran.com/al-isra/78",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://quran.com/al-isra/78",
+        "note": "Page: 'Observe the prayer from the decline of the sun until the darkness of the night and the dawn prayer' — times named in wording; 'specifying prayer times' is a summary of those named times, no further obligation derived.",
+        "reviewed_at": "2026-12-30T06:54:33Z"
+      }
+    },
+    {
+      "id": "R02-FOR-02",
+      "round": 2,
+      "side": "FOR",
+      "claim": "Quran 11:114 commands establishing prayer at both ends of the day and in the early part of the night.",
+      "source": "https://quran.com/hud/114",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://quran.com/hud/114",
+        "note": "Page: 'Establish prayer at both ends of the day and in the early part of the night' — verbatim match.",
+        "reviewed_at": "2026-12-30T06:54:33Z"
+      }
+    },
+    {
+      "id": "R02-AGAINST-01",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "Quran 4:80 states: Whoever obeys the Messenger has truly obeyed Allah, while whoever turns away is warned that the Prophet was not sent as a keeper over them.",
+      "source": "https://quran.com/4/80",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://quran.com/4/80",
+        "note": "Page (canonical An-Nisa 80): 'Whoever obeys the Messenger has truly obeyed Allah. But whoever turns away, then know that We have not sent you as a keeper over them' — both clauses stated.",
+        "reviewed_at": "2026-12-30T06:54:33Z"
+      }
+    },
+    {
+      "id": "R02-AGAINST-02",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "Quran 33:21 states that believers have in the Messenger of Allah an excellent example for whoever hopes in Allah and the Last Day and remembers Allah often.",
+      "source": "https://quran.com/33/21",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://quran.com/33/21",
+        "note": "Page: 'in the Messenger of Allah you have an excellent example for whoever has hope in Allah and the Last Day, and remembers Allah often' — matches detailed claim.",
+        "reviewed_at": "2026-12-30T06:54:33Z"
+      }
+    },
+    {
+      "id": "R03-FOR-01",
+      "round": 3,
+      "side": "FOR",
+      "claim": "Quran 64:12 commands obeying the Messenger while defining his duty as clear delivery of the message.",
+      "source": "https://quran.com/at-taghabun/12",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://quran.com/at-taghabun/12",
+        "note": "Page: 'Obey Allah and obey the Messenger! But if you turn away, then Our Messenger's duty is only to deliver the message clearly' — obedience and clear-delivery duty stated.",
+        "reviewed_at": "2026-12-30T06:54:34Z"
+      }
+    },
+    {
+      "id": "R03-FOR-02",
+      "round": 3,
+      "side": "FOR",
+      "claim": "Quran 4:80 says whoever obeys the Messenger has obeyed Allah, but adds he was not sent as a keeper over them.",
+      "source": "https://quran.com/an-nisa/80",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://quran.com/an-nisa/80",
+        "note": "Page: 'Whoever obeys the Messenger has truly obeyed Allah... We have not sent you as a keeper over them' — both clauses stated.",
+        "reviewed_at": "2026-12-30T06:54:34Z"
+      }
+    },
+    {
+      "id": "R03-AGAINST-01",
+      "round": 3,
+      "side": "AGAINST",
+      "claim": "Quran 4:59 commands obeying the Messenger and referring disputes to Allah and His Messenger.",
+      "source": "https://quran.com/an-nisa/59",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://quran.com/an-nisa/59",
+        "note": "Page: 'Obey Allah and obey the Messenger...' and 'Should you disagree on anything, then refer it to Allah and His Messenger' — matches claim (also adds those in authority, not denied by claim).",
+        "reviewed_at": "2026-12-30T06:54:34Z"
+      }
+    },
+    {
+      "id": "R03-AGAINST-02",
+      "round": 3,
+      "side": "AGAINST",
+      "claim": "Quran 33:21 presents the Messenger of Allah as an excellent example for believers.",
+      "source": "https://quran.com/al-ahzab/21",
+      "status": "cited",
+      "review": {
+        "outcome": "inconclusive",
+        "source": "https://quran.com/al-ahzab/21",
+        "note": "Page states excellent example 'for whoever has hope in Allah and the Last Day, and remembers Allah often' — it does not label that qualified audience 'believers'; claim substitutes a broader/different audience label not established by wording.",
+        "reviewed_at": "2026-12-30T06:54:34Z"
+      }
+    }
+  ],
+  "frozen": true,
+  "frozen_at": "2026-12-30T06:54:34Z"
+}

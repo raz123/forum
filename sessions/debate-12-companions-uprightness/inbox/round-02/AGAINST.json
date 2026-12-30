@@ -1,0 +1,32 @@
+{
+  "round": 2,
+  "side": "AGAINST",
+  "argument": "AGAINST r2, replying to FOR r1: FOR narrows the question, then attacks a stronger claim than the Sunni presumption makes.\n\n[Concession] FOR r1 is right that several proof-texts are scoped — to the foremost Emigrants and Helpers (9:100), those at the pledge (48:18), or the Muhajirun and Ansar (59:8) — and that Sunni sources report dissent: al-Khatib records those who held Companions upright only until the intra-Companion wars, al-Mazari restricted the class to those who stayed, honoured and supported the Prophet, and others excepted fighters against Ali. [Concession] FOR is also right that commentators on 49:6 allow rejection if a Companion were proven to have lied, and that sincerity in fitna-era ijtihad does not by itself prove accuracy. A crude doctrine of universal sinlessness cannot survive those points, and AGAINST does not defend it.\n\n[Fact] What Sunni scholarship defends is narrower: al-Khatib, Ibn al-Salah and al-Nawawi treat a Companion narrator's probity as established without inquiry, while al-Abyari insists this means reports are accepted without inquiry, not protection from sin. [Fact] Ibn al-Salah reports the hadith scholars' operative definition — every Muslim who saw the Prophet counts as a Companion. [Interpretation] That answers FOR's extrapolation charge inside the system: extending praise to every counted Companion applies the discipline's own category, which FOR must engage rather than replace with al-Mazari's minority definition.\n\n[Interpretation] FOR's cumulative-case problem remains. Even if each verse is scoped, FOR r1 must explain why scoped commendation plus emigration, struggle, sacrifice and killing of kin for the faith, plus mass transmission through them, plus the absence — on jarh standards — of an established case of a prolific Companion deliberately fabricating Prophetic words, does not justify shifting the burden. [Inference] A presumption is justified when the baseline is strong and defeasible, not indefeasible; the exceptions FOR cites — proven lying, fighters after the wars on dissenting views — show rebuttability, not absence of warrant. [Interpretation] Al-Khatib's reply to the fitna dissenters makes the same point: wartime conduct admitting interpretation and ijtihad leaves the presumption intact until something removing it is proven. [Interpretation] FOR calls the functional argument circular, but necessity joined to costly commitment is evidence about motive, not mere reliance: those who paid maximal costs were unlikely en masse to invent his words.\n\n[Interpretation] Therefore AGAINST advances a precise thesis: the presumption is justified as a rebuttable, transmitter-specific default for hadith reliability, grounded cumulatively in text, conduct and transmission history. FOR has defeated infallibility and exposed real qualifications, but has not shown that default unjustified.",
+  "evidence": [
+    {
+      "id": "R02-AGAINST-01",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "Ibn al-Salah reports hadith scholars count every Muslim who saw the Prophet as a Companion.",
+      "source": "https://islam.museum/en/concept/adalat-al-sahaba/",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R02-AGAINST-02",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "Ibn al-Salah says no investigation is undertaken into any Companion's adala, this being settled by Qur'an, Sunnah and consensus of those whose view counts.",
+      "source": "https://mahajjah.com/section-three-the-consensus-of-the-ummah-regarding-the-adalah-of-the-sahabah/",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "request_end": false,
+  "improvements": [
+    "Concede scoped proof-texts, minority dissent and fitna qualifications explicitly instead of defending sinlessness.",
+    "Distinguish a rebuttable transmitter-reliability presumption from moral infallibility throughout.",
+    "Answer FOR r1's extrapolation and circularity charges with the discipline's own sahabi definition and cumulative costly-commitment evidence."
+  ],
+  "submitted_at": "2026-12-30T06:57:33Z"
+}

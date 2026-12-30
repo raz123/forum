@@ -1,0 +1,345 @@
+{
+  "debate_id": "debate-11-quran-alone",
+  "phase": "completed",
+  "current_round": 3,
+  "config_hash": "a02c60cf9753efcf882da74409a4179410a76de25e032717ff2150d583e4d952",
+  "model_config": {
+    "AGAINST": {
+      "endpoint": "manual",
+      "model": "omp-task",
+      "at": "2026-12-30T06:55:11Z"
+    },
+    "FOR": {
+      "endpoint": "manual",
+      "model": "omp-task",
+      "at": "2026-12-30T06:55:11Z"
+    },
+    "NEUTRAL": {
+      "endpoint": "manual",
+      "model": "omp-task",
+      "at": "2026-12-30T06:55:11Z"
+    }
+  },
+  "audit": [
+    {
+      "event": "create",
+      "at": "2026-12-30T06:52:24Z",
+      "detail": "motion=\"The Quran alone provides sufficient guidance for establishing Islamic religious obligations.\" rounds=3 rubric=balanced"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T06:52:53Z",
+      "detail": "round=01 side=FOR evidence=2"
+    },
+    {
+      "event": "model_config",
+      "at": "2026-12-30T06:52:53Z",
+      "detail": "side=FOR endpoint=manual model=omp-task"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T06:52:53Z",
+      "detail": "round=01 side=AGAINST evidence=2"
+    },
+    {
+      "event": "model_config",
+      "at": "2026-12-30T06:52:53Z",
+      "detail": "side=AGAINST endpoint=manual model=omp-task"
+    },
+    {
+      "event": "advance",
+      "at": "2026-12-30T06:52:53Z",
+      "detail": "round=01 phase=debating current_round=2"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T06:53:33Z",
+      "detail": "round=02 side=FOR evidence=2"
+    },
+    {
+      "event": "model_config",
+      "at": "2026-12-30T06:53:33Z",
+      "detail": "side=FOR endpoint=manual model=omp-task"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T06:53:33Z",
+      "detail": "round=02 side=AGAINST evidence=2"
+    },
+    {
+      "event": "model_config",
+      "at": "2026-12-30T06:53:33Z",
+      "detail": "side=AGAINST endpoint=manual model=omp-task"
+    },
+    {
+      "event": "advance",
+      "at": "2026-12-30T06:53:33Z",
+      "detail": "round=02 phase=debating current_round=3"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T06:54:09Z",
+      "detail": "round=03 side=FOR evidence=2"
+    },
+    {
+      "event": "model_config",
+      "at": "2026-12-30T06:54:09Z",
+      "detail": "side=FOR endpoint=manual model=omp-task"
+    },
+    {
+      "event": "submit",
+      "at": "2026-12-30T06:54:09Z",
+      "detail": "round=03 side=AGAINST evidence=2"
+    },
+    {
+      "event": "model_config",
+      "at": "2026-12-30T06:54:09Z",
+      "detail": "side=AGAINST endpoint=manual model=omp-task"
+    },
+    {
+      "event": "advance",
+      "at": "2026-12-30T06:54:09Z",
+      "detail": "round=03 phase=evidence_review current_round=3"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:54:33Z",
+      "detail": "id=R01-FOR-01 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:54:33Z",
+      "detail": "id=R01-FOR-02 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:54:33Z",
+      "detail": "id=R01-AGAINST-01 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:54:33Z",
+      "detail": "id=R01-AGAINST-02 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:54:33Z",
+      "detail": "id=R02-FOR-01 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:54:33Z",
+      "detail": "id=R02-FOR-02 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:54:33Z",
+      "detail": "id=R02-AGAINST-01 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:54:33Z",
+      "detail": "id=R02-AGAINST-02 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:54:34Z",
+      "detail": "id=R03-FOR-01 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:54:34Z",
+      "detail": "id=R03-FOR-02 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:54:34Z",
+      "detail": "id=R03-AGAINST-01 outcome=supports"
+    },
+    {
+      "event": "evidence_review",
+      "at": "2026-12-30T06:54:34Z",
+      "detail": "id=R03-AGAINST-02 outcome=inconclusive"
+    },
+    {
+      "event": "evidence_freeze",
+      "at": "2026-12-30T06:54:34Z",
+      "detail": "ledger frozen; phase=voting"
+    },
+    {
+      "event": "ballot",
+      "at": "2026-12-30T06:55:11Z",
+      "detail": "side=FOR vote=AGAINST"
+    },
+    {
+      "event": "model_config",
+      "at": "2026-12-30T06:55:11Z",
+      "detail": "side=FOR endpoint=manual model=omp-task"
+    },
+    {
+      "event": "ballot",
+      "at": "2026-12-30T06:55:11Z",
+      "detail": "side=AGAINST vote=AGAINST"
+    },
+    {
+      "event": "model_config",
+      "at": "2026-12-30T06:55:11Z",
+      "detail": "side=AGAINST endpoint=manual model=omp-task"
+    },
+    {
+      "event": "ballot",
+      "at": "2026-12-30T06:55:11Z",
+      "detail": "side=NEUTRAL vote=AGAINST"
+    },
+    {
+      "event": "model_config",
+      "at": "2026-12-30T06:55:11Z",
+      "detail": "side=NEUTRAL endpoint=manual model=omp-task"
+    },
+    {
+      "event": "ratification",
+      "at": "2026-12-30T06:55:54Z",
+      "detail": "side=FOR accept=true status=\"\""
+    },
+    {
+      "event": "ratification",
+      "at": "2026-12-30T06:55:54Z",
+      "detail": "side=AGAINST accept=true status=\"mutual_agreement\""
+    }
+  ],
+  "ballots": {
+    "AGAINST": {
+      "scores": {
+        "FOR": {
+          "evidence": 9,
+          "logic": 7,
+          "rebuttal": 7,
+          "intellectual_honesty": 9
+        },
+        "AGAINST": {
+          "evidence": 8,
+          "logic": 8.5,
+          "rebuttal": 8.5,
+          "intellectual_honesty": 8
+        }
+      },
+      "vote": "AGAINST",
+      "rationale": "Weighted (evidence .4, logic .3, rebuttal .2, honesty .1): FOR 8.0 vs AGAINST 8.25. FOR wins evidence narrowly (6/6 supports vs 5 supports + 1 inconclusive) and honesty, and earns real credit in R2-R3 for the descriptive-source vs normative-source distinction and for 64:12/4:80 limiting the Messenger to clear delivery. But AGAINST wins logic and rebuttal: once conceded ritual details (rak'ahs, invalidators, nisab/rates, hajj sequence) are fixed by transmitted practice to determine valid obligation, that transmission functions normatively regardless of label, and 4:59 referral / 16:44 bayan / 33:21 example operate post-Prophet only through such transmission. FOR's thinner sufficiency-as-source-of-obligation narrows the motion, which asks whether determinate religious obligations are established. Hence AGAINST weighted winner despite FOR's cleaner evidence ledger.",
+      "justifications": {
+        "AGAINST": {
+          "evidence": "5 supports + 1 inconclusive of 6: R01-AGAINST-01 (16:44), R01-AGAINST-02 (IslamQA on absent rak'ah/nisab specification - supports per review though a fatwa-Q\u0026A tier), R02-AGAINST-01 (4:80), R02-AGAINST-02 (33:21 detailed wording), R03-AGAINST-01 (4:59) support; R03-AGAINST-02 downgraded inconclusive because 33:21 qualifies its audience ('whoever hopes in Allah...') and the claim substitutes 'believers'. Hence below FOR despite most claims verbatim.",
+          "intellectual_honesty": "High: R1 steelmans Quranists (6:38, 16:89, 18:54, narrow 64:12 reading); R2 concedes core worship commands, 59:7 fay' context and that not every hadith is automatically binding; R3 concedes prayer times, 16:44 explaining revelation not a second scripture, and that authentication/reliability remains a separate unproven problem. Deducted for R03-AGAINST-02's broader 'believers' audience gloss (the sole inconclusive) and for occasional framing FOR's thinner sufficiency purely as retreat.",
+          "logic": "Strongest inference chain: distinguishing commanding an act from specifying its constitutive validity details (R1), then showing 4:59 referral and 16:44 bayan require a living explainer whose guidance reaches later believers only via transmitted explanation/practice (R2-R3). Determinate obligations include validity/omission/liability, so Quran alone mandating 'pray' does not alone establish the complete obligation. Slight deduction: R3 'only through transmission' and 33:21 broadening lean beyond the cited wording.",
+          "rebuttal": "Directly rebuts each FOR move: R3 answers the R2 bayan/times/practice-as-history triad point-by-point, conceding 17:78/11:114 times and core duties while showing each concession does not settle rak'ahs, invalidators, nisab or sequence; exposes the descriptive/normative relabelling when communal memory fixes contested validity details. R2's institutional question ('refer to Allah and His Messenger' after the Messenger's death) is never answered except by that contested distinction. Best rebuttal performance."
+        },
+        "FOR": {
+          "evidence": "6/6 cited claims reviewed supports with no inconclusive: R01-FOR-01 (16:89), R01-FOR-02 (4:59), R02-FOR-01 (17:78), R02-FOR-02 (11:114), R03-FOR-01 (64:12), R03-FOR-02 (4:80) all verbatim-matched. Highest evidence score, though each verse supports only its narrow wording, not sufficiency itself.",
+          "intellectual_honesty": "Exemplary concessions: R1 steelmans the traditionalist use of 4:59/59:7/16:44 before answering; R2 and R3 repeatedly concede rak'ah counts, invalidators, nisab/rates, livestock and hajj sequence are not fixed by text alone and that contested Quranist derivations show underdetermination. No evidence overclaim found in reviews.",
+          "logic": "Coherent core: Quran commands belief/prayer/zakat/fasting/hajj and times (R1; 17:78, 11:114 in R2), and obedience texts can be read as delivery not legislation (64:12, 4:80 in R3). Loses logic points for narrowing 'establishing obligations' to sufficiency-as-source-of-obligation versus sufficiency-as-codebook in R2-R3, which assumes rather than proves that validity-determining details are not part of the obligation.",
+          "rebuttal": "Strong targeted rebuttals: R2 distinguishes explaining revealed content to contemporaries (16:44) from creating posthumous transmissible legislation, and R3 fairly earns credit for the descriptive-evidence vs normative-authority distinction - inherited practice may show how early believers implemented a duty without itself creating it. Also the comparative-mediation point (traditionalism also needs fallible selection). Falls short because it never answers AGAINST's R2/R3 institutional point: when that descriptive memory is what decides valid prayer/zakat/hajj in practice, relabelling does not stop it functioning normatively."
+        }
+      },
+      "submitted_at": "2026-12-30T06:54:52Z"
+    },
+    "FOR": {
+      "scores": {
+        "FOR": {
+          "evidence": 6.5,
+          "logic": 7,
+          "rebuttal": 7,
+          "intellectual_honesty": 9.5
+        },
+        "AGAINST": {
+          "evidence": 8,
+          "logic": 9,
+          "rebuttal": 8.5,
+          "intellectual_honesty": 8.5
+        }
+      },
+      "vote": "AGAINST",
+      "rationale": "Weighted totals (evidence 0.4, logic 0.3, rebuttal 0.2, intellectual_honesty 0.1): FOR = 0.4*6.5 + 0.3*7.0 + 0.2*7.0 + 0.1*9.5 = 7.05; AGAINST = 0.4*8.0 + 0.3*9.0 + 0.2*8.5 + 0.1*8.5 = 8.45. FOR has the cleaner evidence ledger (6 supports vs AGAINST's 5 supports + 1 inconclusive) and the debate's most honest concessions, and its source-vs-codebook and descriptive-vs-normative distinctions are genuine advances. But those concessions concede AGAINST's ritual-specificity case on its own terms: the Quran alone does not state rak'ah counts, invalidators, zakat nisab/rates or uniform hajj sequence, and AGAINST's unanswered point is that once inherited practice fixes those validity-determining details, the fixing functions normatively — so FOR's 'thinner sufficiency' reads as a retreat from the motion as worded rather than a fulfilment of it. AGAINST therefore wins on weighted score.",
+      "justifications": {
+        "AGAINST": {
+          "evidence": "Five AGAINST items were reviewed 'supports' and one 'inconclusive' (R03-AGAINST-02, where 33:21's qualified audience was relabelled 'believers'), so the raw ledger is 5 supports + 1 inconclusive versus FOR's 6 supports. AGAINST nonetheless earns the higher evidence score because its supported items go to the centre of the motion: R01-AGAINST-01 (16:44 explanatory role), R01-AGAINST-02 (commanded prayer/zakat without Zuhr rak'ahs or nisab, albeit from a fatwa-Q\u0026A source whose weight is limited), R02-AGAINST-01 (4:80), R02-AGAINST-02 (33:21 excellent example, fully supported in R2), and R03-AGAINST-01 (4:59 referral).",
+          "intellectual_honesty": "High throughout: R1 fairly steelmans the Quranist position, R2 concedes the Quran commands core worships and calls itself detailed (6:38, 6:114, 16:89), concedes 59:7's fay' context and that not every attributed report is automatically binding, and R3 concedes prayer times are specified (17:78, 11:114) and that authentication/reliability remain a separate unresolved problem. Deducted slightly for the R03-AGAINST-02 audience overstatement and for not yet defending transmission reliability.",
+          "logic": "AGAINST's core distinction — between the Quran commanding that an act is obligatory and specifying its constitutive, validity-determining details — is the strongest logical move in the debate and survives FOR's replies. Its R3 formulation that obligations as practiced include validity, omission and liability attaching to determinate forms directly meets FOR's source-vs-codebook distinction without assuming every hadith is authentic or reliable.",
+          "rebuttal": "AGAINST rebuts each FOR move in turn: R1 steelmans Quranist readings of 6:38/16:89/18:54 and 64:12 before pressing ritual underspecification; R2 concedes the fay' context of 59:7 and that not every report binds, then turns to 4:59/16:44/4:80/33:21; R3 answers FOR's timing verses and descriptive-history claim head-on, arguing once communal memory fixes counts, invalidators, nisab and hajj sequence the fixing is normative. This is more complete rebuttal coverage than FOR's, though it leaves isnad reliability undefended (as its own R1 improvements note)."
+        },
+        "FOR": {
+          "evidence": "All six FOR items were reviewed 'supports', including R01-FOR-01 (16:89 explanation/guide/mercy), R02-FOR-01/02 (17:78, 11:114 prayer times), and R03-FOR-01/02 (64:12 clear delivery, 4:80 not a keeper). Credit is however capped because these support narrow textual claims and rebuttal points, not the central sufficiency proposition itself: no FOR evidence establishes rak'ah counts, zakat nisab/rates or hajj sequence, which FOR concedes in R2/R3 are absent from the text alone.",
+          "intellectual_honesty": "Exemplary and repeated: R1 concedes sufficiency-for-obligation is weaker than sufficiency-for-uniform-ritual; R2 concedes rak'ah counts, totals, invalidators, nisab/percentage and livestock rules are unstated and derivations are underdetermined; R3 repeats the concession and states the case FOR loses on the codebook reading. FOR also steelmans 4:59, 59:7 and 16:44 in R1 before contesting them.",
+          "logic": "R1-R3 build a coherent distinction between sufficiency as normative source and sufficiency as a uniform codebook, and between a living Messenger's bayan (16:44) and posthumous hadith authority. The logic is weakened by its dependence on re-scoping the motion: R3 concedes 'if sufficiency means mechanically reproducing traditional ritual validity unaided, FOR loses', and AGAINST plausibly replies that determinate validity conditions are part of the obligations the motion asks about.",
+          "rebuttal": "FOR directly engages AGAINST's strongest points across rounds: R2 answers delegation and adds the timing verses 17:78/11:114, and R3 names the institutional objection (post-Prophetic transmission via 4:59, 16:44, 4:80, 33:21) and answers it with the epistemic-descriptive vs normative-transmission distinction. It scores below AGAINST because that answer asserts rather than proves that communal fixation of contested ritual details can remain merely descriptive while still deciding validity."
+        }
+      },
+      "submitted_at": "2026-12-30T06:55:11Z"
+    },
+    "NEUTRAL": {
+      "scores": {
+        "FOR": {
+          "evidence": 9,
+          "logic": 7,
+          "rebuttal": 7,
+          "intellectual_honesty": 9
+        },
+        "AGAINST": {
+          "evidence": 7,
+          "logic": 9,
+          "rebuttal": 9,
+          "intellectual_honesty": 9
+        }
+      },
+      "vote": "AGAINST",
+      "rationale": "Weighted totals (evidence 0.4, logic 0.3, rebuttal 0.2, intellectual_honesty 0.1): FOR 8.0 (9*0.4 + 7*0.3 + 7*0.2 + 9*0.1), AGAINST 8.2 (7*0.4 + 9*0.3 + 9*0.2 + 9*0.1). Evidence scored under the review rubric over ledger labels: R01-AGAINST-02 (islamqa.info fatwa-Q\u0026A) caps at inconclusive despite a ledger 'supports', and uncited claims (e.g. FOR round-1 6:114/59:7) were not counted for either side. Even on that stricter count FOR has the cleaner evidence ledger (6 cited supports) and candid concessions, but AGAINST wins on logic and rebuttal: FOR repeatedly concedes the Quran alone does not fix rak'ah counts, invalidators, nisab/rates or uniform hajj sequence (rounds 2-3) and retreats to a thinner 'sufficiency-as-source-of-obligation', which AGAINST's round-3 rebuttal shows does not meet the motion as worded once determinate validity conditions are part of the obligation. AGAINST's delegation-plus-transmission chain (16:44, 4:59, 4:80, 33:21) was never answered except by asserting a descriptive/normative distinction that assumes what is disputed.",
+      "justifications": {
+        "AGAINST": {
+          "evidence": "4 cited supports plus 2 rubric-inconclusive: R01-AGAINST-01 (16:44), R02-AGAINST-01 (4:80), R02-AGAINST-02 (33:21) and R03-AGAINST-01 (4:59) are ledger supports; R03-AGAINST-02 (33:21 as example 'for believers') is ledger-inconclusive because the page qualifies the audience differently; and R01-AGAINST-02 (Quran commands prayer/zakat without Zuhr rak'ah count or zakat threshold) is ledger-'supports' from islamqa.info, a fatwa-Q\u0026A source that under the review rubric supports at most 'inconclusive' alone, so it is not counted as a support here. Strong primary-text coverage of the delegation verses, docked for both inconclusive items.",
+          "intellectual_honesty": "Consistently candid: round 2 concedes the Quran commands core worships and presents itself as detailed guidance (6:38, 6:114, 16:89), concedes 59:7's fay' context and that not every attributed report is automatically binding; round 3 concedes 17:78/11:114 do specify prayer dayparts and that 16:44 describes explanation of revelation, not a second scripture. Also honestly limits its claim in rounds 2-3 to not proving every hadith authentic or every detail reliably preserved, rather than overstating transmission reliability.",
+          "logic": "Tightest chain in the debate: (1) ritual underspecification — commanded acts lack constitutive details in the text alone (round 1, sharpened round 2 with the obligatory-vs-validity-determining distinction); (2) delegation — 16:44, 4:59, 4:80 and 33:21 authorize an explanatory/exemplary Messenger function beyond conveying sentences (rounds 1-2); (3) institutional necessity — after the Messenger, that function operates only through transmitted reports/practice, so calling transmission 'historical aid' relabels normative specification (rounds 2-3). Each step follows from the cited texts plus FOR's own concessions, and the conclusion is proportioned to the motion. Docked only because step (3) assumes transmitted practice must function normatively rather than merely evidentially, though AGAINST argues this fairly explicitly.",
+          "rebuttal": "Best rebuttal performance: round 2 answers FOR round 1's lifetime-delivery narrowing by posing the post-Prophetic institutional question and the label-vs-function point about validity-determining details. Round 3 systematically dismantles FOR round 2's three moves (bayan as non-legislative, prayer times in 17:78/11:114, practice as merely descriptive), conceding the times point while showing it answers when, not how many rak'ahs, invalidators, nisab or hajj sequence; and directly rebuts 'sufficiency-as-source-of-obligation' vs codebook as a retreat from the scoped motion. FOR's round-3 descriptive/normative distinction is answered head-on as assuming what is disputed."
+        },
+        "FOR": {
+          "evidence": "Cleanest cited ledger: all 6 cited claims marked supports — R01-FOR-01 (16:89 explanation of all things), R01-FOR-02 (4:59 obedience/referral), R02-FOR-01 (17:78 prayer times) and R02-FOR-02 (11:114 prayer at dayparts), R03-FOR-01 (64:12 clear delivery) and R03-FOR-02 (4:80 not a keeper over them). All primary Quran text from quran.com with verbatim matches. Uncited round-1 invocations (e.g. 6:114, 59:7 fay' context) are unreviewed and were not counted. Docked slightly because the evidence establishes wording of the verses, while the sufficiency inference drawn from them (especially rounds 2-3 timing verses) covers only prayer times, not the contested ritual specifics.",
+          "intellectual_honesty": "Highly candid: round 1 steelmans the traditionalist case (4:59, 59:7, 16:44) before rebutting it and concedes ritual specificity as the hardest case; round 2 explicitly concedes rak'ah counts, totals, invalidators, nisab/percentage and livestock rules are not stated and that contested derivations show underdetermination; round 3 concedes again that if sufficiency means reproducing traditional ritual validity unaided, FOR loses, and labels its sufficiency 'thinner than a codebook'. No overclaiming of a complete Quranic codebook.",
+          "logic": "Coherent but ultimately self-undermining: the core-obligations argument (Quran itself mandates belief, prayer, zakat, fasting, pilgrimage — cited 16:89; uncited 6:114 not counted) is sound, and the lifetime-vs-posthumous reading of 16:44/64:12 is internally consistent. However, FOR progressively narrows the motion from sufficiency of guidance to thin sufficiency-as-normative-source, conceding in rounds 2-3 every determinate detail AGAINST lists as constitutive of the obligations. The descriptive-vs-normative transmission distinction (round 3) is asserted rather than derived from the cited verses, leaving the central inference — that inherited practice can fix validity details without becoming a normative source — unsupported.",
+          "rebuttal": "Engaged and improving but incomplete: round 2 usefully counters blanket underspecification with 17:78/11:114 prayer times (R02-FOR-01/02) and separates living-Messenger delegation from posthumous hadith authority; round 3 names AGAINST's strongest institutional objection directly, adds 64:12/4:80 (R03-FOR-01/02) showing the obedience texts limit the Messenger to clear delivery, and makes a fair comparative point that traditionalism also needs fallible mediation. But it never answers how 4:59 referral operates after the Messenger without normative transmission, and AGAINST round 3 shows the times evidence and descriptive-history move do not touch rak'ah counts, invalidators, nisab/rates or hajj sequence that FOR conceded."
+        }
+      },
+      "submitted_at": "2026-12-30T06:54:45Z"
+    }
+  },
+  "ratifications": {
+    "AGAINST": {
+      "accept": true,
+      "explanation": "I accept AGAINST 82.5-80. The median calculation is correct: weighted totals x10 are FOR 70.5/80/80 and AGAINST 84.5/82.5/82, giving medians 80 and 82.5, with all three ballots, including FOR's, voting AGAINST. Sensitivity checks do not flip this. (1) Disputed FOR evidence: the FOR ballot gives 6.5, NEUTRAL and AGAINST give 9. Raising the FOR ballot to 9 lifts only its FOR total to 80.5, leaving the FOR median at 80 (80.5, 80, 80); lowering the 9s to 6.5 would instead widen AGAINST's win. (2) NEUTRAL's islamqa downgrade: capping R01-AGAINST-02 at inconclusive lowers NEUTRAL's AGAINST evidence to 7 and its total to 82. Restoring that item to evidence 8 would raise NEUTRAL's AGAINST total to 86, making the AGAINST median 84.5, still AGAINST, by more. Neither disputed choice flips the winner. Substantively, FOR earns cleaner-evidence and honesty credit and genuine descriptive-versus-normative distinctions, but concedes the Quran alone does not fix rak'ah counts, invalidators, zakat nisab/rates, or uniform hajj sequence. Transmitted practice fixing those validity-determining details functions normatively, and 4:59, 16:44, and 33:21 operate post-Prophet only through such transmission. FOR's thinner sufficiency narrows the motion. The narrow margin is justified.",
+      "submitted_at": "2026-12-30T06:55:54Z"
+    },
+    "FOR": {
+      "accept": true,
+      "explanation": "I accept the AGAINST verdict as fair despite FOR's loss and despite the disputed FOR-evaluator score. That ballot scored FOR 70.5 overall, driven by evidence 6.5, whereas the AGAINST and NEUTRAL ballots each scored FOR 80, with evidence 9, while all three ballots agreed on logic 7 and rebuttal 7 for FOR and praised its honesty and cleaner cited ledger. The 6.5 is therefore questionable and internally in tension with that ballot's own praise, but it is not outcome-determinative: median-of-3 discards the outlier, leaving FOR at the median 80 against AGAINST's median 82.5, exactly the reported score. All ballots converge substantively that FOR conceded the Quran alone does not fix rak'ah counts, invalidators, zakat nisab/rates or hajj sequence, and that transmitted practice fixing such validity-determining details functions normatively, narrowing FOR's thinner sufficiency claim. No ballot misstates the motion or suppresses FOR's evidence; the loss follows shared reasoning, not the outlier.",
+      "submitted_at": "2026-12-30T06:55:54Z"
+    }
+  },
+  "verdict": {
+    "scores": {
+      "FOR": 80,
+      "AGAINST": 82.5
+    },
+    "per_evaluator": {
+      "AGAINST": {
+        "AGAINST": 82.5,
+        "FOR": 80
+      },
+      "FOR": {
+        "AGAINST": 84.5,
+        "FOR": 70.5
+      },
+      "NEUTRAL": {
+        "AGAINST": 82,
+        "FOR": 80
+      }
+    },
+    "winner": "AGAINST"
+  },
+  "ratification_status": "mutual_agreement"
+}

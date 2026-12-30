@@ -1,0 +1,32 @@
+{
+  "round": 3,
+  "side": "FOR",
+  "argument": "[Rebuttal — AGAINST] AGAINST's strongest r2 point is institutional: after the Messenger dies, referral to him (4:59), explanation (16:44), obedience (4:80) and example (33:21) can operate only through transmitted reports and practice, so calling that transmission 'historical aid' merely relabels normative specification.\n\n[Concession] AGAINST is right that this bites. I concede what remains: the Quran alone does not fix rak'ah counts, invalidators, nisab and rates, or uniform hajj sequence, and contested Quranist derivations have not produced one uniform fiqh. If sufficiency means mechanically reproducing traditional ritual validity unaided, FOR loses.\n\n[Rebuttal — AGAINST on delegation] But AGAINST moves too quickly from a living Messenger to binding posthumous hadith authority. [Fact] 64:12 joins 'obey the Messenger' to defining his duty as 'clear delivery' of the message, and 4:80 itself ends 'We have not sent you as a keeper over them.' [Interpretation] Obeying him is obeying God because he delivers God's message; that does not transfer legislative authorship to later reports about him.\n\n[Interpretation] AGAINST also conflates two kinds of necessity. Any community applying a text needs language, history and remembered practice to act; that epistemic dependence does not make the evidence a second normative source. [Interpretation] transmission-as-descriptive-evidence of how early believers implemented a duty must be distinguished from transmission-as-independent-normative-authority that creates the duty. A report may help historians know how early believers prayed without thereby obligating later believers. It becomes normative only if AGAINST assumes — rather than proves from 4:59/16:44 — that his application carries revelation-grade authority after him. The verse authorizes explaining what was revealed to contemporaries, not creating a transmissible second revelation.\n\n[Advance] The comparative point answers AGAINST's 'complete determinate set' test: AGAINST concedes not every hadith is authentic and transmission may not preserve every detail, so traditionalism also requires fallible interpretation, reasoning and communal selection. [Interpretation] The real dispute is therefore not text versus no mediation, but whether mediation may legislate. Head-on on the scope's 'adds or specifies': descriptive specification of implementation is not normative specification of obligation; only the latter breaches the motion. On the scoped motion — obligations established without hadith as an independent source that adds or specifies binding duties — the Quran establishes belief, worship, duties, times, categories and ends (16:89; 6:114, conceded by AGAINST), and forbids treating later reports as co-legislators.\n\n[Concession] That sufficiency is thinner than a codebook. [Interpretation] It is sufficiency of normative source, not uniformity of performance — and that is the motion as worded.",
+  "evidence": [
+    {
+      "id": "R03-FOR-01",
+      "round": 3,
+      "side": "FOR",
+      "claim": "Quran 64:12 commands obeying the Messenger while defining his duty as clear delivery of the message.",
+      "source": "https://quran.com/at-taghabun/12",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R03-FOR-02",
+      "round": 3,
+      "side": "FOR",
+      "claim": "Quran 4:80 says whoever obeys the Messenger has obeyed Allah, but adds he was not sent as a keeper over them.",
+      "source": "https://quran.com/an-nisa/80",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "request_end": true,
+  "improvements": [
+    "Named AGAINST's strongest r2 institutional objection (transmission after the Messenger) and answered it directly, rather than repeating the lifetime-only reading.",
+    "Conceded the remaining hard cases explicitly: rak'ah counts, invalidators, nisab/rates and uniform hajj sequence are not fixed by the Quran alone, so sufficiency is of normative source, not codebook uniformity.",
+    "Added two newly opened cited verses (64:12, 4:80) showing the obedience texts themselves limit the Messenger to clear delivery and deny guardianship over people."
+  ],
+  "submitted_at": "2026-12-30T06:54:09Z"
+}

@@ -1,0 +1,32 @@
+{
+  "round": 3,
+  "side": "AGAINST",
+  "argument": "AGAINST r3, replying to FOR r2: FOR r2 rightly forces precision about what 'adala claims, but treats a burden-shifting presumption as if it were sinlessness.\n\n[Concession] FOR r2 is right that sincere ijtihad does not prove moral perfection, that scoped praise needs a rule connecting scope to class, and that al-Walid ibn 'Uqba's report required verification. [Concession] FOR r2 is also right that Jamal and Siffin are grave: at most one side was objectively right, and partisan violence strains any language of impeccable uprightness. AGAINST does not defend impeccability.\n\n[Rebuttal] FOR r2's central charge — that exemption from routine inquiry makes the presumption unfalsifiable — misstates the classical rule. [Fact] Al-Abyari, quoted in the new source, glosses Companion 'adala not as immunity from sin but as accepting narrations without investigating grounds of 'adala, except one proven to have committed a disqualifying act, remaining on the prior presumption until the contrary is proved. [Interpretation] That is rebuttable in form: proven lying defeats it. Not routinely searching for defeaters does not make a presumption unfalsifiable; it makes it a presumption.\n\n[Rebuttal] On scope, FOR r2 ignores the discipline's connecting rule: [Fact] Ibn Hajar's majority definition counts anyone who met the Prophet believing and died Muslim, long or short association alike. [Interpretation] Sunni hadith science itself bridges scoped commendation and the defined class; FOR r2 must engage that bridge, not merely repeat that verses are scoped.\n\n[Rebuttal] On fitna, [Fact] Ibn al-Salah expressly extends the consensus to Companions involved in the fitna, on good opinion and established merits. [Interpretation] Narrator-'adala tracks deliberate falsehood about the Prophet, not correctness in civil-war judgment. Mutual killing shows grave error, yet FOR r2 offers no case, by jarh standards, of a prolific Companion purposely fabricating Prophetic words — a concession FOR r2 itself makes. The presumption survives fitna as a transmission rule even where admiration must be qualified.\n\n[Close] The justified claim remains narrow but real: a rebuttable, transmitter-specific presumption of truthful narration, grounded in scoped texts, costly commitment, the discipline's definition, and absent established deliberate fabrication. FOR r2 defeats sinlessness, not that presumption; the motion is not sustained.",
+  "evidence": [
+    {
+      "id": "R03-AGAINST-01",
+      "round": 3,
+      "side": "AGAINST",
+      "claim": "Al-Abyari glosses Companion 'adala as accepting narrations without investigating its grounds, except one proven to have committed a disqualifying act.",
+      "source": "https://hadithanswers.com/the-sahabah-are-all-reliable/",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R03-AGAINST-02",
+      "round": 3,
+      "side": "AGAINST",
+      "claim": "Ibn Hajar's Sunni definition counts a Companion as one who met the Prophet believing and died Muslim, whether association was long or short.",
+      "source": "https://www.edgepedia.org/companions-of-the-prophet",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "request_end": true,
+  "improvements": [
+    "Concede that ijtihad excuses from unbelief without proving moral perfection, and that fitna conduct gravely qualifies admiration.",
+    "State rebuttal conditions explicitly: proven lying or a proved disqualifying act defeats the presumption, per al-Abyari.",
+    "Ground extension from scoped praise in the discipline's own sahabi definition rather than in the verses alone."
+  ],
+  "submitted_at": "2026-12-30T06:58:15Z"
+}

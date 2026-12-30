@@ -1,0 +1,68 @@
+{
+  "round": 2,
+  "submissions": [
+    {
+      "round": 2,
+      "side": "FOR",
+      "argument": "[Rebuttal — AGAINST] AGAINST argues that once inherited practice fixes contested ritual details, it is normative rather than merely historical, and that 16:44, 4:59, 59:7 and 4:80 delegate explanatory authority beyond the Quran's sentences. That inference presses too much weight on delegation to a living Messenger.\n\n[Concession] AGAINST is right on the hardest case: the Quran does not state Zuhr's four rak'ahs, daily rak'ah totals, invalidators, zakat's nisab or percentage, or detailed livestock rules. [Interpretation] A reader cannot extract one uniform traditional fiqh of ritual validity from the text alone, and I concede that contested Quranist derivations show real underdetermination.\n\n[Rebuttal — AGAINST on bayan] But 16:44 says the Prophet explains \"what has been revealed,\" and 64:12 limits his duty to clear conveyance. [Interpretation] Explaining revealed content to contemporaries is not the same as creating a second, transmissible source whose later reports can add obligations after him. AGAINST moves from \"the first community had Quran plus living explanation\" to \"later generations therefore need normative hadith collections\" — yet that step assumes embodied practice must carry legislative authority, rather than serving as historical evidence about how the first community implemented Quranic commands.\n\n[Fact] The Quran is not silent on prayer's temporal structure: 17:78 commands prayer from the sun's decline to night's darkness and the dawn prayer, and 11:114 commands prayer at both ends of the day and early night. [Interpretation] So AGAINST overstates underspecification when it implies the text merely gestures at forms; it specifies obligatory worship and its times, even if later fiqh specifies counts.\n\n[Advance] The motion asks whether obligations can be established from the Quran alone without hadith functioning as an independent normative source — not whether the Quran alone reproduces every traditional ruling with identical precision. [Interpretation] Quranists characteristically confine Muhammad's role to conveying revelation and read Sunnah as God's method in the Quran. [Interpretation] On that reading, inherited practice remains descriptive history unless a hadith is treated as binding law; the moment it is treated as binding, AGAINST's normative-transmission objection bites, but that is a choice about authority, not a proof that Quranic obligation depends on it.\n\n[Concession] Sufficiency here is therefore thinner than traditional uniformity: the Quran establishes belief, prayer, zakat, fasting and pilgrimage as duties, while precise ritual mechanics remain argued from text, language and communal memory. [Interpretation] That concession weakens sufficiency-as-codebook, but it does not defeat sufficiency-as-source-of-obligation, which is the motion as scoped.",
+      "evidence": [
+        {
+          "id": "R02-FOR-01",
+          "round": 2,
+          "side": "FOR",
+          "claim": "Quran 17:78 commands prayer from the sun's decline until night's darkness and the dawn prayer, specifying prayer times in the text.",
+          "source": "https://quran.com/al-isra/78",
+          "status": "cited",
+          "review": null
+        },
+        {
+          "id": "R02-FOR-02",
+          "round": 2,
+          "side": "FOR",
+          "claim": "Quran 11:114 commands establishing prayer at both ends of the day and in the early part of the night.",
+          "source": "https://quran.com/hud/114",
+          "status": "cited",
+          "review": null
+        }
+      ],
+      "request_end": false,
+      "improvements": [
+        "Conceded explicitly that rak'ah counts, zakat nisab and rates are underdetermined by the Quran alone, instead of claiming a complete codebook.",
+        "Separated delegation to the living Messenger (16:44, 64:12) from posthumous hadith authority, targeting AGAINST's central inference.",
+        "Added a cited timing verse (17:78) to narrow AGAINST's underspecification claim without overstating ritual completeness."
+      ],
+      "submitted_at": "2026-12-30T06:53:33Z"
+    },
+    {
+      "round": 2,
+      "side": "AGAINST",
+      "argument": "[Concession] FOR's r1 is right that the Quran itself commands the core worships—prayer, zakat, fasting, and pilgrimage—and that verses such as 6:38, 6:114, and 16:89 present it as detailed guidance, not a bare list of slogans. [Concession] FOR is also right that 59:7 sits in a fay' context and that not every later hadith report is automatically binding merely because it is attributed to the Prophet. [Fact] The traditionalist obedience texts nonetheless remain: 4:59 joins referral to Allah and His Messenger, 16:44 presents the Messenger explaining what was revealed, and 4:80 equates obeying the Messenger with obeying Allah. [Fact] Quran 33:21 calls the Messenger an excellent example, a category that points beyond conveying sentences toward embodied conduct. [Interpretation] FOR's r1 reply narrows these texts to lifetime delivery of the message, but that does not answer the institutional question the motion poses. [Interpretation] Once the living Messenger is gone, 'refer to Allah and His Messenger' can guide later believers only if his explanations and practice have been transmitted; a codex plus reports about his application is no longer the Quran functioning alone. [Interpretation] Calling that transmission 'historical aid' changes its label, not its function, when it decides what counts as prayer, which acts invalidate it, when zakat becomes due, or what pilgrimage rites are obligatory. [Interpretation] FOR distinguishes establishing that worship exists from reproducing a uniform ritual, yet Islamic obligations are not merely the bare proposition 'pray somehow.' [Interpretation] Law as practiced attaches validity, omission, expiation, and liability to determinate forms: rak'ah counts, ritual purity conditions, nisab and rates, and hajj sequence. [Fact] Those constitutive details are not spelled out in one explicit Quranic code, as FOR concedes. [Interpretation] If Quran-only derivations of those details are contested, reason and inherited practice are doing the normative fixing; that is extra-Quranic specification under another name. [Interpretation] The delegation point is therefore narrower and stronger than 'trust all hadith': the Quran itself authorizes an explanatory, exemplary Messenger function, and preserving that function across generations requires Sunnah transmission—whether in hadith collections, communal practice, or both. [Concession] This does not prove each hadith authentic, nor that every ritual detail is reliably preserved. [Interpretation] It defeats only the motion as worded: the Quran alone establishes that worship is required and supplies principles, but it does not unaided establish the complete, determinate set of Islamic religious obligations.",
+      "evidence": [
+        {
+          "id": "R02-AGAINST-01",
+          "round": 2,
+          "side": "AGAINST",
+          "claim": "Quran 4:80 states: Whoever obeys the Messenger has truly obeyed Allah, while whoever turns away is warned that the Prophet was not sent as a keeper over them.",
+          "source": "https://quran.com/4/80",
+          "status": "cited",
+          "review": null
+        },
+        {
+          "id": "R02-AGAINST-02",
+          "round": 2,
+          "side": "AGAINST",
+          "claim": "Quran 33:21 states that believers have in the Messenger of Allah an excellent example for whoever hopes in Allah and the Last Day and remembers Allah often.",
+          "source": "https://quran.com/33/21",
+          "status": "cited",
+          "review": null
+        }
+      ],
+      "request_end": false,
+      "improvements": [
+        "Distinguish a Quranic command that an act is obligatory from Quranic specification of the act's constitutive, validity-determining details.",
+        "State explicitly whether transmitted prophetic practice is merely descriptive history or normatively fixes contested ritual details, and defend that classification."
+      ],
+      "submitted_at": "2026-12-30T06:53:33Z"
+    }
+  ]
+}

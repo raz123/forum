@@ -1,0 +1,31 @@
+{
+  "round": 1,
+  "side": "AGAINST",
+  "argument": "[Quranist steelman] Quranists fairly stress that the Quran calls itself detailed and complete: 6:38 says nothing is neglected in the Book, 16:89 describes it as a clarification for all things, and 18:54 notes repeated explanation. They also read obedience verses narrowly: 64:12 makes the Messenger's duty clear conveyance, so obey Allah and obey the Messenger may mean obey the revealed message he delivered, not every later report attributed to him. On this view, hadith can be historical context, while clear Quranic commands and general moral principles suffice. [cited] Ritual underspecification is nonetheless the hardest case. The Quran commands prayer and zakat, but does not state Zuhr's four rak'ahs, daily rak'ah totals, prayer invalidators, zakat's nisab thresholds, percentage rates, or detailed livestock and crop rules. A reader can be commanded to perform an act without being given, in that text alone, the act's constitutive details. [inference] Quranist derivations usually fill those gaps from inherited communal practice, hadith, or plausible analogy. Once inherited practice determines what counts as valid prayer or obligatory zakat, it is no longer merely historical background; it is specifying the obligation normatively. If a proposed derivation is contested among Quranists, that contest itself shows the text alone does not settle the duty. [cited] The bayan verse points the same way: 16:44 says the Reminder was sent down so Muhammad may explain what was revealed to people, language broader than merely reciting a text already in hand. Combined with 4:59's instruction to refer disputes to Allah and His Messenger, 59:7's command to take what the Messenger gives, and 4:80's equation of obeying the Messenger with obeying Allah, the Quran delegates explanatory authority beyond its own sentences. Quranists reply that these verses address the living Messenger and his clear conveyance. But that reply concedes the motion's strict form: guidance was sufficient for its first community through Quran plus the Messenger's present explanation and embodied practice, not through the codex in isolation. Extending that practice across generations requires transmitted Sunnah, whether called hadith, consensus, or lived tradition. [inference] This does not prove every hadith authentic, nor resolve isnad criticism; it proves insufficiency of the motion as worded. Even if some ritual details were recovered without canonical hadith collections, the recovery depends on extra-Quranic normative transmission that fixes contested specifics. The Quran alone establishes that worship is required and gestures toward its forms; it does not, unaided, establish the complete set of ritual obligations with the precision Islamic law claims.",
+  "evidence": [
+    {
+      "id": "R01-AGAINST-01",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "Q 16:44 says the Reminder was sent so the Prophet may explain to people what was revealed to them.",
+      "source": "https://quran.com/an-nahl/44/translation/clearquran-with-tafsir",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R01-AGAINST-02",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "The Quran commands prayer and zakat but does not state how many rak'ahs Zuhr has or zakat's minimum threshold.",
+      "source": "https://islamqa.info/en/answers/93111",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "request_end": false,
+  "improvements": [
+    "Later rounds must defend hadith transmission's epistemic reliability against isnad criticism rather than assuming authentic reports settle every gap.",
+    "The ritual-gap list should be tested item by item against the strongest Quran-only derivations for rak'ahs, nisab, and Hajj rites."
+  ],
+  "submitted_at": "2026-12-30T06:52:53Z"
+}

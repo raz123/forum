@@ -1,0 +1,68 @@
+{
+  "round": 3,
+  "submissions": [
+    {
+      "round": 3,
+      "side": "FOR",
+      "argument": "[Rebuttal to AGAINST r2] AGAINST narrows the dispute rightly: not whether (d) is coherent or tawhid-intended, but whether it is a revealed means. I accept that test. Where we differ is what counts as specification. AGAINST demands a post-death precedent labelled as such; but the Prophet's taught formula contains no life-only restriction.\n\n[Concession] AGAINST is right on two limits I now concede without reserve. First, Q5:35 alone—'seek the wasila'—does not by itself prove that a deceased person's rank is included; an unrestricted noun needs a specifying instance. Second, the Tabarani narration in which Uthman ibn Hunayf teaches the formula after the Prophet's death is graded weak by al-Albani, so I will not rest legitimacy on it as sound precedent. I also reaffirm: (c), petitioning the deceased as independent granter, is illegitimate.\n\n[Rebuttal: the formula specifies the means] The specification is the blind man's du'a itself: 'O Allah, I ask You and turn towards You by Your Prophet Muhammad... accept his intercession for me.' AGAINST stresses the living request preceding it, yet the Prophet offered two options—supplicate, or teach patience—and chose to teach a self-recited formula addressed to God. The operative act the petitioner performs is (d)'s grammar, not (b)'s request for a living mouth. Nothing in the text makes the wasila expire with presence; the burden lies on the differentiator to produce that restriction. As one scholarly summary puts it, there is no difference between tawassul in life and after passing, because his station with God exists in both, and tawassul implies no influence belonging to the Prophet himself.\n\n[Rebuttal: intercession and al-Abbas] AGAINST separates permission for the intercessor from permission to invoke. But if God appoints an intercessor and the Prophet teaches believers to ask God to accept his intercession, invocation is asking God concerning that appointed mediation—not granting the deceased independent agency. Umar's turn to al-Abbas after the Prophet's death likewise shows Companions could move beyond the deceased Prophet's person to another righteous means for rain; it does not prove they regarded God-directed tawassul by rank as closed, only that they chose a living supplicant on that occasion.\n\n[Closing distinction] (a) by deeds and (b) through a living person's du'a remain licit; (c) directing petition to the dead as granter remains excluded. (d), supplicating God by a deceased prophet's or righteous person's God-given rank and intercession, is legitimate within those bounds—God addressed, God granting, the deceased neither worshipped nor treated as independent. AGAINST has secured caution about routinisation and weak narrations; it has not secured exclusion of the taught, God-directed formula after death.",
+      "evidence": [
+        {
+          "id": "R03-FOR-01",
+          "round": 3,
+          "side": "FOR",
+          "claim": "Ibn Majah 1385 narrates the Prophet teaching the blind man a supplication addressed to Allah, asking Him to accept Muhammad's intercession.",
+          "source": "https://sunnah.com/ibnmajah:1385",
+          "status": "cited",
+          "review": null
+        },
+        {
+          "id": "R03-FOR-02",
+          "round": 3,
+          "side": "FOR",
+          "claim": "IslamQA's Shafi'i answer argues no textual difference between tawassul during the Prophet's life and after his passing, since his station before God persists.",
+          "source": "https://islamqa.org/shafii/qibla-shafii/34232/tawassul-through-the-prophet-allah-bless-him-and-give-him-peace-and-awliya/",
+          "status": "cited",
+          "review": null
+        }
+      ],
+      "request_end": true,
+      "improvements": [
+        "Conceded the Tabarani post-death narration is graded weak by al-Albani and should not bear the case alone.",
+        "Conceded Q5:35's unrestricted wasila needs a specifying instance rather than proving (d) by itself.",
+        "Narrowed legitimacy to God-directed (d) only, excluding (c) petition to the deceased as independent granter."
+      ],
+      "submitted_at": "2026-12-30T07:03:49Z"
+    },
+    {
+      "round": 3,
+      "side": "AGAINST",
+      "argument": "[Rebuttal to FOR r2] FOR r2's best move is separating God-directed form (d) from petitioning the deceased as independent granter, form (c). I concede that distinction, and FOR r2's valid points that (a) tawassul by one's own deeds and (b) asking a living righteous person to pray are legitimate, that intercession is real only by God's permission, and that dependent mediation does not by itself breach tawhid. The remaining question is not coherence but warrant: does revealed evidence authorise invoking a deceased person's rank as a means now?\n\n[Rebuttal: Q5:35 and Q17:57] FOR r2 is right that a tafsir gloss naming obedience does not exhaust al-wasila, and that neediness in Q17:57 is compatible with God-permitted intercession. I concede both points. They still do not carry FOR r2's conclusion. Q5:35 places seeking wasila between taqwa and striving in God's way, so the believer must seek a God-appointed nearness, not baptise any honoured association as wasila. FOR r2 moves from 'not expressly restricted to deeds' to 'includes a deceased prophet's rank,' but inclusion is precisely what needs specification. Likewise Q17:57 may permit God to grant intercession; it does not instruct believers to invoke the dead by rank. Permission for an intercessor is not a revealed formula for petitioners.\n\n[Rebuttal: blind man, al-Abbas, and silence] FOR r2's strongest advance is grammatical: in the blind man's formula God is asked and the Prophet's intercession is sought from God. I concede that grammar. But context remains (b): the man first asked the living Prophet, 'Supplicate to Allah to heal me,' the Prophet offered to supplicate, and only then taught wudu and the words. A self-recited formula in the Prophet's presence does not detach cleanly from living request. FOR r2's Uthman ibn Hunayf post-death report, even if accepted, is a contested, isolated reception claim set against the salient Companion pattern: Umar, after the Prophet's death, asked the living al-Abbas to invoke God for rain. FOR r2 correctly says using one route does not logically forbid another. In worship, however, where routes are shown living, the burden is not to prove a negative from silence; it is on FOR r2 to produce positive post-death specification.\n\n[Close: prohibition case on posthumous forms] That burden is unmet. FOR r2 has shown (d) need not be (c), need not treat the deceased as independent, and may be sincerely God-directed. It has not shown that (d) is revealed. (a) and (b) remain licit means; posthumous tawassul by essence or rank remains an unproved extension, and routinising it risks exactly the blur into (c) that FOR r2 concedes. The motion therefore fails for posthumous forms: coherence is not authorisation.",
+      "evidence": [
+        {
+          "id": "R03-AGAINST-01",
+          "round": 3,
+          "side": "AGAINST",
+          "claim": "In Tirmidhi 3578 the blind man first asks the living Prophet to supplicate to Allah for healing; only then is he taught wudu and the formula seeking God by the Prophet.",
+          "source": "https://sunnah.com/tirmidhi:3578",
+          "status": "cited",
+          "review": null
+        },
+        {
+          "id": "R03-AGAINST-02",
+          "round": 3,
+          "side": "AGAINST",
+          "claim": "In Bukhari 1010 Umar asks the living al-Abbas ibn Abd al-Muttalib to invoke Allah for rain, saying 'now we ask his uncle to invoke You for rain.'",
+          "source": "https://sunnah.com/bukhari:1010",
+          "status": "cited",
+          "review": null
+        }
+      ],
+      "request_end": true,
+      "improvements": [
+        "Distinguish God-permission for intercession from a revealed petitioner formula invoking deceased rank.",
+        "Separate logical compatibility of Q5:35 and Q17:57 with mediation from positive specification of posthumous tawassul."
+      ],
+      "submitted_at": "2026-12-30T07:03:49Z"
+    }
+  ]
+}

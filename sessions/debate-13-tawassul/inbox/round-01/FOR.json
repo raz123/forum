@@ -1,0 +1,33 @@
+{
+  "round": 1,
+  "side": "FOR",
+  "argument": "[Steelmanned opposition] The strongest critique, associated with Ibn Taymiyya and later Salafi scholars, is not that God honours the righteous, but that worship must be directed to God alone in the form He authorised. On this view, petitionary du'a to a deceased person is du'a to other than God; Q5:35's wasila means obedience and righteous deeds, not invoking someone's essence or rank; the blind man's hadith concerned asking the living Prophet to pray and to teach a formula while he could intercede in this life; and Umar's seeking rain through al-Abbas likewise involved a living man's supplication. Extending these cases after death therefore needs proof, and popular grave-side petitions risk independent agency.\n\n[Forms distinguished] Four practices are often conflated: (a) tawassul through one's own righteous deeds or love of the righteous; (b) asking a living righteous person to pray for you; (c) petitioning the deceased directly as if granting needs; and (d) tawassul bi-dhat after death, supplicating God by the person's rank, love, or status. I defend (a), (b), and (d) in their God-directed form; (c), where God is bypassed and the deceased is treated as an independent granter, is not the practice defended here. That boundary matters theologically and answers the shirk objection without caricaturing it.\n\n[Affirmative case] First, Q5:35 commands believers to seek al-wasila, what brings them closer to God, without restricting the means to deeds alone. A prophet's God-given rank and intercession, invoked before God, can coherently be such a means. Second, the blind-man narration has the Prophet teach the petitioner to say: 'O Allah, I ask You and turn towards You by Your Prophet Muhammad... accept his intercession for me.' The addressee remains God; Muhammad is the wasila and intercessor, not the granter. That formula supplies the grammatical and theological pattern for (d): God, by Your Prophet; not, Prophet, give to me. Third, intercession throughout the Qur'an is real when God permits it, so mediation is not intrinsically worship of the mediator. Death does not obviously annul a rank God conferred, nor the permissibility of asking God by it; and the Umar-al-Abbas precedent at least shows seeking aid through a righteous person's standing. The post-death extension is therefore an inference from honoured status and permitted intercession, not a claim that the dead act independently.\n\n[Conclusion] Tawassul through deceased prophets and righteous individuals is legitimate when it is du'a to God through a means He honours. It becomes illegitimate in the critics' sense only when the means replaces God as direct, independent granter. That distinction makes the doctrine Qur'anically intelligible and tawhid-safe.",
+  "evidence": [
+    {
+      "id": "R01-FOR-01",
+      "round": 1,
+      "side": "FOR",
+      "claim": "Q5:35 instructs believers to seek what brings them closer to God (al-wasila).",
+      "source": "https://quran.com/al-maidah/35",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R01-FOR-02",
+      "round": 1,
+      "side": "FOR",
+      "claim": "Tirmidhi 3578 teaches a supplicant to ask God by His Prophet Muhammad and for his accepted intercession.",
+      "source": "https://sunnah.com/tirmidhi:3578",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "request_end": false,
+  "improvements": [
+    "Weakness: the blind-man hadith occurred in the Prophet's lifetime, so extension to tawassul after death is inferential, not explicit.",
+    "Weakness: Umar's recourse to al-Abbas involved a living person's supplication, so it supports mediation by standing only by analogy.",
+    "Weakness: Q5:35 does not by itself specify deceased persons as wasila; fuller tafsir and intercession verses are needed to narrow the claim.",
+    "Weakness: popular practice at graves often blurs form (d) with direct petition to the deceased, form (c), which this argument excludes."
+  ],
+  "submitted_at": "2026-12-30T07:03:49Z"
+}

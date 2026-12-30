@@ -1,0 +1,31 @@
+{
+  "round": 2,
+  "side": "FOR",
+  "argument": "[Rebuttal to AGAINST r1] AGAINST distinguishes forms helpfully, but draws too strong a boundary between them. Yes, (a) tawassul by deeds and (b) asking a living righteous person to supplicate are uncontested. It does not follow that (d) supplicating God by a deceased prophet's rank is unwarranted, still less that AGAINST's reading of Q5:35 excludes it.\n\n[Concession] I concede AGAINST's valid point that (c) petitioning the deceased as an independent granter is illegitimate and not what I defend; where God is bypassed, tawhid is breached.\n\n[Rebuttal: Q5:35 and Q17:57] AGAINST reads Q5:35's wasila, preceded by taqwa, as specified by tafsir to obedience alone. But a gloss naming obedience does not exhaust a general term for what draws one near to God; obedience is why a prophet's God-given rank and intercession can be a means, not a rival category excluding it. Likewise Q17:57, that even those invoked seek a wasila to their Lord, proves neediness, yet neediness is compatible with God-permitted intercession. AGAINST needs neediness to imply non-mediation, but scriptural mediation is precisely dependent: allowed by God, effective only from God.\n\n[Rebuttal: silence and al-Abbas, (b)≠(d)] AGAINST treats Companion absence after the Prophet's death as probative and Umar's choice of living al-Abbas over the deceased Prophet as telling. That inference is weaker than presented. Choosing a present supplicant for a present need does not deny another licit means; using one route does not forbid others. Silence can show (d) was not routinised, but routinisation is the separate prudential question AGAINST raises.\n\n[Advance] The transferable principle beyond living-person precedent is in the taught formula: 'O Allah, I ask You and turn towards You by Your Prophet Muhammad... accept his intercession for me.' God is asked; the Prophet is the wasila whose intercession is sought from God. That pattern is not essentially 'ask a living man to pray now,' because the petitioner recites it himself. SeekersGuidance records Uthman ibn Hunayf teaching this supplication after the Prophet's passing. If accepted as evidence of early reception, death did not expire the formula. Death removes a living mouth, not a God-conferred rank, and (d) never required the deceased to utter words.\n\n[Limit] AGAINST is right that routinised (d) can blur into (c) for laypeople. FOR should therefore be narrow: legitimate when addressed to God, believing God alone grants, not treating the deceased as independent or necessarily responsive. Within that boundary, AGAINST has shown risk and the need for warrant, but not that Q5:35, Q17:57, al-Abbas, or silence logically excludes God-directed tawassul through deceased prophets and the righteous.",
+  "evidence": [
+    {
+      "id": "R02-FOR-01",
+      "round": 2,
+      "side": "FOR",
+      "claim": "Tirmidhi 3578 teaches the blind man to say: 'O Allah, I ask You and turn towards You by Your Prophet Muhammad... O Allah accept his intercession for me.'",
+      "source": "https://sunnah.com/tirmidhi:3578",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R02-FOR-02",
+      "round": 2,
+      "side": "FOR",
+      "claim": "SeekersGuidance states Uthman ibn Hunayf taught the blind man's supplication during Uthman's caliphate, turning through the Prophet after his passing, citing Tabarani.",
+      "source": "https://seekersguidance.org/answers/islamic-belief/is-istighatha-seeking-help-through-a-prophet-or-a-righteous-believer-shirk/",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "request_end": false,
+  "improvements": [
+    "Regulate wording in teaching tawassul so God-directed (d) is not confused with direct petition (c) to the deceased.",
+    "Separate prudential routinisation risks from the narrower theological question of permissibility."
+  ],
+  "submitted_at": "2026-12-30T07:03:49Z"
+}

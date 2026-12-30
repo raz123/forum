@@ -1,0 +1,174 @@
+{
+  "entries": [
+    {
+      "id": "R01-FOR-01",
+      "round": 1,
+      "side": "FOR",
+      "claim": "[Fact] Majority Sunni doctrine holds all Companions upright and does not investigate a Companion narrator's probity, citing verses including Q 48:18 and 9:100 and reports praising that generation.",
+      "source": "https://islam.museum/en/concept/adalat-al-sahaba/",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://islam.museum/en/concept/adalat-al-sahaba/",
+        "note": "Page: 'all the Companions are of established probity by the vindication of God and His Messenger, so the probity of the Companion who carries a hadith to the Prophet is not investigated, only that of those after him'; lists al-Fath 18 (48:18) and al-Tawba 100 (9:100) among al-Khatib's proofs and cites hadiths 'the best of my community is my generation'; majority opinion section states Companions are all upright.",
+        "reviewed_at": "2026-12-30T06:59:10Z"
+      }
+    },
+    {
+      "id": "R01-FOR-02",
+      "round": 1,
+      "side": "FOR",
+      "claim": "[Fact] Qur'an 49:6 requires verification of an evildoer's news; its tafsir discussion links the verse to al-Walid ibn ʿUqba's report and debates a Companion's possible fisq.",
+      "source": "https://quran.com/al-hujurat/6/tafsirs/en-tafsir-maarif-ul-quran",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://quran.com/al-hujurat/6/tafsirs/en-tafsir-maarif-ul-quran",
+        "note": "Verse translation: 'if an evildoer brings you any news, verify it'; background relates Walid Ibn 'Uqbah returning and reporting Banu Mustaliq refused zakat and wanted to kill him; separate section 'An Important Question... Regarding the Truthfulness of the Companions' debates whether a Companion can be called fasiq, quoting al-Alusi that Companions are not infallible.",
+        "reviewed_at": "2026-12-30T06:59:10Z"
+      }
+    },
+    {
+      "id": "R01-AGAINST-01",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "Sunni scholars grounded companion 'adala in presumption of innocence plus textual evidence, retaining it absent conclusive proof of loss, even amid civil wars.",
+      "source": "https://brill.com/view/journals/arab/60/3-4/article-p272_2.xml",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://brill.com/view/journals/arab/60/3-4/article-p272_2.xml",
+        "note": "Fetched abstract states verbatim essence: scholars established integrity 'on the presumption of innocence that is further confirmed by textual evidence' and argued Muslims 'must continue to accept that integrity given the lack of conclusive evidence that they lost it at a later time, particularly when they participated in civil wars.' Full article is paywalled ($40); verdict rests only on the fetched abstract, which contains the whole claim.",
+        "reviewed_at": "2026-12-30T06:59:10Z"
+      }
+    },
+    {
+      "id": "R01-AGAINST-02",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "Shi'i presentation holds Quranic praise of companions conditional on obedience, cites verses criticizing some companions, and rejects blanket immunity from scrutiny.",
+      "source": "https://cims.almahdi.edu/wp-content/uploads/2019/09/11-Sahaba-Shia-perspective.pdf",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://cims.almahdi.edu/wp-content/uploads/2019/09/11-Sahaba-Shia-perspective.pdf",
+        "note": "PDF p.1: presenter argues companions 'are praised in the Quran, that praise is conditional upon their obedience to the Prophet' and criticism of some companions in Quran shows 'no basis to consider them free from scrutiny,' citing 49:1-2, 3:152-155, 24:11; p.2 calls praise verses 'contextual and conditional' and concludes actions 'are not free of criticism.'",
+        "reviewed_at": "2026-12-30T06:59:10Z"
+      }
+    },
+    {
+      "id": "R02-FOR-01",
+      "round": 2,
+      "side": "FOR",
+      "claim": "Summarizing al-Khatib, Islam Museum states a Companion transmitter's probity is not investigated, unlike later narrators.",
+      "source": "https://islam.museum/en/concept/adalat-al-sahaba/",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://islam.museum/en/concept/adalat-al-sahaba/",
+        "note": "Page summarizing al-Khatib's al-Kifaya: 'the probity of the Companion who carries a hadith to the Prophet is not investigated, only that of those after him,' and except for the Companion, transmitters' state 'must be examined.'",
+        "reviewed_at": "2026-12-30T06:59:10Z"
+      }
+    },
+    {
+      "id": "R02-FOR-02",
+      "round": 2,
+      "side": "FOR",
+      "claim": "Tafsirs of Qur'an 49:6 report al-Walid ibn Uqba falsely claimed Banu al-Mustaliq refused zakat and sought to kill him; the verse commands verification.",
+      "source": "https://quranx.com/Tafsirs/49.6",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://quranx.com/Tafsirs/49.6",
+        "note": "Multiple tafsirs (Abbas, Jalalayn, Kathir, Maududi, Wahidi) report al-Walid ibn 'Uqbah sent to Banu'l-Mustaliq returned claiming they refused zakat/poor-due and wanted to kill him; verse glossed 'verify it / check whether the news are true or false' and 'investigating the news that sinners and the wicked bring.'",
+        "reviewed_at": "2026-12-30T06:59:10Z"
+      }
+    },
+    {
+      "id": "R02-AGAINST-01",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "Ibn al-Salah reports hadith scholars count every Muslim who saw the Prophet as a Companion.",
+      "source": "https://islam.museum/en/concept/adalat-al-sahaba/",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://islam.museum/en/concept/adalat-al-sahaba/",
+        "note": "Section 'In Ibn al-Salah': 'the hadith scholars' known practice counts every Muslim who saw the Prophet as a Companion, citing al-Bukhari's words in his Sahih.'",
+        "reviewed_at": "2026-12-30T06:59:10Z"
+      }
+    },
+    {
+      "id": "R02-AGAINST-02",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "Ibn al-Salah says no investigation is undertaken into any Companion's adala, this being settled by Qur'an, Sunnah and consensus of those whose view counts.",
+      "source": "https://mahajjah.com/section-three-the-consensus-of-the-ummah-regarding-the-adalah-of-the-sahabah/",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://mahajjah.com/section-three-the-consensus-of-the-ummah-regarding-the-adalah-of-the-sahabah/",
+        "note": "Page quotes Ibn al-Salah in Arabic and translation: 'no investigation will be undertaken regarding the 'Adalah of any of them... already settled, due to them being absolutely approbated in the texts of the Qur'an, the Sunnah, and the consensus of those worth consideration in the Ummah.'",
+        "reviewed_at": "2026-12-30T06:59:10Z"
+      }
+    },
+    {
+      "id": "R03-AGAINST-01",
+      "round": 3,
+      "side": "AGAINST",
+      "claim": "Al-Abyari glosses Companion 'adala as accepting narrations without investigating its grounds, except one proven to have committed a disqualifying act.",
+      "source": "https://hadithanswers.com/the-sahabah-are-all-reliable/",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://hadithanswers.com/the-sahabah-are-all-reliable/",
+        "note": "Arabic references quote al-Abyari (via al-Zarkashi/Ibn al-Ajami): their 'adala does not mean infallibility/impossibility of sin, but 'acceptance of their narrations without undertaking search for the grounds of 'adala... except one proven to have committed a disqualifying [act], and that has not been proven.'",
+        "reviewed_at": "2026-12-30T06:59:10Z"
+      }
+    },
+    {
+      "id": "R03-AGAINST-02",
+      "round": 3,
+      "side": "AGAINST",
+      "claim": "Ibn Hajar's Sunni definition counts a Companion as one who met the Prophet believing and died Muslim, whether association was long or short.",
+      "source": "https://www.edgepedia.org/companions-of-the-prophet",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://www.edgepedia.org/companions-of-the-prophet",
+        "note": "Page: classical Sunni definition codified by Ibn Hajar is people 'who met the Prophet Muhammad while believing in him and died upon Islam, whether the meeting was long or short'; classical-definition section repeats 'whether association was long or short, whether he narrated from him or not, fought with him or not.'",
+        "reviewed_at": "2026-12-30T06:59:10Z"
+      }
+    },
+    {
+      "id": "R03-FOR-01",
+      "round": 3,
+      "side": "FOR",
+      "claim": "Definitions of Companion vary: Ibn Hajar counts anyone meeting the Prophet as a believer and dying Muslim, while others required a year or more, fighting, or prolonged contact.",
+      "source": "https://islam.museum/en/concept/companionship-suhba/",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://islam.museum/en/concept/companionship-suhba/",
+        "note": "Page: Ibn Hajar's most authentic view counts whoever meets Prophet believing and dies in Islam, long or short company alike; contrasting views stated: 'only one who stayed with the Prophet for a year or more or fought with him is worthy of companionship' (from Sa'id ibn al-Musayyib) and a view requiring duration of gathering/narration or battle because companionship is attained through long meeting.",
+        "reviewed_at": "2026-12-30T06:59:10Z"
+      }
+    },
+    {
+      "id": "R03-FOR-02",
+      "round": 3,
+      "side": "FOR",
+      "claim": "Al-Khatib al-Baghdadi held Companions were declared upright and trustworthy, so there was no need to investigate their reliability, unlike those after them.",
+      "source": "https://en.wikipedia.org/wiki/Biographies_of_narrators",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://en.wikipedia.org/wiki/Biographies_of_narrators",
+        "note": "Page verbatim: 'as Al-Khatib al-Baghdadi said, that Allah and his Prophet declared the Companions to be upright and trustworthy, and, therefore, there is no need to investigate their reliability, however, one must investigate the condition of those after them.'",
+        "reviewed_at": "2026-12-30T06:59:10Z"
+      }
+    }
+  ],
+  "frozen": true,
+  "frozen_at": "2026-12-30T06:59:10Z"
+}

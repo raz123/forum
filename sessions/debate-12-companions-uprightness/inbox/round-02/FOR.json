@@ -1,0 +1,32 @@
+{
+  "round": 2,
+  "side": "FOR",
+  "argument": "FOR: AGAINST has improved the doctrine by narrowing it, but that narrowing concedes much of the motion.\n\n[Concession] AGAINST is right that Sunni 'adala need not mean infallibility or sinlessness, that costly commitment makes mass deliberate fabrication implausible, and that hypocrites who died unbelieving fall outside the technical sahabi definition. I also concede that no prolific Companion-transmitter is conclusively established, by classical jarh standards, to have lied purposely about the Prophet. Esteem for many Companions is therefore warranted.\n\n[Rebuttal] But AGAINST cannot rescue a blanket presumption by calling it merely rebuttable. Classical practice, as AGAINST's own authorities present it, exempts the Companion transmitter from investigation altogether, unlike post-Companion narrators. A presumption that cannot be investigated in the ordinary case is not functioning as a modest burden-shift; it is a categorical exemption. AGAINST says named sinners lose standing when specific jarh is proved, yet the doctrine's point is precisely that no inquiry is made that would normally prove or disprove it.\n\n[Fact] The supporting texts are repeatedly scoped: the foremost Emigrants and Helpers, those at the pledge, particular praised groups. AGAINST calls this cumulative, but accumulation of scoped commendations still does not yield probity for every person counted a Companion under competing definitions ranging from a brief sighting to sustained companionship and campaigning. Transferred to the whole class, praise becomes extrapolation.\n\n[Interpretation] AGAINST's treatment of fitna proves too much. Sincere ijtihad may excuse a believer from unbelief, but the motion concerns moral uprightness and trustworthiness, not salvation. Companions killing one another at Jamal and Siffin cannot all be presumed morally upright in the relevant conduct simply because each may have reasoned sincerely; sincerity is compatible with grave error, partisan excess, and unreliable judgment under conflict. If ijtihad automatically preserves 'adala, the presumption becomes unfalsifiable.\n\n[Fact] The Qur'anic verification episode concerning al-Walid ibn 'Uqba shows even a Companion emissary's consequential report being checked rather than accepted on status alone. That is the claimant-specific approach AGAINST's blanket rule waives.\n\n[Advance] The justified position is narrower: strong esteem for the early Muhajirun and Ansar, scrutiny proportionate to each transmitter and report, and no automatic exemption based solely on companionship. AGAINST defends that narrower practice only by relabelling the blanket doctrine rebuttable. Once exceptions for fitna participants, disputed definitions, sinful transmitters, and verified reports are admitted, the blanket presumption of moral uprightness for all Companions remains unjustified.",
+  "evidence": [
+    {
+      "id": "R02-FOR-01",
+      "round": 2,
+      "side": "FOR",
+      "claim": "Summarizing al-Khatib, Islam Museum states a Companion transmitter's probity is not investigated, unlike later narrators.",
+      "source": "https://islam.museum/en/concept/adalat-al-sahaba/",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R02-FOR-02",
+      "round": 2,
+      "side": "FOR",
+      "claim": "Tafsirs of Qur'an 49:6 report al-Walid ibn Uqba falsely claimed Banu al-Mustaliq refused zakat and sought to kill him; the verse commands verification.",
+      "source": "https://quranx.com/Tafsirs/49.6",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "request_end": false,
+  "improvements": [
+    "Distinguish a rebuttable evidentiary prior from the classical rule exempting Companion transmitters from inquiry, and defend only the former explicitly.",
+    "Specify whether fitna participation defeats, reduces, or merely qualifies the presumption, without treating sincere ijtihad as automatic proof of uprightness.",
+    "Address claimant-specific verification in the al-Walid episode of Qur'an 49:6 rather than relying only on scoped collective praise."
+  ],
+  "submitted_at": "2026-12-30T06:57:33Z"
+}

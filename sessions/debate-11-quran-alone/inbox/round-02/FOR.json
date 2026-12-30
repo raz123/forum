@@ -1,0 +1,32 @@
+{
+  "round": 2,
+  "side": "FOR",
+  "argument": "[Rebuttal — AGAINST] AGAINST argues that once inherited practice fixes contested ritual details, it is normative rather than merely historical, and that 16:44, 4:59, 59:7 and 4:80 delegate explanatory authority beyond the Quran's sentences. That inference presses too much weight on delegation to a living Messenger.\n\n[Concession] AGAINST is right on the hardest case: the Quran does not state Zuhr's four rak'ahs, daily rak'ah totals, invalidators, zakat's nisab or percentage, or detailed livestock rules. [Interpretation] A reader cannot extract one uniform traditional fiqh of ritual validity from the text alone, and I concede that contested Quranist derivations show real underdetermination.\n\n[Rebuttal — AGAINST on bayan] But 16:44 says the Prophet explains \"what has been revealed,\" and 64:12 limits his duty to clear conveyance. [Interpretation] Explaining revealed content to contemporaries is not the same as creating a second, transmissible source whose later reports can add obligations after him. AGAINST moves from \"the first community had Quran plus living explanation\" to \"later generations therefore need normative hadith collections\" — yet that step assumes embodied practice must carry legislative authority, rather than serving as historical evidence about how the first community implemented Quranic commands.\n\n[Fact] The Quran is not silent on prayer's temporal structure: 17:78 commands prayer from the sun's decline to night's darkness and the dawn prayer, and 11:114 commands prayer at both ends of the day and early night. [Interpretation] So AGAINST overstates underspecification when it implies the text merely gestures at forms; it specifies obligatory worship and its times, even if later fiqh specifies counts.\n\n[Advance] The motion asks whether obligations can be established from the Quran alone without hadith functioning as an independent normative source — not whether the Quran alone reproduces every traditional ruling with identical precision. [Interpretation] Quranists characteristically confine Muhammad's role to conveying revelation and read Sunnah as God's method in the Quran. [Interpretation] On that reading, inherited practice remains descriptive history unless a hadith is treated as binding law; the moment it is treated as binding, AGAINST's normative-transmission objection bites, but that is a choice about authority, not a proof that Quranic obligation depends on it.\n\n[Concession] Sufficiency here is therefore thinner than traditional uniformity: the Quran establishes belief, prayer, zakat, fasting and pilgrimage as duties, while precise ritual mechanics remain argued from text, language and communal memory. [Interpretation] That concession weakens sufficiency-as-codebook, but it does not defeat sufficiency-as-source-of-obligation, which is the motion as scoped.",
+  "evidence": [
+    {
+      "id": "R02-FOR-01",
+      "round": 2,
+      "side": "FOR",
+      "claim": "Quran 17:78 commands prayer from the sun's decline until night's darkness and the dawn prayer, specifying prayer times in the text.",
+      "source": "https://quran.com/al-isra/78",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R02-FOR-02",
+      "round": 2,
+      "side": "FOR",
+      "claim": "Quran 11:114 commands establishing prayer at both ends of the day and in the early part of the night.",
+      "source": "https://quran.com/hud/114",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "request_end": false,
+  "improvements": [
+    "Conceded explicitly that rak'ah counts, zakat nisab and rates are underdetermined by the Quran alone, instead of claiming a complete codebook.",
+    "Separated delegation to the living Messenger (16:44, 64:12) from posthumous hadith authority, targeting AGAINST's central inference.",
+    "Added a cited timing verse (17:78) to narrow AGAINST's underspecification claim without overstating ritual completeness."
+  ],
+  "submitted_at": "2026-12-30T06:53:33Z"
+}
