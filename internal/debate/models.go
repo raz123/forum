@@ -44,7 +44,43 @@ const ReviewRubric = `Evidence review standard:
 - Meta-descriptions ("the page describes X") support only factual content actually established on the page, not the broader proposition the claim asserts.
 - Source tiers: Wikipedia, encyclopedia articles, and fatwa-Q&A sites alone support at most "inconclusive", unless the claim is narrowly factual (e.g. exact wording or grading shown on the page).
 - Uncited claims are unreviewed and never support a side.
-- "supports" requires fetched text that establishes the specific claim, including any numbers or population figures the claim states.`
+- "supports" requires fetched text that establishes the specific claim, including any numbers or population figures the claim states.
+- Red-team duty: For any claim disputed in claim_responses, reviewer MUST-consider strongest counter-source before supports; if counter-source establishes opposite on the specific claim, outcome=contradicts and note cites it; supports note for disputed claims must state counter-source was checked or none found after search.`
+
+// ClaimResponse is one side's verdict on an opponent's previous-round
+// evidence entry (E1 claim-response matrix).
+type ClaimResponse struct {
+	EvidenceID string `json:"evidence_id"`
+	Verdict    string `json:"verdict"`
+	Grounds    string `json:"grounds"`
+}
+
+// ReviewInput is one review in a bulk review file (E4).
+type ReviewInput struct {
+	ID      string `json:"id"`
+	Outcome string `json:"outcome"`
+	Source  string `json:"source"`
+	Note    string `json:"note"`
+}
+
+// DisputedClaim is a claim_responses entry with verdict=disputed, resolved
+// against the ledger, shown in review and ballot packets (E2).
+type DisputedClaim struct {
+	EvidenceID     string        `json:"evidence_id"`
+	Entry          EvidenceEntry `json:"entry"`
+	ChallengerSide string        `json:"challenger_side"`
+	Grounds        string        `json:"grounds"`
+}
+
+// ReviewPacket is the evidence-review prompt: ledger, disputed claims and rubric.
+type ReviewPacket struct {
+	DebateID       string          `json:"debate_id"`
+	ConfigHash     string          `json:"config_hash"`
+	Motion         string          `json:"motion"`
+	Entries        []EvidenceEntry `json:"entries"`
+	DisputedClaims []DisputedClaim `json:"disputed_claims"`
+	ReviewRubric   string          `json:"review_rubric"`
+}
 
 // Weights holds the per-criterion rubric weights. All four must sum to 1.
 type Weights struct {
@@ -129,21 +165,23 @@ type EvidenceEntry struct {
 
 // Submission is what a debater posts for the current round.
 type Submission struct {
-	Argument     string          `json:"argument"`
-	Evidence     []EvidenceInput `json:"evidence"`
-	RequestEnd   bool            `json:"request_end"`
-	Improvements []string        `json:"improvements"`
+	Argument       string          `json:"argument"`
+	Evidence       []EvidenceInput `json:"evidence"`
+	ClaimResponses []ClaimResponse `json:"claim_responses,omitempty"`
+	RequestEnd     bool            `json:"request_end"`
+	Improvements   []string        `json:"improvements"`
 }
 
 // StoredSubmission is the persisted, id-assigned form of a Submission.
 type StoredSubmission struct {
-	Round        int             `json:"round"`
-	Side         string          `json:"side"`
-	Argument     string          `json:"argument"`
-	Evidence     []EvidenceEntry `json:"evidence"`
-	RequestEnd   bool            `json:"request_end"`
-	Improvements []string        `json:"improvements"`
-	SubmittedAt  string          `json:"submitted_at"`
+	Round          int             `json:"round"`
+	Side           string          `json:"side"`
+	Argument       string          `json:"argument"`
+	Evidence       []EvidenceEntry `json:"evidence"`
+	ClaimResponses []ClaimResponse `json:"claim_responses,omitempty"`
+	RequestEnd     bool            `json:"request_end"`
+	Improvements   []string        `json:"improvements"`
+	SubmittedAt    string          `json:"submitted_at"`
 }
 
 // Ledger is the append-only evidence ledger in evidence/ledger.json.
@@ -163,10 +201,11 @@ type HistoryEntry struct {
 
 // RequiredOutput declares the JSON shape the agent must reply with.
 type RequiredOutput struct {
-	Argument     string          `json:"argument"`
-	Evidence     []EvidenceInput `json:"evidence"`
-	RequestEnd   bool            `json:"request_end"`
-	Improvements []string        `json:"improvements"`
+	Argument       string          `json:"argument"`
+	Evidence       []EvidenceInput `json:"evidence"`
+	ClaimResponses []ClaimResponse `json:"claim_responses"`
+	RequestEnd     bool            `json:"request_end"`
+	Improvements   []string        `json:"improvements"`
 }
 
 // EvidenceRules describes the evidence constraints a packet recipient must meet.
@@ -189,19 +228,21 @@ func EvidenceRulesFor(cfg Config) EvidenceRules {
 // Packet is the blind prompt for one side in the current round. It never
 // contains current-round opponent material, ballots or ratifications.
 type Packet struct {
-	DebateID                 string         `json:"debate_id"`
-	ConfigHash               string         `json:"config_hash"`
-	Round                    int            `json:"round"`
-	Side                     string         `json:"side"`
-	Motion                   string         `json:"motion"`
-	Scope                    string         `json:"scope"`
-	Rubric                   string         `json:"rubric"`
-	Weights                  Weights        `json:"weights"`
-	OpponentPreviousArgument *string        `json:"opponent_previous_argument"`
-	History                  []HistoryEntry `json:"history"`
-	Instructions             string         `json:"instructions"`
-	RequiredOutput           RequiredOutput `json:"required_output"`
-	EvidenceRules            EvidenceRules  `json:"evidence_rules"`
+	DebateID                 string          `json:"debate_id"`
+	ConfigHash               string          `json:"config_hash"`
+	Round                    int             `json:"round"`
+	Side                     string          `json:"side"`
+	Motion                   string          `json:"motion"`
+	Scope                    string          `json:"scope"`
+	Rubric                   string          `json:"rubric"`
+	Weights                  Weights         `json:"weights"`
+	OpponentPreviousArgument *string         `json:"opponent_previous_argument"`
+	OpponentPreviousEvidence []EvidenceEntry `json:"opponent_previous_evidence"`
+	OpponentEvidenceIDs      []string        `json:"opponent_evidence_ids"`
+	History                  []HistoryEntry  `json:"history"`
+	Instructions             string          `json:"instructions"`
+	RequiredOutput           RequiredOutput  `json:"required_output"`
+	EvidenceRules            EvidenceRules   `json:"evidence_rules"`
 }
 
 // SideScores are the four criterion scores (0..10) for one debate side.
@@ -239,6 +280,7 @@ type BallotPacket struct {
 	Frozen         bool               `json:"frozen"`
 	RequiredOutput Ballot             `json:"required_output"`
 	ReviewRubric   string             `json:"review_rubric"`
+	DisputedClaims []DisputedClaim    `json:"disputed_claims"`
 }
 
 // VerdictScores are the final 0..100 scores per side.

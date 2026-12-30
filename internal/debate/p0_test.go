@@ -45,6 +45,7 @@ func votingP0(t *testing.T, opts debate.CreateOptions) *debate.Session {
 	mustSubmit(t, s, debate.SideFor, debate.Submission{Argument: "for arg", Evidence: []debate.EvidenceInput{{Claim: "fc", Source: "https://e/for", Status: "cited"}}})
 	mustSubmit(t, s, debate.SideAgainst, debate.Submission{Argument: "ag arg", Evidence: []debate.EvidenceInput{{Claim: "ac", Source: "https://e/ag", Status: "cited"}}})
 	advanceOK(t, s)
+	reviewAllRemaining(t, s)
 	if err := evidence.FreezeEvidence(s); err != nil {
 		t.Fatalf("freeze: %v", err)
 	}

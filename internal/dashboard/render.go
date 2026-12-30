@@ -264,10 +264,12 @@ ul.evi { margin: .4rem 0 0; padding-left: 1.1rem; font-size: .88rem; }
 <tr>
 <td>{{if .For}}<div class="arg">{{.For.Argument}}</div>
 {{if .For.Evidence}}<ul class="evi">{{range .For.Evidence}}<li>[{{.Status}}] {{.Claim}} — {{.Source}}</li>{{end}}</ul>{{end}}
+{{if .For.ClaimResponses}}<p>Claim responses:</p><ul class="evi">{{range .For.ClaimResponses}}<li>{{.EvidenceID}}: {{.Verdict}} — {{.Grounds}}</li>{{end}}</ul>{{end}}
 {{if .For.RequestEnd}}<p class="muted">Requested end of debate.</p>{{end}}
 <p class="muted">Submitted {{.For.SubmittedAt}}</p>{{else}}<span class="muted">not submitted</span>{{end}}</td>
 <td>{{if .Against}}<div class="arg">{{.Against.Argument}}</div>
 {{if .Against.Evidence}}<ul class="evi">{{range .Against.Evidence}}<li>[{{.Status}}] {{.Claim}} — {{.Source}}</li>{{end}}</ul>{{end}}
+{{if .Against.ClaimResponses}}<p>Claim responses:</p><ul class="evi">{{range .Against.ClaimResponses}}<li>{{.EvidenceID}}: {{.Verdict}} — {{.Grounds}}</li>{{end}}</ul>{{end}}
 {{if .Against.RequestEnd}}<p class="muted">Requested end of debate.</p>{{end}}
 <p class="muted">Submitted {{.Against.SubmittedAt}}</p>{{else}}<span class="muted">not submitted</span>{{end}}</td>
 </tr>

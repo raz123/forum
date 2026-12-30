@@ -77,6 +77,12 @@ func round1WithEvidence(t *testing.T) (s *debate.Session, forID, agID string) {
 func votingSession(t *testing.T) (s *debate.Session, forID, agID string) {
 	t.Helper()
 	s, forID, agID = round1WithEvidence(t)
+	if err := evidence.ReviewEvidence(s, forID, "inconclusive", "", "note"); err != nil {
+		t.Fatalf("ReviewEvidence(for): %v", err)
+	}
+	if err := evidence.ReviewEvidence(s, agID, "inconclusive", "", "note"); err != nil {
+		t.Fatalf("ReviewEvidence(ag): %v", err)
+	}
 	if err := evidence.FreezeEvidence(s); err != nil {
 		t.Fatalf("FreezeEvidence: %v", err)
 	}
@@ -637,6 +643,9 @@ func TestFreezeAndReviewFlow(t *testing.T) {
 	if err := evidence.ReviewEvidence(s, agID, "supports", "", "confirmed"); err != nil {
 		t.Fatalf("ReviewEvidence: %v", err)
 	}
+	if err := evidence.ReviewEvidence(s, forID, "inconclusive", "", "note"); err != nil {
+		t.Fatalf("ReviewEvidence(for): %v", err)
+	}
 	if err := evidence.FreezeEvidence(s); err != nil {
 		t.Fatalf("FreezeEvidence: %v", err)
 	}
@@ -676,9 +685,25 @@ func TestFreezeAndReviewFlow(t *testing.T) {
 	}
 }
 
+func reviewAllRemaining(t *testing.T, s *debate.Session) {
+	t.Helper()
+	ids := []string{}
+	for _, e := range s.Ledger.Entries {
+		if e.Review == nil {
+			ids = append(ids, e.ID)
+		}
+	}
+	for _, id := range ids {
+		if err := evidence.ReviewEvidence(s, id, "inconclusive", "", "note"); err != nil {
+			t.Fatalf("ReviewEvidence(%s): %v", id, err)
+		}
+	}
+}
+
 func TestEvidenceCap(t *testing.T) {
 	t.Run("unsupported side rejects high evidence score", func(t *testing.T) {
 		s, _, _ := round1WithEvidence(t)
+		reviewAllRemaining(t, s)
 		if err := evidence.FreezeEvidence(s); err != nil {
 			t.Fatalf("FreezeEvidence: %v", err)
 		}
@@ -698,6 +723,7 @@ func TestEvidenceCap(t *testing.T) {
 		if err := evidence.ReviewEvidence(s, agID, "supports", "", "confirmed"); err != nil {
 			t.Fatalf("ReviewEvidence: %v", err)
 		}
+		reviewAllRemaining(t, s)
 		if err := evidence.FreezeEvidence(s); err != nil {
 			t.Fatalf("FreezeEvidence: %v", err)
 		}
@@ -715,6 +741,7 @@ func TestEvidenceCap(t *testing.T) {
 		if err := evidence.ReviewEvidence(s, agID, "contradicts", "", "refuted"); err != nil {
 			t.Fatalf("ReviewEvidence: %v", err)
 		}
+		reviewAllRemaining(t, s)
 		if err := evidence.FreezeEvidence(s); err != nil {
 			t.Fatalf("FreezeEvidence: %v", err)
 		}

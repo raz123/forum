@@ -339,7 +339,13 @@ The verdict is recomputable from the stored ballots at any time —
   outcomes (`supports`, `contradicts`, `inconclusive`, `unreviewed`) may only
   be recorded in the `evidence_review` phase.
 - `evidence-freeze` seals the ledger (frozen + frozen_at) and opens voting.
-  After freezing, no review or ledger change is accepted.
+  After freezing, no review or ledger change is accepted. Freezing is
+  **refused while any entry is unreviewed** (error lists the ids) — a
+  half-reviewed ledger can never be sealed.
+- **Applying reviews in bulk:** `evidence-review --from-file reviews.json`
+  accepts a top-level array or `{"reviews": [...]}` of
+  `{id, outcome, source, note}` objects and applies them in order, printing
+  the applied count (partial application is reported, never silent).
 - **Ballot cap:** a side with no `supports` review may not receive an
   evidence score above 5 in any ballot — such a ballot is rejected with an
   error naming the side. `contradicts` does not count as support.
@@ -355,6 +361,19 @@ The verdict is recomputable from the stored ballots at any time —
   uncited (`inference`/`hypothetical`) claims are `unreviewed`, never
   `supports`. The rubric text travels in every ballot packet
   (`review_rubric`).
+- **Claim responses (validity challenges):** from round 2, packets list the
+  opponent's previous-round evidence (`opponent_previous_evidence` + ids).
+  Submissions carry `claim_responses: [{evidence_id, verdict:
+  accepted|disputed, grounds}]`. In evidence-floor sessions coverage is
+  enforced: every opponent evidence id from the previous round must be
+  answered exactly once (unknown/missing ids are rejected). Disputed claims
+  surface in `review-packet` output and in ballot packets
+  (`disputed_claims`).
+- **Reviewer red-team duty:** for disputed claims the reviewer must check
+  the strongest counter-source before recording `supports`; if that
+  establishes the opposite on the specific claim, the outcome is
+  `contradicts`. Use `review-packet <dir>` during `evidence_review` to get
+  the ledger, disputed claims, and rubric in one JSON document.
 
 ## Quality gates
 
@@ -388,7 +407,7 @@ debating ──► evidence_review ──► voting ──► ratification ─�
 | Phase | Allowed operations | Leaves when |
 |---|---|---|
 | `debating` | `packet`, `submit`, `advance` | round budget exhausted, or both sides request end from round 2 on |
-| `evidence_review` | `evidence-review`, `evidence-freeze` | ledger frozen |
+| `evidence_review` | `evidence-review`, `review-packet`, `evidence-freeze` | ledger frozen (all entries reviewed) |
 | `voting` | `ballot-packet`, `submit-ballot` | both ballots submitted (verdict computed) |
 | `ratification` | `submit-ratification` | both ratifications submitted |
 | `completed` | read-only (`status`, `export`, `verify`, dashboard) | terminal |

@@ -232,19 +232,22 @@ func BuildPacket(s *Session, side string) (Packet, error) {
 	}
 	round := s.State.CurrentRound
 	p := Packet{
-		DebateID:       s.State.DebateID,
-		ConfigHash:     s.Config.ConfigHash,
-		Round:          round,
-		Side:           side,
-		Motion:         s.Config.Motion,
-		Scope:          s.Config.Scope,
-		Rubric:         s.Config.Rubric,
-		Weights:        s.Config.Weights,
-		History:        []HistoryEntry{},
-		Instructions:   s.Config.Instructions,
-		RequiredOutput: RequiredOutput{},
-		EvidenceRules:  EvidenceRulesFor(s.Config),
+		DebateID:                 s.State.DebateID,
+		ConfigHash:               s.Config.ConfigHash,
+		Round:                    round,
+		Side:                     side,
+		Motion:                   s.Config.Motion,
+		Scope:                    s.Config.Scope,
+		Rubric:                   s.Config.Rubric,
+		Weights:                  s.Config.Weights,
+		History:                  []HistoryEntry{},
+		Instructions:             s.Config.Instructions,
+		RequiredOutput:           RequiredOutput{},
+		EvidenceRules:            EvidenceRulesFor(s.Config),
+		OpponentPreviousEvidence: []EvidenceEntry{},
+		OpponentEvidenceIDs:      []string{},
 	}
+	p.RequiredOutput.ClaimResponses = []ClaimResponse{}
 	for r := 1; r < round; r++ {
 		for _, sd := range []string{SideFor, SideAgainst} {
 			sub, ok, err := LoadSubmission(s, r, sd)
@@ -268,9 +271,106 @@ func BuildPacket(s *Session, side string) (Packet, error) {
 		if ok {
 			arg := sub.Argument
 			p.OpponentPreviousArgument = &arg
+			p.OpponentPreviousEvidence = append([]EvidenceEntry{}, sub.Evidence...)
+			for _, e := range sub.Evidence {
+				p.OpponentEvidenceIDs = append(p.OpponentEvidenceIDs, e.ID)
+				p.RequiredOutput.ClaimResponses = append(p.RequiredOutput.ClaimResponses, ClaimResponse{EvidenceID: e.ID, Verdict: "accepted", Grounds: "..."})
+			}
+
 		}
 	}
 	return p, nil
+}
+func opponentSide(side string) string {
+	if side == SideAgainst {
+		return SideFor
+	}
+	return SideAgainst
+}
+
+func checkClaimCoverage(s *Session, side string, round int, sub Submission) error {
+	if !s.Config.EvidenceFloor || round < 2 {
+		return nil
+	}
+	opp, ok, err := LoadSubmission(s, round-1, opponentSide(side))
+	if err != nil {
+		return err
+	}
+	if !ok || len(opp.Evidence) == 0 {
+		return nil
+	}
+	required := map[string]bool{}
+	var requiredIDs []string
+	for _, e := range opp.Evidence {
+		required[e.ID] = true
+		requiredIDs = append(requiredIDs, e.ID)
+	}
+	seen := map[string]bool{}
+	for _, cr := range sub.ClaimResponses {
+		if !required[cr.EvidenceID] {
+			return fmt.Errorf("claim_responses: unknown evidence_id %q (not opponent previous-round evidence)", cr.EvidenceID)
+		}
+		seen[cr.EvidenceID] = true
+	}
+	var missing []string
+	for _, id := range requiredIDs {
+		if !seen[id] {
+			missing = append(missing, id)
+		}
+	}
+	if len(missing) > 0 {
+		return fmt.Errorf("claim_responses: missing coverage for opponent evidence: %s", strings.Join(missing, ", "))
+	}
+	return nil
+}
+
+func disputedClaims(s *Session) ([]DisputedClaim, error) {
+	subs, err := AllSubmissions(s)
+	if err != nil {
+		return nil, err
+	}
+	byID := map[string]EvidenceEntry{}
+	for _, e := range s.Ledger.Entries {
+		byID[e.ID] = e
+	}
+	out := []DisputedClaim{}
+	for _, sub := range subs {
+		for _, cr := range sub.ClaimResponses {
+			if cr.Verdict != "disputed" {
+				continue
+			}
+			entry, ok := byID[cr.EvidenceID]
+			if !ok {
+				continue
+			}
+			out = append(out, DisputedClaim{EvidenceID: cr.EvidenceID, Entry: entry, ChallengerSide: sub.Side, Grounds: cr.Grounds})
+		}
+	}
+	return out, nil
+}
+
+// BuildReviewPacket builds the evidence-review prompt: ledger, disputed
+// claims and the review rubric. Only the evidence_review phase may build it.
+func BuildReviewPacket(s *Session) (ReviewPacket, error) {
+	if s.State.Phase != PhaseEvidenceReview {
+		return ReviewPacket{}, fmt.Errorf("review packet requires phase %s, current phase is %s", PhaseEvidenceReview, s.State.Phase)
+	}
+	dc, err := disputedClaims(s)
+	if err != nil {
+		return ReviewPacket{}, err
+	}
+	entries := append([]EvidenceEntry{}, s.Ledger.Entries...)
+	if entries == nil {
+		entries = []EvidenceEntry{}
+	}
+	return ReviewPacket{
+		DebateID:       s.State.DebateID,
+		ConfigHash:     s.Config.ConfigHash,
+		Motion:         s.Config.Motion,
+		Entries:        entries,
+		DisputedClaims: dc,
+		ReviewRubric:   ReviewRubric,
+	}, nil
 }
 
 func checkEvidenceFloor(s *Session, side string, round int, sub Submission) error {
@@ -332,6 +432,9 @@ func SubmitSubmission(s *Session, side string, sub Submission) (StoredSubmission
 			if err := checkEvidenceFloor(s, side, round, sub); err != nil {
 				return err
 			}
+			if err := checkClaimCoverage(s, side, round, sub); err != nil {
+				return err
+			}
 		}
 		path := submissionPath(s.Dir, round, side)
 		if err := os.MkdirAll(filepath.Dir(path), 0o755); err != nil {
@@ -347,13 +450,14 @@ func SubmitSubmission(s *Session, side string, sub Submission) (StoredSubmission
 		f.Close()
 
 		stored = StoredSubmission{
-			Round:        round,
-			Side:         side,
-			Argument:     sub.Argument,
-			Evidence:     []EvidenceEntry{},
-			RequestEnd:   sub.RequestEnd,
-			Improvements: sub.Improvements,
-			SubmittedAt:  storage.NowUTC(),
+			Round:          round,
+			Side:           side,
+			Argument:       sub.Argument,
+			Evidence:       []EvidenceEntry{},
+			ClaimResponses: sub.ClaimResponses,
+			RequestEnd:     sub.RequestEnd,
+			Improvements:   sub.Improvements,
+			SubmittedAt:    storage.NowUTC(),
 		}
 		if stored.Improvements == nil {
 			stored.Improvements = []string{}
@@ -443,6 +547,10 @@ func BuildBallotPacket(s *Session, side string) (BallotPacket, error) {
 	if err != nil {
 		return BallotPacket{}, err
 	}
+	dc, err := disputedClaims(s)
+	if err != nil {
+		return BallotPacket{}, err
+	}
 	ro := Ballot{}
 	if s.Config.RequireJustifications {
 		ro.Justifications = map[string]map[string]string{}
@@ -464,6 +572,7 @@ func BuildBallotPacket(s *Session, side string) (BallotPacket, error) {
 		Frozen:         s.Ledger.Frozen,
 		RequiredOutput: ro,
 		ReviewRubric:   ReviewRubric,
+		DisputedClaims: dc,
 	}, nil
 }
 
@@ -775,6 +884,12 @@ func ExportMarkdown(s *Session) (string, error) {
 		b.WriteString(sub.Argument + "\n")
 		if sub.RequestEnd {
 			b.WriteString("\n_Requested end of debate._\n")
+		}
+		if len(sub.ClaimResponses) > 0 {
+			b.WriteString("\nClaim responses:\n")
+			for _, cr := range sub.ClaimResponses {
+				fmt.Fprintf(&b, "- %s: %s — %s\n", mdCell(cr.EvidenceID), cr.Verdict, mdCell(cr.Grounds))
+			}
 		}
 		if len(sub.Improvements) > 0 {
 			fmt.Fprintf(&b, "\nImprovements: %s\n", mdCell(strings.Join(sub.Improvements, "; ")))

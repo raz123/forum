@@ -49,6 +49,22 @@ func ValidateSubmission(sub Submission) ValidationErrors {
 			})
 		}
 	}
+	seenCR := map[string]bool{}
+	for i, cr := range sub.ClaimResponses {
+		path := fmt.Sprintf("claim_responses[%d]", i)
+		if strings.TrimSpace(cr.EvidenceID) == "" {
+			errs = append(errs, ValidationError{Path: path + ".evidence_id", Msg: "must be non-empty"})
+		} else if seenCR[cr.EvidenceID] {
+			errs = append(errs, ValidationError{Path: path + ".evidence_id", Msg: fmt.Sprintf("duplicate evidence_id %q", cr.EvidenceID)})
+		}
+		seenCR[cr.EvidenceID] = true
+		if cr.Verdict != "accepted" && cr.Verdict != "disputed" {
+			errs = append(errs, ValidationError{Path: path + ".verdict", Msg: fmt.Sprintf("invalid verdict %q (want accepted|disputed)", cr.Verdict)})
+		}
+		if strings.TrimSpace(cr.Grounds) == "" {
+			errs = append(errs, ValidationError{Path: path + ".grounds", Msg: "must be non-empty"})
+		}
+	}
 	return errs
 }
 

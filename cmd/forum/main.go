@@ -5,6 +5,7 @@
 package main
 
 import (
+	"bytes"
 	"context"
 	"encoding/json"
 	"errors"
@@ -32,6 +33,8 @@ Usage:
   forum submit --side FOR|AGAINST --file <submission.json> [--model NAME] <dir>
   forum advance <dir>
   forum evidence-review --id <ID> --outcome supports|contradicts|inconclusive|unreviewed [--source S] [--note N] <dir>
+  forum evidence-review --from-file <reviews.json> <dir>
+  forum review-packet <dir>
   forum evidence-freeze <dir>
   forum ballot-packet --side FOR|AGAINST|NEUTRAL <dir>
   forum submit-ballot --side FOR|AGAINST|NEUTRAL --file <ballot.json> [--model NAME] <dir>
@@ -116,6 +119,46 @@ func decodeFile(path string, v any) error {
 		return fmt.Errorf("decode %s: unexpected trailing data", path)
 	}
 	return nil
+}
+
+// decodeReviews reads a reviews file: top-level array or {"reviews":[...]}.
+func decodeReviews(path string) ([]debate.ReviewInput, error) {
+	data, err := os.ReadFile(path)
+	if err != nil {
+		return nil, err
+	}
+	trimmed := bytes.TrimSpace(data)
+	if len(trimmed) == 0 {
+		return nil, fmt.Errorf("decode %s: empty file", path)
+	}
+	decodeStrict := func(v any) error {
+		dec := json.NewDecoder(bytes.NewReader(data))
+		dec.DisallowUnknownFields()
+		if err := dec.Decode(v); err != nil {
+			return fmt.Errorf("decode %s: %w", path, err)
+		}
+		if err := dec.Decode(&struct{}{}); !errors.Is(err, io.EOF) {
+			return fmt.Errorf("decode %s: unexpected trailing data", path)
+		}
+		return nil
+	}
+	if trimmed[0] == '[' {
+		var reviews []debate.ReviewInput
+		if err := decodeStrict(&reviews); err != nil {
+			return nil, err
+		}
+		return reviews, nil
+	}
+	var env struct {
+		Reviews []debate.ReviewInput `json:"reviews"`
+	}
+	if err := decodeStrict(&env); err != nil {
+		return nil, err
+	}
+	if env.Reviews == nil {
+		return nil, fmt.Errorf("decode %s: expected array of reviews or {\"reviews\":[...]}", path)
+	}
+	return env.Reviews, nil
 }
 
 func printJSON(v any) {
@@ -303,18 +346,47 @@ func main() {
 		outcome := fs.String("outcome", "", "supports|contradicts|inconclusive|unreviewed")
 		source := fs.String("source", "", "review source (defaults to the entry's source)")
 		note := fs.String("note", "", "review note")
+		fromFile := fs.String("from-file", "", "path to reviews JSON (array or {\"reviews\":[...]})")
 		rest := parse(fs, args)
-		if *id == "" || *outcome == "" {
-			usageErr("evidence-review requires --id and --outcome")
+		if *fromFile != "" && (*id != "" || *outcome != "") {
+			usageErr("evidence-review --from-file cannot be combined with --id/--outcome")
+		}
+		if *fromFile == "" && (*id == "" || *outcome == "") {
+			usageErr("evidence-review requires --id and --outcome, or --from-file")
 		}
 		s, err := debate.LoadSession(oneDir(rest, "evidence-review"))
 		if err != nil {
 			die(err)
 		}
+		if *fromFile != "" {
+			reviews, err := decodeReviews(*fromFile)
+			if err != nil {
+				die(err)
+			}
+			applied, err := evidence.ApplyReviews(s, reviews)
+			fmt.Printf("applied %d reviews\n", applied)
+			if err != nil {
+				die(err)
+			}
+			break
+		}
 		if err := evidence.ReviewEvidence(s, *id, *outcome, *source, *note); err != nil {
 			die(err)
 		}
 		fmt.Printf("reviewed %s -> %s\n", *id, *outcome)
+
+	case "review-packet":
+		fs := flag.NewFlagSet("review-packet", flag.ContinueOnError)
+		rest := parse(fs, args)
+		s, err := debate.LoadSession(oneDir(rest, "review-packet"))
+		if err != nil {
+			die(err)
+		}
+		p, err := debate.BuildReviewPacket(s)
+		if err != nil {
+			die(err)
+		}
+		printJSON(p)
 
 	case "evidence-freeze":
 		fs := flag.NewFlagSet("evidence-freeze", flag.ContinueOnError)
