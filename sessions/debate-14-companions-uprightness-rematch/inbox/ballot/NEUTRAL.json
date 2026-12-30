@@ -1,0 +1,33 @@
+{
+  "scores": {
+    "FOR": {
+      "evidence": 6.4,
+      "logic": 8.6,
+      "rebuttal": 8.4,
+      "intellectual_honesty": 8.5
+    },
+    "AGAINST": {
+      "evidence": 7.2,
+      "logic": 7,
+      "rebuttal": 7.3,
+      "intellectual_honesty": 8.7
+    }
+  },
+  "vote": "FOR",
+  "rationale": "Weighted totals: FOR 6.4*.4+8.6*.3+8.4*.2+8.5*.1=7.67; AGAINST 7.2*.4+7.0*.3+7.3*.2+8.7*.1=7.31. Not decided mechanically by the 10-vs-5 supports tally, which gives AGAINST the evidence edge but whose supports are mostly narrow doctrine/text/definition reports. The central clash resolves for FOR: AGAINST's defensible doctrine is a rebuttable, transmitter-focused presumption for a pre-filtered recognised class, excusing fitna conduct as ijtihad and scoping consensus — by its own R3 concessions narrower than blanket moral vindication of ALL Companions. Saving the doctrine by shrinking its scope concedes FOR's attack on the motion as written; case-by-case jarh/rijal for the filtered subset is the warranted position AGAINST ends up defending. FOR therefore wins narrowly on logic and rebuttal despite weaker raw evidence counts.",
+  "justifications": {
+    "AGAINST": {
+      "evidence": "Best raw ledger (10 supports vs 2 inconclusive: R01-AGAINST-01/02/04/05, R02-AGAINST-01 to 04, R03-AGAINST-02/03; R01-AGAINST-03 and R03-AGAINST-01 inconclusive; disputed R01-AGAINST-01/05 upheld after red-team), but most supports establish narrow claims — a doctrine-report, a verse's wording, a definition, or an ijtihad explanation — not the broader proposition that all Companions are morally upright. Hence credit above FOR on evidence quality/count, discounted for probative scope.",
+      "intellectual_honesty": "Highest candour: repeatedly concedes Shi'i/some Sunni rejection, 11th-century crystallisation, jarh/rijal individuation, Q49:6, Camel/Siffin fighting, Q9:101 hypocrites, non-unanimity across Islam, no sinlessness, and in R3 that the surviving position is narrower than blanket moral vindication — openly making the narrowing, even though that narrowing concedes the motion's target.",
+      "logic": "The rebuttable-presumption-as-burden-default concept is internally coherent and historically recognisable for transmitter-adala, and cumulative texts/sacrifice/carrier role support a defeasible trust. Central flaw: it rescues the doctrine only by narrowing it — from moral uprightness of all Companions to transmission-probity of a defined, filtered subset, with fitna cases excused as interpretation. FOR's filtering/conditioning argument shows that rescued claim is not the motion's blanket proposition, so AGAINST largely talks past 'all' and 'moral'.",
+      "rebuttal": "claim_responses handle FOR evidence conscientiously (accept R01-FOR-01/02/04/05/06 and R02-FOR-01/02, dispute R01-FOR-03 and R02-FOR-03 with counter-sources) and R3 answers Q9:101 (outside recognised definition), fitna (error vs deliberate lying), and consensus (scoped to Sunni scholars whose word counts). Those answers succeed for transmission-reliability but, on the central clash, confirm FOR's scope point: each defence relies on excluding cases, reclassifying conduct, or scoping consensus rather than sustaining a blanket presumption for all."
+    },
+    "FOR": {
+      "evidence": "Ledger is weaker on raw count (5 supports vs 6 inconclusive: R01-FOR-02 Osman, R01-FOR-03/R02-FOR-01 CIMS and Q9:101, R01-FOR-04 Q49:6, R03-FOR-01 Ibn Hazm definition support; R01-FOR-01/05/06, R03-FOR-02 and R02-FOR-03 inconclusive), but its probative supports go to scope: conditioned praise texts and a definition excluding known hypocrites, plus CIMS narration-vs-moral-standing distinction. Inconclusive Wikishia-tier breadth claims cap this score despite relevance.",
+      "intellectual_honesty": "Concedes majority Sunni adala, Q9:100/Q48:18, devotion of many Companions, AGAINST never claimed formal sinlessness, and in R3 that ijtihad-error is not transmission-lying; disputes scope/inference rather than denying texts, and credits AGAINST's rebuttable-presumption defence as its strongest version.",
+      "logic": "Wins the central scope clash on the motion as written ('moral uprightness of ALL Companions'): AGAINST's saved doctrine is rebuttable, transmitter-specific, and applies only to a pre-filtered recognised class (met Prophet believing, died Muslim, excludes hypocrites/apostates/merely glimpsing), with conditioned proof-texts (Q9:100 followed-in-goodness, Q48:29 believe-and-do-good, Q3:110 enjoining-good). That is case-by-case assessment of a subset, not blanket moral uprightness of all. Excused ijtihad at Camel/Siffin also does not entail morally upright action. Deduction only for sometimes treating Q9:101/fitna as direct defeaters before engaging the definition until R3.",
+      "rebuttal": "claim_responses accept R01-AGAINST-02/03/04 on text then dispute inference, dispute R01-AGAINST-01/05 as justification not doctrine-report (reviewer upheld factual supports, which FOR concedes), and R3 accepts R02-AGAINST-01 to 04 by name while showing each inference fails: al-Khatib rule is for a screened transmitter class, Q3:110 is conditional, Muslim 2540 forbids reviling rather than certifying character, Q49:10 presupposes wrongdoing to reconcile. This directly exposes AGAINST's narrowing as a concession on scope."
+    }
+  },
+  "submitted_at": "2026-12-30T07:40:18Z"
+}

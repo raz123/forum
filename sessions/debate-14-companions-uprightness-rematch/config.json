@@ -1,0 +1,18 @@
+{
+  "motion": "The presumption of moral uprightness of all the Prophet's companions is unjustified.",
+  "rounds": 3,
+  "rubric": "balanced",
+  "weights": {
+    "evidence": 0.4,
+    "logic": 0.3,
+    "rebuttal": 0.2,
+    "intellectual_honesty": 0.1
+  },
+  "scope": "Presumption of moral uprightness ('adala): treating every companion of the Prophet as upright/trustworthy by default, e.g. in hadith narrator assessment and religious authority. Unjustified: that blanket presumption lacks sufficient warrant. Represent accurately: majority Sunni doctrine of companion 'adala and its Quranic/hadith bases; Shi'i rijal distinctions among companions; historical-critical and intra-Sunni qualifications (fitna-era conduct, narrator-specific jarh). Distinguish moral uprightness in general from reliability as hadith transmitters, and theological esteem from blanket presumption. Rematch of debate-12 (tied 82-82) under claim-response + red-team review rules; fresh agents.",
+  "instructions": "300-450 words/round. Round2+: rebut opponent by name, concede valid points. CLAIM RESPONSES REQUIRED round2+: answer EVERY opponent previous-round evidence id exactly once in claim_responses [{evidence_id, verdict accepted|disputed, grounds}] (see packet opponent_previous_evidence). EVIDENCE FLOOR: at least 1 cited opened URL per submission; claims ONE proposition max 280 chars; same source max 2 uses/side. Entry keys claim,source,status enum cited|hypothetical|inference|unsupported. improvements=array. request_end=true only round3.",
+  "evidence_floor": true,
+  "neutral_evaluator": true,
+  "require_justifications": true,
+  "created_at": "2026-12-30T07:34:48Z",
+  "config_hash": "6ee99d3c89876e46e1cc42d2d551353eef6e40ccfe462c2960e26b586ce028b4"
+}

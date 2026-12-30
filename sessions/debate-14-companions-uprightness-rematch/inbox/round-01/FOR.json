@@ -1,0 +1,67 @@
+{
+  "round": 1,
+  "side": "FOR",
+  "argument": "FOR: The motion is not that every Companion was corrupt, nor that most were. A presumption is a default entitlement granted before examining the individual. That blanket default for all Companions is unjustified.\n\nI concede the strongest opposing ground first. Majority Sunni doctrine does teach 'adala of the Companions, citing verses of divine pleasure such as Q9:100 and Q48:18 and reports such as 'do not curse my companions.' Many Companions were manifestly devoted, courageous, and central transmitters of revelation, and theological esteem for that generation is intelligible. My claim attacks only the extension from esteem, and from trustworthiness in narration for many, to moral uprightness for every person who met the Prophet and died Muslim.\n\nThree problems defeat that extension. First, its scriptural scope is contested on its own terms. Q48:18 concerns those at al-Hudaybiyya who remained steadfast, and Q9:100 describes a qualified early vanguard; neither plainly certifies every late, peripheral, or subsequently apostate companion. Q9:101 speaks of hypocrites around Medina, and Q49:6 commands verification when an evildoer brings news. Even if those verses do not name every disputed individual, they break the inference from companionship alone to guaranteed probity, which is why Shi'i and some Sunni critics restrict them.\n\nSecond, history supplies defeaters, not merely doubts. Amr Osman's study finds the doctrine crystallized in the fifth/eleventh century through an epistemological presumption of innocence, maintained even for civil-war participants absent conclusive proof of loss. A presumption that must look away from the fitna is not historical warrant. At the Camel in 656, Ali's partisans fought Aisha, Talha, and Zubayr's coalition, with Talha killed; whichever side erred, sincere Muslim Companions killed one another. Sunni narrative theory may excuse them as exercising ijtihad, but excused error is incompatible with guaranteed moral uprightness, and equally incompatible with blanket transmitter immunity when political conflict creates motives to shape reports.\n\nThird, the traditions themselves do not practice the blanket rule consistently. Shi'i rijal evaluates narrators individually and recognizes narrower classes such as the companions of consensus, rather than companionship simpliciter. Sunni jarh likewise scrutinized individuals, and the CIMS discussion notes that Sunni 'adala primarily concerned integrity in narrating hadith, not necessarily moral standing, while some modern Sunni scholars denied immunity from scrutiny. Once a school distinguishes narration-trust from general moral uprightness, and specific vetted Companions from every sahabi, it has abandoned the blanket presumption.\n\nThe warranted default is therefore individuated and rebuttable: honor proven devotion, trust individually corroborated transmitters, but require argument for general uprightness. A universal presumption covering hypocrites, apostates, fitna combatants, and the merely proximate lacks the universal evidence its universality demands.",
+  "evidence": [
+    {
+      "id": "R01-FOR-01",
+      "round": 1,
+      "side": "FOR",
+      "claim": "Majority Sunni doctrine holds all Companions righteous, while Shi'i scholars and some Sunnis reject it and treat Companions like other Muslims.",
+      "source": "https://en.wikishia.net/view/Justice_of_Sahaba",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R01-FOR-02",
+      "round": 1,
+      "side": "FOR",
+      "claim": "The Sunni 'adala doctrine crystallized in the 5th/11th century on an epistemological presumption of innocence, maintained absent conclusive proof of loss even in civil wars.",
+      "source": "https://brill.com/view/journals/arab/60/3-4/article-p272_2.xml",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R01-FOR-03",
+      "round": 1,
+      "side": "FOR",
+      "claim": "In the CIMS account, Sunni 'adala concerns integrity in narrating hadith, not necessarily moral standing, and some Sunni scholars denied Companions immunity from scrutiny.",
+      "source": "https://cims.almahdi.edu/wp-content/uploads/2021/03/10-Sahaba-Sunni-view-edited.pdf",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R01-FOR-04",
+      "round": 1,
+      "side": "FOR",
+      "claim": "Quran 49:6 instructs believers to verify news brought by an evildoer rather than accepting every report by default.",
+      "source": "https://quran.com/al-hujurat/6",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R01-FOR-05",
+      "round": 1,
+      "side": "FOR",
+      "claim": "At the Battle of the Camel in 656, Ali's partisans fought forces led by Aisha, Talha, and Zubayr, both Talha and Zubayr being prominent Companions.",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_the_Camel",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R01-FOR-06",
+      "round": 1,
+      "side": "FOR",
+      "claim": "Shi'i rijal recognizes specific general reliabilities including the companions of consensus, distinct from Sunni-specific accreditations of Companions at large.",
+      "source": "https://pht.journals.miu.ac.ir/article_8886.html?lang=en",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "request_end": false,
+  "improvements": [
+    "Next round I will answer every opponent evidence item by id, accepting valid citations and disputing only claims whose grounds I can counter-source.",
+    "I will separate individually attested massacres and apostasy reports from contested fitna narratives and seek stronger primary rijal citations if asked for specific names."
+  ],
+  "submitted_at": "2026-12-30T07:35:26Z"
+}

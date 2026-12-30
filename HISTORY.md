@@ -120,11 +120,27 @@ discarded and submissions replayed identically into a fresh session with
 reviews verified before freezing — round agents were not rerun.) Record:
 `sessions/debate-13-tawassul/`.
 
+## Debate 14 — Companions' uprightness presumption, rematch
+
+Go engine, manual mode, three rounds, balanced rubric, P0 gates + E1–E4
+(claim-response matrix, red-team reviewer, freeze guard, bulk review
+apply), neutral evaluator (median-of-three). Rematch of debate 12 (tied
+82–82), fresh agents. Motion: "The presumption of moral uprightness of all
+the Prophet's companions is unjustified." Claim responses enforced round
+2+: FOR disputed 2 of AGAINST's round-1 claims, AGAINST disputed 1 of
+FOR's; round 3 mostly accepted-with-scope-limits. Evidence: 15 'supports',
+8 'inconclusive', 0 'contradicts' of 23 (4 disputed claims red-teamed: 3
+supports, 1 inconclusive). Ballots: FOR evaluator FOR 79–78, AGAINST
+evaluator AGAINST 81.8–78.8, neutral FOR 76.7–73.1 (AGAINST's narrowed
+rebuttable transmitter-presumption for a filtered class scored as
+conceding FOR's scope attack on blanket uprightness). **Result: FOR won
+78.80–78.00, mutual ratification.** Record:
+`sessions/debate-14-companions-uprightness-rematch/`.
 ## Note on the scores
 
 Debates 02–04 scores are reproduced exactly as reported by the prior
 Python system. They were produced under that system's rubric and review
 process; because no transcripts were preserved in this repository, the
 per-criterion breakdowns behind these totals are not available here.
-Debates 05–13 were run with the Go engine in this repository; their
+Debates 05–14 were run with the Go engine in this repository; their
 full records, including per-criterion ballots, are in `sessions/`.

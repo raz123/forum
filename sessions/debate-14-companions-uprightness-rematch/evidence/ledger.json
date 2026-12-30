@@ -1,0 +1,328 @@
+{
+  "entries": [
+    {
+      "id": "R01-FOR-01",
+      "round": 1,
+      "side": "FOR",
+      "claim": "Majority Sunni doctrine holds all Companions righteous, while Shi'i scholars and some Sunnis reject it and treat Companions like other Muslims.",
+      "source": "https://en.wikishia.net/view/Justice_of_Sahaba",
+      "status": "cited",
+      "review": {
+        "outcome": "inconclusive",
+        "source": "https://en.wikishia.net/view/Justice_of_Sahaba",
+        "note": "Page lead states the majority-Sunni theory, Shi'i and some Sunni rejection, and treating Companions like other Muslims, matching the claim's wording. Wikishia is an encyclopedia article alone, which under the rubric supports at most inconclusive for this broader doctrinal proposition (not a narrow exact-wording/grading claim).",
+        "reviewed_at": "2026-12-30T07:39:42Z"
+      }
+    },
+    {
+      "id": "R01-FOR-02",
+      "round": 1,
+      "side": "FOR",
+      "claim": "The Sunni 'adala doctrine crystallized in the 5th/11th century on an epistemological presumption of innocence, maintained absent conclusive proof of loss even in civil wars.",
+      "source": "https://brill.com/view/journals/arab/60/3-4/article-p272_2.xml",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://brill.com/view/journals/arab/60/3-4/article-p272_2.xml",
+        "note": "Brill abstract/text establishes every part: 'adalat al-sahaba crystallized in the 5th/11th century, on an epistemological rather than historical/textual basis, establishing integrity on presumption of innocence not further confirmed by textual evidence, and that good Muslims must accept integrity given lack of conclusive evidence they later lost it, particularly when they participated in civil wars.",
+        "reviewed_at": "2026-12-30T07:39:42Z"
+      }
+    },
+    {
+      "id": "R01-FOR-03",
+      "round": 1,
+      "side": "FOR",
+      "claim": "In the CIMS account, Sunni 'adala concerns integrity in narrating hadith, not necessarily moral standing, and some Sunni scholars denied Companions immunity from scrutiny.",
+      "source": "https://cims.almahdi.edu/wp-content/uploads/2021/03/10-Sahaba-Sunni-view-edited.pdf",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://cims.almahdi.edu/wp-content/uploads/2021/03/10-Sahaba-Sunni-view-edited.pdf",
+        "note": "DISPUTED red-team: strongest counter-source checked, https://islam.museum/en/concept/adalat-al-sahaba/ (al-Khatib/al-Abyari grounding probity in divine vindication and record). It establishes a different grounding in that tradition but does not contradict the claim as written, which is CIMS-specific: the CIMS text says trustworthiness ('adalat) here concerns integrity in narrating hadith from the Prophet and not necessarily integrity in moral standing, and says scholars such as Maududi and Syed Qutb did not consider a Companion free of scrutiny even in narrating. Counter result: no contradiction of the CIMS-account claim.",
+        "reviewed_at": "2026-12-30T07:39:42Z"
+      }
+    },
+    {
+      "id": "R01-FOR-04",
+      "round": 1,
+      "side": "FOR",
+      "claim": "Quran 49:6 instructs believers to verify news brought by an evildoer rather than accepting every report by default.",
+      "source": "https://quran.com/al-hujurat/6",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://quran.com/al-hujurat/6",
+        "note": "Qur'an 49:6 fetched text: 'if an evildoer brings you any news, verify it so you do not harm people unknowingly', establishing verification rather than default acceptance for an evildoer's report.",
+        "reviewed_at": "2026-12-30T07:39:42Z"
+      }
+    },
+    {
+      "id": "R01-FOR-05",
+      "round": 1,
+      "side": "FOR",
+      "claim": "At the Battle of the Camel in 656, Ali's partisans fought forces led by Aisha, Talha, and Zubayr, both Talha and Zubayr being prominent Companions.",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_the_Camel",
+      "status": "cited",
+      "review": {
+        "outcome": "inconclusive",
+        "source": "https://en.wikipedia.org/wiki/Battle_of_the_Camel",
+        "note": "Wikipedia page shows the battle dated 8 December 656 CE, Ali versus Aisha/Talha/Zubayr, and Talha and Zubayr as early converts and prominent companions. Wikipedia alone is capped at inconclusive under the rubric for this historical proposition, which is not an exact-wording/grading claim.",
+        "reviewed_at": "2026-12-30T07:39:42Z"
+      }
+    },
+    {
+      "id": "R01-FOR-06",
+      "round": 1,
+      "side": "FOR",
+      "claim": "Shi'i rijal recognizes specific general reliabilities including the companions of consensus, distinct from Sunni-specific accreditations of Companions at large.",
+      "source": "https://pht.journals.miu.ac.ir/article_8886.html?lang=en",
+      "status": "cited",
+      "review": {
+        "outcome": "inconclusive",
+        "source": "https://pht.journals.miu.ac.ir/article_8886.html?lang=en",
+        "note": "Abstract establishes Shi'a-specific general reliabilities including companions of the ijma' (consensus), and a Sunni-specific type such as accrediting narrators of the first three centuries. It does not verbatim establish the bundled second part as 'Sunni-specific accreditations of Companions at large', so under the bundled-claim rule the claim is inconclusive.",
+        "reviewed_at": "2026-12-30T07:39:42Z"
+      }
+    },
+    {
+      "id": "R01-AGAINST-01",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "Al-Khatib al-Baghdadi presents all Companions as of established probity, calls it the position of all scholars whose word counts, and treats fitna conflicts as interpretation/ijtihad.",
+      "source": "https://islam.museum/en/concept/adalat-al-sahaba/",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://islam.museum/en/concept/adalat-al-sahaba/",
+        "note": "DISPUTED red-team: strongest counter-source checked, https://en.wikipedia.org/wiki/First_Fitna, which establishes companion-versus-companion fighting (Aisha/Talha/Zubayr vs Ali; Mu'awiya vs Ali). That does not contradict the claim as written: the fetched museum page narrowly reports al-Khatib that all Companions are of established probity, states 'This is the position of all the scholars and of the jurists whose word counts', and replies to fitna wars that what happened admits interpretation and independent judgement. The challenger itself concedes accuracy as a doctrine-report; the counter shows fighting needing excuse, not that al-Khatib did not present/treat it this way.",
+        "reviewed_at": "2026-12-30T07:39:42Z"
+      }
+    },
+    {
+      "id": "R01-AGAINST-02",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "Qur'an 9:100 states Allah is pleased with the foremost Emigrants and Helpers and those who followed them in goodness, promising them Gardens.",
+      "source": "https://quran.com/at-tawbah/100",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://quran.com/at-tawbah/100",
+        "note": "Qur'an 9:100 fetched text: foremost Emigrants and Helpers and those who follow them in goodness, Allah pleased with them and them with Him, Gardens prepared under which rivers flow.",
+        "reviewed_at": "2026-12-30T07:39:42Z"
+      }
+    },
+    {
+      "id": "R01-AGAINST-03",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "Qur'an 48:29 describes those with Muhammad as firm, compassionate, and godfearing, and promises believing good-doers among them forgiveness and great reward.",
+      "source": "https://quran.com/al-fath/29",
+      "status": "cited",
+      "review": {
+        "outcome": "inconclusive",
+        "source": "https://quran.com/al-fath/29",
+        "note": "Fetched 48:29 translation establishes those with Muhammad as firm with disbelievers and compassionate with one another, and forgiveness/great reward promised to those who believe and do good. The bundled descriptor 'godfearing' is not verbatim in the fetched English text, so under the bundled-claim rule the claim as written is inconclusive.",
+        "reviewed_at": "2026-12-30T07:39:42Z"
+      }
+    },
+    {
+      "id": "R01-AGAINST-04",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "Bukhari 3650 records the Prophet calling his generation the best, then those following them, contrasting later untrustworthy witnesses.",
+      "source": "https://sunnah.com/bukhari:3650",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://sunnah.com/bukhari:3650",
+        "note": "Bukhari 3650 fetched text: Prophet calls best those living in his generation and then those who follow, then people who bear witness without being asked, treacherous and untrustworthy, vowing and not fulfilling vows.",
+        "reviewed_at": "2026-12-30T07:39:42Z"
+      }
+    },
+    {
+      "id": "R01-AGAINST-05",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "Wikishia reports the majority Sunni theory of all Companions' righteousness, with Ibn Hajar claiming consensus, while Shi'i and some Sunni scholars reject it.",
+      "source": "https://en.wikishia.net/view/Righteousness_of_the_Companions_of_the_Prophet_(s)",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://en.wikishia.net/view/Righteousness_of_the_Companions_of_the_Prophet_(s)",
+        "note": "DISPUTED red-team: strongest counter-sources checked, the same page's recorded dissent and https://islam.museum/en/concept/adalat-al-sahaba/ (al-Khatib scoped consensus of scholars whose word counts). Neither contradicts the claim as written, which is narrowly Wikishia-reporting: the page reports majority Sunni view all Companions righteous, Ibn al-Hajar claimed consensus among Sunnis referring to opponents as few heretics, and Shi'i and some Sunni scholars reject it. The dissent defeats a cross-group unanimity inference, but that broader inference is not part of this meta-report claim.",
+        "reviewed_at": "2026-12-30T07:39:42Z"
+      }
+    },
+    {
+      "id": "R02-FOR-01",
+      "round": 2,
+      "side": "FOR",
+      "claim": "Qur'an 9:101 describes hypocrites among the bedouins around Medina and people of Medina who mastered hypocrisy, unknown to the Prophet but known to God.",
+      "source": "https://quran.com/at-tawbah/101",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://quran.com/at-tawbah/101",
+        "note": "Qur'an 9:101 fetched text: some nomads around you and some people of Medina are hypocrites who mastered hypocrisy, not known to you but known to Us.",
+        "reviewed_at": "2026-12-30T07:39:42Z"
+      }
+    },
+    {
+      "id": "R02-FOR-02",
+      "round": 2,
+      "side": "FOR",
+      "claim": "The First Fitna was a civil war in which Aisha, Talha, and Zubayr fought Ali, and Mu'awiya later fought Ali at Siffin.",
+      "source": "https://en.wikipedia.org/wiki/First_Fitna",
+      "status": "cited",
+      "review": {
+        "outcome": "inconclusive",
+        "source": "https://en.wikipedia.org/wiki/First_Fitna",
+        "note": "Wikipedia page covers the Rashidun-era civil war 656-661, Battle of the Camel and Battle of Siffin involving Mu'awiya's side. Wikipedia alone is capped at inconclusive under the rubric for this historical proposition, which is not an exact-wording/grading claim.",
+        "reviewed_at": "2026-12-30T07:39:42Z"
+      }
+    },
+    {
+      "id": "R02-FOR-03",
+      "round": 2,
+      "side": "FOR",
+      "claim": "A claimed consensus on all Companions' uprightness is undermined when qualified Shi'i and some Sunni scholars are recorded as rejecting the blanket theory.",
+      "source": "https://en.wikishia.net/view/Righteousness_of_the_Companions_of_the_Prophet_(s)",
+      "status": "inference",
+      "review": {
+        "outcome": "inconclusive",
+        "source": "https://en.wikishia.net/view/Righteousness_of_the_Companions_of_the_Prophet_(s)",
+        "note": "DISPUTED/inference entry: citation does show Shi'i rejection, some Sunni treating Companions like other Muslims, and al-Maziri accepting righteousness only for those who accompanied/honored/helped the Prophet. Strongest counter checked, https://islam.museum/en/concept/adalat-al-sahaba/ plus the page itself: Ibn Hajar's claimed consensus is scoped among Sunnis with opponents called few heretics, al-Khatib's consensus is of scholars whose word counts, and al-Maziri narrowed the Companion class rather than rejecting probity within it. Mixed on scope, and Wikishia encyclopedia tier caps at inconclusive; therefore inconclusive, not supports.",
+        "reviewed_at": "2026-12-30T07:39:42Z"
+      }
+    },
+    {
+      "id": "R02-AGAINST-01",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "Al-Khatib held Companions stay on the original presumption of probity unless an act admitting only intended sin is proven.",
+      "source": "https://islam.museum/en/concept/adalat-al-sahaba/",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://islam.museum/en/concept/adalat-al-sahaba/",
+        "note": "Page narrowly reports al-Khatib: fitna-era actors 'remain on the original presumption of probity since nothing removing it has been proven', with exception unless proven one committed an act that admits no reading but intended sin outside any interpretation.",
+        "reviewed_at": "2026-12-30T07:39:42Z"
+      }
+    },
+    {
+      "id": "R02-AGAINST-02",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "Quran 3:110 calls Muhammad's community the best community raised for humanity, enjoining good and forbidding evil.",
+      "source": "https://quran.com/ali-imran/110",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://quran.com/ali-imran/110",
+        "note": "Qur'an 3:110 fetched text: 'You are the best community ever raised for humanity—you encourage good, forbid evil, and believe in Allah.'",
+        "reviewed_at": "2026-12-30T07:39:42Z"
+      }
+    },
+    {
+      "id": "R02-AGAINST-03",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "Sahih Muslim 2540 forbids reviling the Prophet's Companions.",
+      "source": "https://sunnah.com/muslim:2540",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://sunnah.com/muslim:2540",
+        "note": "Muslim 2540 fetched text, chapter Prohibition of Reviling the Companions: 'Do not revile my Companions, do not revile my Companions.'",
+        "reviewed_at": "2026-12-30T07:39:43Z"
+      }
+    },
+    {
+      "id": "R02-AGAINST-04",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "Quran 49:10 calls believers one brotherhood and commands making peace between fighting brothers.",
+      "source": "https://quran.com/al-hujurat/10",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://quran.com/al-hujurat/10",
+        "note": "Qur'an 49:10 fetched text: 'The believers are but one brotherhood, so make peace between your brothers.'",
+        "reviewed_at": "2026-12-30T07:39:43Z"
+      }
+    },
+    {
+      "id": "R03-FOR-01",
+      "round": 3,
+      "side": "FOR",
+      "claim": "Ibn Hazm's definition of a Companion excludes hypocrites whose hypocrisy became known, and other definitions require meeting the Prophet as a believer and dying in Islam.",
+      "source": "https://islam.museum/en/concept/companionship-suhba",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://islam.museum/en/concept/companionship-suhba",
+        "note": "Page narrowly reports the quoted definitions: Ibn Hazm excludes hypocrites whose hypocrisy became known until they died, and Ibn Hajar's view is one who met the Prophet as a believer and died in Islam. Both bundled parts are shown verbatim in substance on the fetched page.",
+        "reviewed_at": "2026-12-30T07:39:43Z"
+      }
+    },
+    {
+      "id": "R03-FOR-02",
+      "round": 3,
+      "side": "FOR",
+      "claim": "Some Sunni scholars treat Companions like other Muslims, holding that mere companionship with the Prophet does not guarantee righteousness.",
+      "source": "https://en.wikishia.net/view/Justice_of_Sahaba",
+      "status": "cited",
+      "review": {
+        "outcome": "inconclusive",
+        "source": "https://en.wikishia.net/view/Justice_of_Sahaba",
+        "note": "Page contains the sentence that some other Sunnis treat Companions similarly to other Muslims holding mere companionship does not guarantee righteousness. Wikishia encyclopedia alone caps this broader doctrinal proposition at inconclusive under the rubric.",
+        "reviewed_at": "2026-12-30T07:39:43Z"
+      }
+    },
+    {
+      "id": "R03-AGAINST-01",
+      "round": 3,
+      "side": "AGAINST",
+      "claim": "All Companions are deemed upright by consensus of Ahl al-Sunnah, and their 'adalah is not questioned.",
+      "source": "https://hadith.one/in/hadith-terms/adalah",
+      "status": "cited",
+      "review": {
+        "outcome": "inconclusive",
+        "source": "https://hadith.one/in/hadith-terms/adalah",
+        "note": "Fetched glossary sentence states all Companions are deemed upright by consensus of Ahl al-Sunnah and their 'adalah is not questioned. This terminology/encyclopedia-style page alone caps the broader doctrinal consensus proposition at inconclusive under the rubric.",
+        "reviewed_at": "2026-12-30T07:39:43Z"
+      }
+    },
+    {
+      "id": "R03-AGAINST-02",
+      "round": 3,
+      "side": "AGAINST",
+      "claim": "Ibn Hajar defines a Sahabi as one who met the Prophet believing in him and died in a state of Islam.",
+      "source": "http://www.twelvershia.net/2016/06/02/adalat-al-sahaba/",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "http://www.twelvershia.net/2016/06/02/adalat-al-sahaba/",
+        "note": "Fetched page states the standard definition as stated by Ibn Hajar: one who met the Prophet believing in him and subsequently died in a state of Islam. This narrow attribution is shown verbatim on the page.",
+        "reviewed_at": "2026-12-30T07:39:43Z"
+      }
+    },
+    {
+      "id": "R03-AGAINST-03",
+      "round": 3,
+      "side": "AGAINST",
+      "claim": "The IslamOnline response explains fitna-era disagreement as ijtihad from good intention, rewarded even when the ijtihad is mistaken.",
+      "source": "https://fiqh.islamonline.net/en/differences-among-the-companions-islamic-approach/",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://fiqh.islamonline.net/en/differences-among-the-companions-islamic-approach/",
+        "note": "Claim is narrowly meta about the IslamOnline response itself, and the fetched response shows it: each practiced ijtihad from good intention/hope for Islam's well-being, correct ijtihad receives double reward, and wrong ijtihad has one reward for ijtihad and good intention. Supports only that the response explains this, per the meta-description rule.",
+        "reviewed_at": "2026-12-30T07:39:43Z"
+      }
+    }
+  ],
+  "frozen": true,
+  "frozen_at": "2026-12-30T07:39:43Z"
+}

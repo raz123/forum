@@ -1,0 +1,57 @@
+{
+  "round": 3,
+  "side": "AGAINST",
+  "argument": "FOR is right on three concessions, and I accept them without shrinking them: Q9:101 really describes concealed hypocrites; the First Fitna really pitted revered Companions against Ali; and 'adala is not unanimous across Islam, nor sinlessness. FOR's error is inferring that a rebuttable presumption is therefore unjustified, or merely case-by-case assessment renamed. A presumption is precisely a default allocating the burden before inquiry: it decides the silent-evidence case. Classical doctrine made that allocation because Companions were the carriers through whom Qur'an and Sunna reached later generations; absent it, every report would require re-proving its first link.\n\nOn Q9:101, FOR proves hypocrites existed, not that recognised Companions include them. The standard definition requires meeting the Prophet believing in him and dying in Islam; a concealed hypocrite who died in hypocrisy, or an apostate, falls outside the class to which the presumption attaches. Al-Khatib's exception proves the point: only intended sin admitting no interpretation would remove probity. Hypocrites defined out of the class cannot be counterexamples inside it.\n\nOn the fitna, I concede more than excuse: bloodshed at the Camel and Siffin was grave, and at most one side was substantively right about justice; calling both sides mujtahid does not canonise both actions. But moral error, even grave political error, is not the same failure as deliberate lying in transmission, which is what transmitter-'adala principally guards. Al-Khatib replies that the wars admit interpretation and independent judgement, so participants remain on the original presumption like jurists differing in interpretation. That separates reliability as witnesses from correctness of judgement.\n\nOn consensus, FOR is right that Shi'i rejection and al-Mazari's restriction prevent appeal to unanimity across all Muslims. But the classical claim was always scoped: the position of scholars whose word counts in Sunni hadith science. Al-Mazari narrowed who counts as a Companion of lasting companionship; he did not reject probity for those who do. Shi'i rijal, judging Companions by allegiance to Ali, applies a theological premise Sunni critics do not share, so external dissent limits the consensus claim without falsifying the intra-Sunni one.\n\nWhat survives the exchange is therefore narrower than blanket moral vindication, and FOR deserves credit for forcing that clarity: a rebuttable, transmitter-focused presumption of probity for recognised Companions who met the Prophet believing and died Muslim; not sinlessness, not immunity from historical or moral criticism for fitna conduct, and not covering hypocrites or apostates. It is justified by the cumulative vindication texts, their tested transmission, and their sacrifices, while remaining defeasible by proven deliberate fabrication. The motion, aimed at that presumption, still fails.",
+  "evidence": [
+    {
+      "id": "R03-AGAINST-01",
+      "round": 3,
+      "side": "AGAINST",
+      "claim": "All Companions are deemed upright by consensus of Ahl al-Sunnah, and their 'adalah is not questioned.",
+      "source": "https://hadith.one/in/hadith-terms/adalah",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R03-AGAINST-02",
+      "round": 3,
+      "side": "AGAINST",
+      "claim": "Ibn Hajar defines a Sahabi as one who met the Prophet believing in him and died in a state of Islam.",
+      "source": "http://www.twelvershia.net/2016/06/02/adalat-al-sahaba/",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R03-AGAINST-03",
+      "round": 3,
+      "side": "AGAINST",
+      "claim": "The IslamOnline response explains fitna-era disagreement as ijtihad from good intention, rewarded even when the ijtihad is mistaken.",
+      "source": "https://fiqh.islamonline.net/en/differences-among-the-companions-islamic-approach/",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "claim_responses": [
+    {
+      "evidence_id": "R02-FOR-01",
+      "verdict": "accepted",
+      "grounds": "Q9:101 does describe concealed hypocrites, but hypocrites who did not die believing fall outside the definition of a recognised Companion, so they do not refute a presumption attaching only to that class."
+    },
+    {
+      "evidence_id": "R02-FOR-02",
+      "verdict": "accepted",
+      "grounds": "The Camel and Siffin fights are historical fact and at most one side was substantively right, but grave mistaken ijtihad does not by itself prove unreliability in transmission, which is what transmitter-'adala guards."
+    },
+    {
+      "evidence_id": "R02-FOR-03",
+      "verdict": "disputed",
+      "grounds": "Shi'i and al-Mazari qualifications defeat a claim to cross-Muslim unanimity, conceded, but the classical consensus was scoped to Sunni scholars whose word counts, and al-Mazari narrowed the Companion class rather than rejecting probity within it."
+    }
+  ],
+  "request_end": true,
+  "improvements": [
+    "Cite al-Kifaya primary pages directly rather than via secondary summaries for al-Khatib's exception clause.",
+    "Separate moral criticism of fitna conduct from transmission reliability more explicitly in the opening framing in future rounds."
+  ],
+  "submitted_at": "2026-12-30T07:38:42Z"
+}

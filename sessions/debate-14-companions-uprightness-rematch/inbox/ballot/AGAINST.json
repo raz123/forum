@@ -1,0 +1,33 @@
+{
+  "scores": {
+    "FOR": {
+      "evidence": 7.5,
+      "logic": 8,
+      "rebuttal": 8,
+      "intellectual_honesty": 8.8
+    },
+    "AGAINST": {
+      "evidence": 8.2,
+      "logic": 8,
+      "rebuttal": 8.3,
+      "intellectual_honesty": 8.4
+    }
+  },
+  "vote": "AGAINST",
+  "rationale": "Weighted totals: FOR 7.88 (7.5*.4+8.0*.3+8.0*.2+8.8*.1), AGAINST 8.18 (8.2*.4+8.0*.3+8.3*.2+8.4*.1). AGAINST wins narrowly on evidence volume corroborated under review (10 supports vs FOR 5, disputed R01-AGAINST-01/05 supports as doctrine-reports, R01-FOR-03 supports CIMS-specific point, R02-FOR-03 inconclusive on scoped consensus) and rebuttal handling of concessions. Both sides credibly narrowed the doctrine: FOR showed blanket moral uprightness for every contemporary is untenable, AGAINST showed that is not the classical rebuttable transmitter-probity presumption attached to recognised sahabis. On the presumption as classically defined and actually defended, FOR proved contestation/fallibility but not unjustifiedness, so vote AGAINST the motion.",
+  "justifications": {
+    "AGAINST": {
+      "evidence": "10 supports vs 2 inconclusive: R01-AGAINST-01 al-Khatib established probity/scoped consensus/ijtihad, R01-AGAINST-02 Q9:100, R01-AGAINST-04 Bukhari 3650, R01-AGAINST-05 majority-Sunni doctrine report, R02-AGAINST-01 original presumption unless unambiguous intended sin, R02-AGAINST-02 Q3:110, R02-AGAINST-03 Muslim 2540, R02-AGAINST-04 Q49:10, R03-AGAINST-02 Ibn Hajar definition, R03-AGAINST-03 IslamOnline ijtihad. Disputed R01-AGAINST-01/05 survive only as doctrine-reports after red-team counter-sources, so inference to all companions is narrower than raw count suggests; R01-AGAINST-03 and R03-AGAINST-01 inconclusive.",
+      "intellectual_honesty": "High and explicit: R1-R3 conceded grave sins/apostasy, Q9:101, al-Mazari restriction, Shi'i dissent, that at most one fitna side was substantively right, and that no sinlessness, guaranteed salvation or immunity from fitna criticism follows. Slightly below FOR because R1 consensus rhetoric (Ibn Hajar) required later scoping to Sunni scholars whose word counts.",
+      "logic": "Best sustained distinction: presumption in legal sense allocates burden and is rebuttable, unlike sinlessness; hypocrites/apostates dying unbelieving fall outside the sahabi definition (R03-AGAINST-02, mirrored by FOR's R03-FOR-01) so Q9:101 is not an internal counterexample; political/ijtihad error (Q49:9-10, R03-AGAINST-03) differs from deliberate lying in transmission. Vulnerable where 'moral uprightness' in motion is broader than transmitter probity, hence only tied on logic.",
+      "rebuttal": "Answered FOR's strongest points by name in R2/R3: accepted Q9:101 hypocrites, Camel/Siffin bloodshed, non-unanimity and late crystallisation, then showed via R02-AGAINST-01 exception clause, definitional exclusion, scoped Sunni consensus (disputed R02-FOR-03 inconclusive) and 49:6 presupposing a prior fasiq classification that these defeat sinlessness/universal immunity, not a rebuttable probity default. Conceded fitna conduct remains morally criticisable, separating witness reliability from correctness."
+    },
+    "FOR": {
+      "evidence": "5 supports (R01-FOR-02 Brill crystallization/presumption of innocence, R01-FOR-03 CIMS narration-integrity vs moral standing, R01-FOR-04 Q49:6 verification, R02-FOR-01 Q9:101 concealed hypocrites, R03-FOR-01 Ibn Hazm/Ibn Hajar definitional exclusions) against 6 inconclusive incl. Wikipedia-capped Camel/First Fitna R01-FOR-05/R02-FOR-02, Wikishia-capped R01-FOR-01/R03-FOR-02 and disputed inference R02-FOR-03. Strong defeaters for universality, but several key historical claims rest only on tier-capped sources.",
+      "intellectual_honesty": "High: R1 conceded majority Sunni doctrine, Q9:100/Q48:18 and manifest devotion of many Companions; R3 conceded ijtihad-error is not lying in transmission and accepted AGAINST's cited texts factually. Cleanly narrowed claim from universal corruption to unjustified blanket presumption.",
+      "logic": "Coherent scope argument: conditioned texts Q9:100/Q48:18/Q48:29, Q9:101, fitna ijtihad-excused error, and pre-screened sahabi definitions withdraw universality, so a filtered rebuttable rule is not moral uprightness of all companions. Loses some force by treating excused political error as incompatible with probity without fully distinguishing transmission probity, a distinction FOR itself accepted in R3.",
+      "rebuttal": "Directly engaged AGAINST's strongest redefinition in R2/R3, named and conceded R02-AGAINST-01 al-Khatib exception, R02-AGAINST-02 Q3:110, R02-AGAINST-03 Muslim 2540 and R02-AGAINST-04 Q49:9-10, disputing only the inference to all companions. Weaker on AGAINST's burden-allocation point: why a defeasible default decides silent-evidence cases is answered as 'case-by-case renamed' rather than shown unjustified as a default."
+    }
+  },
+  "submitted_at": "2026-12-30T07:40:17Z"
+}

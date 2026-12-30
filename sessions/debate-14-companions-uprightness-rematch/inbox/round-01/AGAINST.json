@@ -1,0 +1,59 @@
+{
+  "round": 1,
+  "side": "AGAINST",
+  "argument": "The motion fails if 'presumption' is understood as Sunni scholars understood it: a rebuttable collective starting-point for accepting a Companion's transmission and esteem, not a claim that every person who glimpsed the Prophet was sinless, infallible, or guaranteed salvation. On that understanding, the presumption is justified.\n\nFirst, its textual and historical warrant is substantial. Al-Khatib al-Baghdadi presents companion probity ('adala) as the position of all scholars whose word counts, grounded in Qur'anic vindication: God is pleased with the foremost Emigrants and Helpers who were followed in goodness (9:100), was pleased with believers at the Pledge of Ridwan (48:18), and promises forgiveness to those with him who believe and do good (48:29). The Prophet likewise praised his generation as the best (Bukhari 3650). Al-Khatib adds a historical argument: emigration, struggle, and sacrifice of wealth and life, even fighting kin for faith, would anyway establish their probity. Ibn Hajar later described Sunni acceptance as consensus. A presumption resting on scripture, Prophetic praise, collective sacrifice, and centuries of scholarly reception is not bare assertion.\n\nSecond, the presumption does specific, limited work. It distinguishes transmitter-reliability from general moral perfection. As al-Abyari glossed it, companions' uprightness means their reports are accepted without inquiry into the grounds of uprightness; it never meant protection from sin. Likewise, fitna-era bloodshed is handled by al-Khatib and al-Suyuti as ijtihad, reasoned interpretation in political conflict, not as deliberate lying against the Prophet. Abu Zur'a's warning makes the function plain: the Qur'an and Sunna reached us through Companions, so routinely impeaching them would sever transmission itself. A legal system may rationally adopt a strong default for its foundational witnesses while still censuring particular acts.\n\nI concede real qualifications, and they do not defeat the motion's target. Qur'an 9:101 speaks of hypocrites around Madina; some Companions apostatized or committed grave sins; al-Mazari restricted full 'adala to those who accompanied and supported the Prophet; and Shi'i rijal treats Companions like other Muslims, vindicating individuals case by case. But Sunni definitions already exclude those who died in unbelief or hypocrisy from 'sahabi' in the probative sense, and individual lapses rebut esteem for that person without abolishing a collective presumption, just as one dishonest witness does not void a court's standing rule. Theological esteem for the generation as bearers of revelation is thus warranted; blanket sinlessness is neither claimed by the careful doctrine nor needed by it.",
+  "evidence": [
+    {
+      "id": "R01-AGAINST-01",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "Al-Khatib al-Baghdadi presents all Companions as of established probity, calls it the position of all scholars whose word counts, and treats fitna conflicts as interpretation/ijtihad.",
+      "source": "https://islam.museum/en/concept/adalat-al-sahaba/",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R01-AGAINST-02",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "Qur'an 9:100 states Allah is pleased with the foremost Emigrants and Helpers and those who followed them in goodness, promising them Gardens.",
+      "source": "https://quran.com/at-tawbah/100",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R01-AGAINST-03",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "Qur'an 48:29 describes those with Muhammad as firm, compassionate, and godfearing, and promises believing good-doers among them forgiveness and great reward.",
+      "source": "https://quran.com/al-fath/29",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R01-AGAINST-04",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "Bukhari 3650 records the Prophet calling his generation the best, then those following them, contrasting later untrustworthy witnesses.",
+      "source": "https://sunnah.com/bukhari:3650",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R01-AGAINST-05",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "Wikishia reports the majority Sunni theory of all Companions' righteousness, with Ibn Hajar claiming consensus, while Shi'i and some Sunni scholars reject it.",
+      "source": "https://en.wikishia.net/view/Righteousness_of_the_Companions_of_the_Prophet_(s)",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "request_end": false,
+  "improvements": [
+    "Distinguish presumption of transmitter probity from sinlessness and guaranteed salvation in every use.",
+    "Address Qur'an 9:101 hypocrites and fitna cases with narrator-specific evidence rather than generalities.",
+    "Engage Shi'i rijal criteria directly instead of treating Sunni consensus claims as dispositive."
+  ],
+  "submitted_at": "2026-12-30T07:35:26Z"
+}

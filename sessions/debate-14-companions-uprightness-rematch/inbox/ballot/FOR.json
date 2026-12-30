@@ -1,0 +1,33 @@
+{
+  "scores": {
+    "FOR": {
+      "evidence": 7.2,
+      "logic": 8.4,
+      "rebuttal": 8.2,
+      "intellectual_honesty": 8.6
+    },
+    "AGAINST": {
+      "evidence": 7.8,
+      "logic": 7.6,
+      "rebuttal": 7.8,
+      "intellectual_honesty": 8.4
+    }
+  },
+  "vote": "FOR",
+  "rationale": "Weighted totals (evidence .4, logic .3, rebuttal .2, honesty .1): FOR 7.90 (7.2*.4+8.4*.3+8.2*.2+8.6*.1) vs AGAINST 7.80 (7.8*.4+7.6*.3+7.8*.2+8.4*.1). AGAINST wins raw evidence count (10 supports to FOR's 5; 15 supports/8 inconclusive/0 contradicts overall) and builds a genuine warrant for a rebuttable, transmitter-specific presumption via R02-AGAINST-01, Q9:100, Bukhari 3650, Q3:110 and Muslim 2540. But disputed reviews limit R01-AGAINST-01/05 to doctrine-reports, and AGAINST's final saved doctrine—recognised Companions only (R03-AGAINST-02), excluding hypocrites/apostates, defeasible for unambiguous sin, and concerned with transmission rather than general moral uprightness—concedes FOR's central scope objection. FOR's supported R01-FOR-02, R01-FOR-03, R02-FOR-01 and R03-FOR-01 show the blanket extension to all Companions is filtered, conditional and historically late-formalised. Both sides conceded substantially and handled claim_responses by id; FOR edges logic/rebuttal narrowly, producing the FOR vote.",
+  "justifications": {
+    "AGAINST": {
+      "evidence": "AGAINST leads on raw reviewed evidence: 10 supports and 2 inconclusive, including direct texts R01-AGAINST-02 Q9:100, R01-AGAINST-04 Bukhari 3650, R02-AGAINST-01 al-Khatib's original presumption with narrow exception, R02-AGAINST-02 Q3:110, R02-AGAINST-03 Muslim 2540, R02-AGAINST-04 Q49:10, R03-AGAINST-02 Ibn Hajar definition and R03-AGAINST-03 ijtihad explanation. Disputed R01-AGAINST-01/05 are supports only as narrow doctrine-reports after red-teaming, not as proof of blanket moral uprightness; R01-AGAINST-03 and R03-AGAINST-01 consensus are inconclusive, so strong WARRANT exists for a rebuttable transmitter presumption but not, on this evidence, for moral uprightness of all.",
+      "intellectual_honesty": "AGAINST made real concessions: R2 listed FOR's contested doctrine, late crystallisation, individuating rijal/jarh, Q49:6 and the Camel, and R3 accepted Q9:101, grave fitna bloodshed, non-unanimity and non-sinlessness 'without shrinking them', ending by narrowing its surviving claim to a rebuttable transmitter-focused presumption. That candour is credited. Deduction: R1 framed consensus and vindication texts more broadly than the final scoped position, requiring later correction.",
+      "logic": "AGAINST's warrant logic is substantial and fairly credited: a rebuttable presumption allocates the burden in silent cases, al-Khatib's R02-AGAINST-01 exception prevents it being sinlessness, Q49:6 (R01-FOR-04) presupposes a prior fasiq classification, and R03-AGAINST-02 defines the recognised Companion class. Its weakness is decisive against the motion as worded: defining out hypocrites/apostates and narrowing to transmitter probity answers a weaker thesis than 'moral uprightness of all Companions', and Q3:110/Muslim 2540/Q49:10 support esteem or reconciliation more directly than universal moral certification.",
+      "rebuttal": "AGAINST engaged all FOR items: in R2 accepted R01-FOR-01/02/04/05/06 and disputed only R01-FOR-03 via the al-Khatib counter-source, and in R3 accepted R02-FOR-01/02 while disputing R02-FOR-03 on scoped Sunni consensus and al-Mazari narrowing the class. Its best rebuttals are separating fitna ijtihad/moral error from deliberate transmission lying and noting Q9:101 hypocrites fall outside R03-AGAINST-02's definition. It loses ground because that definitional move was not made cleanly in R1, early consensus rhetoric (R01-AGAINST-05, inconclusive R03-AGAINST-01) exceeded the scoped claim, and FOR's R3 screening objection is answered more by restating the narrower doctrine than by defending universality."
+    },
+    "FOR": {
+      "evidence": "FOR has 5 supports and 6 inconclusive in the ledger, fewer in count than AGAINST, but central supports are highly probative: R01-FOR-02 (Brill: 5th/11th-century crystallisation on presumption of innocence even in civil wars), R01-FOR-03 disputed but reviewer-supported as CIMS-specific narration-integrity not moral standing, R02-FOR-01 Q9:101 concealed hypocrites, and R03-FOR-01 Ibn Hazm/Ibn Hajar definitions excluding known hypocrites and requiring belief and death in Islam. Deductions: R01-FOR-01, R01-FOR-05 Camel, R01-FOR-06, R02-FOR-02 First Fitna and R03-FOR-02 are inconclusive (Wikipedia/Wikishia caps or bundled wording), and disputed R02-FOR-03 is only inconclusive on scope, so FOR's consensus-undermining inference is weaker than its definition/scope evidence.",
+      "intellectual_honesty": "FOR conceded AGAINST's strongest ground from R1 (majority Sunni 'adala, Q9:100/Q48:18, devoted transmitters, classical 'adala was never sinlessness), accepted accurate opposing texts in claim_responses rather than denying them, and in R3 accepted the ijtihad-error versus lying-in-transmission distinction. It acknowledged its warranted position is narrower—honour proven devotion and corroborated transmission—which is candid, though the inconclusive R02-FOR-03 consensus claim overstates the scope point.",
+      "logic": "Strongest on the motion's 'all' and 'moral uprightness': FOR argues AGAINST saves the doctrine only by screening the class (R03-FOR-01 definitions, R02-AGAINST-01 al-Khatib exception for unambiguous intended sin) and shifting from moral uprightness to transmitter probity, so the surviving rule is case-by-case assessment not a presumption for all. It also correctly separates supported wording from inference on Q9:100/Q48:29/Q3:110 conditional groups. Penalties: early fitna argument sometimes blurred unjust political action with transmission lying, a distinction AGAINST rightly forced and FOR only fully accepted in R3.",
+      "rebuttal": "FOR answered every AGAINST item by id: in R2 accepted R01-AGAINST-02/03/04 as accurate but narrow, disputed R01-AGAINST-01 and R01-AGAINST-05 as justifications rather than doctrine-reports, and in R3 accepted R02-AGAINST-01/02/03/04 by name while disputing only the inference to blanket uprightness. The disputed-claim handling matches reviewer notes: R01-AGAINST-01/05 support only narrow reports, while First Fitna fighting and recorded dissent defeat broader blanket/unanimity inferences. Slight overreach on R02-FOR-03, ruled inconclusive, limits the score."
+    }
+  },
+  "submitted_at": "2026-12-30T07:40:17Z"
+}

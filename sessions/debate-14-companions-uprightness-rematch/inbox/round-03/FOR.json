@@ -1,0 +1,53 @@
+{
+  "round": 3,
+  "side": "FOR",
+  "argument": "AGAINST's rebuttable-presumption defence is the strongest version of its case, and I concede its factual core by name: al-Khatib did keep Companions on an original presumption of probity unless an act admitting only intended sin was proved (R02-AGAINST-01); Q3:110 does commend a community enjoining good (R02-AGAINST-02); Sahih Muslim 2540 does forbid reviling Companions (R02-AGAINST-03); and Q49:10 does call believers brothers and command reconciliation (R02-AGAINST-04). I dispute only what AGAINST infers from those texts — that they warrant moral uprightness for all Companions.\n\nFirst, AGAINST's saved doctrine is already filtered. On the definitions surveyed in the suhba entry, a Companion must have met the Prophet as a believer and died in Islam; Ibn Hazm expressly excludes known hypocrites, and others dispute whether a momentary sighting, a child, or short companionship qualifies at all. A presumption that begins by excluding hypocrites, apostates, and the merely glimpsing is not a presumption about all Companions; it is assessment of a pre-screened subset. AGAINST calls the residue a default, but the screening does the work the motion challenges.\n\nSecond, the cited texts commend conditioned groups, not the unconditioned class. Q3:110 praises the community insofar as it enjoins good and forbids evil; the divine-pleasure verses AGAINST elsewhere invokes concern the foremost Emigrants and Helpers followed in goodness, or those steadfast at Ridwan. Muslim 2540 forbids reviling and measures devotional merit; it does not certify every narrator's moral character. Q49:10, read with 49:9, presupposes fighting believers who have wronged one another and must be reconciled — brotherhood in faith is compatible with culpable conduct, which is precisely why reconciliation is commanded. None of these texts converts esteem, or a prohibition on abuse, into blanket uprightness.\n\nThird, the Camel point cuts both ways. AGAINST is right that ijtihad-error is not lying in transmission, and I accept that distinction. But classifying grave fitna conduct as interpretation-dependent error is itself an individual, contestable judgement — Sunni, Mu'tazili, and Shi'i rijal reach different verdicts on the same persons. Wherever the classifier must ask who fought, who repented, who persisted, the operative method is case-by-case jarh, not a standing presumption of uprightness.\n\nWhat survives the exchange, then, is narrower than AGAINST claims: a defeasible, transmitter-specific heuristic of trust for Companions whose belief, steadfastness, and conduct are independently established, always subject to specific proof and chain criticism. That proportionate working rule may be justified. The blanket presumption of moral uprightness of all the Prophet's Companions — the motion's target — is not, because its own definitions, proof-texts, and exceptions withdraw the very universality the presumption asserts.",
+  "evidence": [
+    {
+      "id": "R03-FOR-01",
+      "round": 3,
+      "side": "FOR",
+      "claim": "Ibn Hazm's definition of a Companion excludes hypocrites whose hypocrisy became known, and other definitions require meeting the Prophet as a believer and dying in Islam.",
+      "source": "https://islam.museum/en/concept/companionship-suhba",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R03-FOR-02",
+      "round": 3,
+      "side": "FOR",
+      "claim": "Some Sunni scholars treat Companions like other Muslims, holding that mere companionship with the Prophet does not guarantee righteousness.",
+      "source": "https://en.wikishia.net/view/Justice_of_Sahaba",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "claim_responses": [
+    {
+      "evidence_id": "R02-AGAINST-01",
+      "verdict": "accepted",
+      "grounds": "Al-Khatib's rule is accurately stated; but it is a rebuttable, transmitter-specific default for a pre-screened class, not blanket moral uprightness of all Companions."
+    },
+    {
+      "evidence_id": "R02-AGAINST-02",
+      "verdict": "accepted",
+      "grounds": "Q3:110 commends the community conditionally on enjoining good and forbidding evil; it does not certify every individual who met the Prophet as upright."
+    },
+    {
+      "evidence_id": "R02-AGAINST-03",
+      "verdict": "accepted",
+      "grounds": "Muslim 2540 forbids reviling Companions and states devotional merit; a prohibition on insult is not an epistemic certification of each Companion's moral uprightness."
+    },
+    {
+      "evidence_id": "R02-AGAINST-04",
+      "verdict": "accepted",
+      "grounds": "Q49:10 commands reconciliation between fighting brothers; brotherhood presupposes wrongdoing to be reconciled and does not entail uprightness in the parties."
+    }
+  ],
+  "request_end": true,
+  "improvements": [
+    "Define the operative class of 'Companion' at the outset, since definitions exclude hypocrites, apostates, and some short or childhood meetings.",
+    "Separate transmitter-reliability defaults from general moral uprightness in every proof-text cited."
+  ],
+  "submitted_at": "2026-12-30T07:36:47Z"
+}

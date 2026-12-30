@@ -1,0 +1,82 @@
+{
+  "round": 2,
+  "side": "AGAINST",
+  "argument": "FOR has proved that the doctrine is contested, late-formalised, and fallible — not that a rebuttable presumption of Companion probity is unjustified. I concede FOR's strongest points: majority Sunni 'adala is rejected by Shi'i scholars and some Sunnis; the doctrine crystallised in the fifth/eleventh century; Sunni jarh and Shi'i rijal both individuate; Q49:6 commands verification of a fasiq's news; and Talha and Zubayr really fought Ali at the Camel. None of these defeats the presumption correctly understood.\n\nFirst, FOR attacks sinlessness, but Sunni theorists did not claim it. Al-Abyari's gloss, preserved in the tradition al-Khatib systematised, is that companion uprightness means their reports are accepted without inquiry into grounds of uprightness — not protection from sin. Al-Khatib's own rule keeps Companions 'on the original presumption of probity' unless an act that 'admits no reading but intended sin' is proven. That is a presumption in the legal sense: a default that specific proof can rebut, exactly as Q49:6 requires for a person already classified fasiq. FOR's verse therefore presupposes the very gradation a presumption provides; it does not license treating the unindicted like the proven evildoer.\n\nSecond, cumulative warrant supports that default. The Quran calls Muhammad's community 'the best community ever raised for humanity' (3:110) and declares God pleased with the foremost Emigrants and Helpers; the Prophet forbids reviling his Companions, valuing even half a mudd spent for one of them above Uhud of gold. Add their documented emigration, sacrifice, and role as sole carriers of revelation, and a defeasible trust is proportionate. Ipso facto, late codification in the eleventh century no more falsifies the rule than late codification of grammar falsifies the language it describes; FOR's presumption-of-innocence finding describes how the default operated, not why it failed.\n\nThird, the Camel is a defeater for infallibility, not for probity. The Quran itself envisages 'two parties among the believers' fighting and still calls them brothers to be reconciled (49:9-10). Sunni theory read fitna conduct as ijtihad — erroneous, sometimes gravely, judgement admitting interpretation — which al-Khatib expressly excepted from loss of probity. Erring in political judgement is not lying in transmission, and hadith criticism still tests chains, corroboration, and contradiction case by case.\n\nFOR is right that Shi'i rijal individuates through categories like the companions of consensus. But a rival sectarian criterion is not a neutral refutation; it assumes its own contested verdicts on the same persons. The warranted position is neither blanket sinlessness nor blanket suspicion: a rebuttable presumption of probity for the generation that carried the revelation, displaced only by specific, unambiguous proof. FOR has not shown that proportionate default unjustified.",
+  "evidence": [
+    {
+      "id": "R02-AGAINST-01",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "Al-Khatib held Companions stay on the original presumption of probity unless an act admitting only intended sin is proven.",
+      "source": "https://islam.museum/en/concept/adalat-al-sahaba/",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R02-AGAINST-02",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "Quran 3:110 calls Muhammad's community the best community raised for humanity, enjoining good and forbidding evil.",
+      "source": "https://quran.com/ali-imran/110",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R02-AGAINST-03",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "Sahih Muslim 2540 forbids reviling the Prophet's Companions.",
+      "source": "https://sunnah.com/muslim:2540",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R02-AGAINST-04",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "Quran 49:10 calls believers one brotherhood and commands making peace between fighting brothers.",
+      "source": "https://quran.com/al-hujurat/10",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "claim_responses": [
+    {
+      "evidence_id": "R01-FOR-01",
+      "verdict": "accepted",
+      "grounds": "Descriptively accurate: majority Sunni doctrine affirms companion 'adala while Shi'i and some Sunni critics reject it. Disagreement alone does not settle whether a rebuttable presumption is warranted."
+    },
+    {
+      "evidence_id": "R01-FOR-02",
+      "verdict": "accepted",
+      "grounds": "Accepted as history of codification: Osman shows eleventh-century crystallisation on a presumption of innocence. Late formalisation and a rebuttable default do not by themselves falsify the doctrine."
+    },
+    {
+      "evidence_id": "R01-FOR-03",
+      "verdict": "disputed",
+      "grounds": "Counter-source in evidence (al-Khatib/al-Abyari account) grounds probity in divine vindication and the Companions' record and defines uprightness as accepted probity not sinlessness; narration-integrity therefore rests on moral probity, not a detached technique."
+    },
+    {
+      "evidence_id": "R01-FOR-04",
+      "verdict": "accepted",
+      "grounds": "Q49:6 does command verifying a fasiq's news. Accepted, but it presupposes prior classification as fasiq and is compatible with a rebuttable default for those not so proven."
+    },
+    {
+      "evidence_id": "R01-FOR-05",
+      "verdict": "accepted",
+      "grounds": "The Camel (656) and the roles of Talha and Zubayr are accepted facts. They defeat sinlessness, not probity under ijtihad; Q49:10 still calls fighting believers brothers."
+    },
+    {
+      "evidence_id": "R01-FOR-06",
+      "verdict": "accepted",
+      "grounds": "Shi'i rijal does recognise narrower vetted categories such as companions of consensus. Accepted as a rival system; its existence does not neutrally refute the Sunni presumption."
+    }
+  ],
+  "request_end": false,
+  "improvements": [
+    "FOR should distinguish a rebuttable presumption of probity from claims of sinlessness or guaranteed salvation, and address al-Khatib's own exception for proven unambiguous sin.",
+    "FOR should explain why Q49:6's verification rule for a known fasiq transfers to Companions not proven fasiq, rather than assuming it abolishes any default.",
+    "AGAINST r1 should make the ijtihad reading of fitna conduct explicit earlier, and separate political error from lying in hadith transmission."
+  ],
+  "submitted_at": "2026-12-30T07:36:12Z"
+}

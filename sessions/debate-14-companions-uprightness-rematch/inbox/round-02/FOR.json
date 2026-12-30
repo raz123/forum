@@ -1,0 +1,67 @@
+{
+  "round": 2,
+  "side": "FOR",
+  "argument": "AGAINST's careful redefinition is its strongest move, and I concede it in part: classical 'adala was never formal sinlessness, and esteem for many early believers is warranted. But that concession exposes the problem. If the presumption is rebuttable, transmitter-specific, and excludes hypocrites and apostates, then it is no longer a presumption of uprightness of *all* companions; it is case-by-case assessment under another name. AGAINST saves the doctrine by shrinking the motion's target.\n\nThe texts AGAINST cites are also narrower than a blanket rule. Q9:100 praises the foremost Emigrants and Helpers *and those who followed them in goodness* — a conditioned group, not everyone who saw the Prophet. Q48:29 promises forgiveness to those *who believe and do good* among them. Bukhari 3650 praises a generation comparatively and warns that later witnesses may betray trust, which presupposes trustworthiness can fail and must be tested. The very next verse, 9:101, speaks of hypocrites around Medina and in Medina who mastered hypocrisy and were not known to the Prophet but were known to God. That directly blocks inferring hidden probity from outward companionship alone: some contemporaries were concealed failures.\n\nHistory equally resists a blanket default. Treating fitna bloodshed as ijtihad may excuse an intention not to lie, but moral uprightness also concerns unjust violence and rebellion. The First Fitna pitted Aisha, Talha, and Zubayr against Ali at the Camel, then Mu'awiya against Ali at Siffin. Calling both sides mujtahid explains motive; it does not make both morally upright in action, nor indiscriminately reliable as authority. At most, one side was right on justice; a blanket presumption immunizes error on both.\n\nFinally, the consensus rhetoric fails. AGAINST itself notes that Shi'i scholars and some Sunnis reject the blanket theory and that al-Mazari restricted full 'adala. If qualified scholars dissent, Ibn Hajar's consensus cannot bear justificatory weight; it is majority school doctrine, not unanimous warrant. Abu Zur'a's transmission worry proves the practical necessity of using reports, not the truth of universal probity: we may need to rely on transmitters while still grading them individually, as hadith critics themselves did through jarh wa ta'dil.\n\nThe justified position is narrower: strong esteem for proven early believers, rebuttable trust in transmission where corroborated, and individual censure where conduct warrants. That is not a presumption for all companions. The motion stands.",
+  "evidence": [
+    {
+      "id": "R02-FOR-01",
+      "round": 2,
+      "side": "FOR",
+      "claim": "Qur'an 9:101 describes hypocrites among the bedouins around Medina and people of Medina who mastered hypocrisy, unknown to the Prophet but known to God.",
+      "source": "https://quran.com/at-tawbah/101",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R02-FOR-02",
+      "round": 2,
+      "side": "FOR",
+      "claim": "The First Fitna was a civil war in which Aisha, Talha, and Zubayr fought Ali, and Mu'awiya later fought Ali at Siffin.",
+      "source": "https://en.wikipedia.org/wiki/First_Fitna",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R02-FOR-03",
+      "round": 2,
+      "side": "FOR",
+      "claim": "A claimed consensus on all Companions' uprightness is undermined when qualified Shi'i and some Sunni scholars are recorded as rejecting the blanket theory.",
+      "source": "https://en.wikishia.net/view/Righteousness_of_the_Companions_of_the_Prophet_(s)",
+      "status": "inference",
+      "review": null
+    }
+  ],
+  "claim_responses": [
+    {
+      "evidence_id": "R01-AGAINST-01",
+      "verdict": "disputed",
+      "grounds": "Disputed as justification for blanket uprightness, though accurate as doctrine-report: treating fitna bloodshed as ijtihad concedes companion-versus-companion fighting needing excuse; the First Fitna record (https://en.wikipedia.org/wiki/First_Fitna) shows Aisha/Talha/Zubayr vs Ali and Mu'awiya vs Ali, which ijtihad labelling does not convert into established probity for all parties."
+    },
+    {
+      "evidence_id": "R01-AGAINST-02",
+      "verdict": "accepted",
+      "grounds": "Textually accurate, but narrow: it praises those who followed in goodness. The immediately following 9:101 (https://quran.com/at-tawbah/101) warns of concealed hypocrites around and in Medina, limiting any inference to all companions."
+    },
+    {
+      "evidence_id": "R01-AGAINST-03",
+      "verdict": "accepted",
+      "grounds": "Textually accurate but conditional: the promise is to those who believe and do good, not an unconditional certification of every person described as with Muhammad."
+    },
+    {
+      "evidence_id": "R01-AGAINST-04",
+      "verdict": "accepted",
+      "grounds": "Accurate as comparative praise of a generation, but it also presupposes witnesses can betray trust; it does not guarantee each companion's probity, especially given 9:101's concealed hypocrites."
+    },
+    {
+      "evidence_id": "R01-AGAINST-05",
+      "verdict": "disputed",
+      "grounds": "Disputed as a justificatory consensus claim: the same report records Shi'i and some Sunni rejection of blanket righteousness, so named dissent defeats the claimed consensus even if majority doctrine is correctly reported."
+    }
+  ],
+  "request_end": false,
+  "improvements": [
+    "Define 'sahabi' in the probative sense explicitly and state what proportion of contemporaries it excludes.",
+    "Address 9:101 directly rather than treating 9:100, 48:18, and 48:29 as unqualified endorsements of all companions."
+  ],
+  "submitted_at": "2026-12-30T07:36:12Z"
+}
