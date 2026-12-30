@@ -1,0 +1,33 @@
+{
+  "round": 3,
+  "side": "AGAINST",
+  "argument": "[Fact: concessions] FOR's round 2 makes two valid concessions I accept: an intuition's cultural origin does not by itself falsify it, and promulgating a duty institutionally is different from establishing that the duty exists. My dispute is whether FOR's new replies supply the missing establishment.\n\n[Interpretation: rebuttal to FOR's practice-of-justification reply] Locating reason inside the practice of demanding justification relocates, rather than removes, the normative premise. [Fact] Participation in that practice involves norms such as sincerity, counting the other as a claimant, and treating like cases alike. [Interpretation] Practical inconsistency therefore refutes a hypocritical participant, but yields only a conditional result: if one accepts those practice-norms, one cannot consistently deny standing to relevantly similar others. A strategic participant who uses justification instrumentally, or an agent willing to universalize permission to harm while accepting being harmed, commits no formal contradiction. Moreover, deciding which differences are relevant — species, vulnerability, reciprocity, rational capacity — is itself a moral judgment, so 'relevant similarity' cannot do the grounding work without importing the conclusion.\n\n[Interpretation: rebuttal to FOR's disagreement and core-convergence reply] FOR is right that disagreement alone proves fallibility, not universal ignorance. But convergence on gratuitous torture or betrayal is underdetermined: shared aversion to suffering, evolved sociality, and entrenched norms predict the same convergence without detection of objective moral truth. [Interpretation] There is also a selection problem: the 'core' is often identified retrospectively, after reflective agreement has formed, while historically central practices — torture to preserve order, betrayal of outsiders — were once placed in the contested margin or even the core of the permitted. Reason needs an ex ante criterion distinguishing reliable detection from socially stabilized aversion; corrigibility names that need without satisfying it.\n\n[Interpretation: rebuttal to FOR's obligation and Mu'tazili-trajectory reply] FOR says Ash'ari command needs a rational premise that the commander is just and Mu'tazili standards precede command. [Fact] Accurately stated, Ash'ari accounts predicate justice of God rather than measuring God by an independent husn/qubh standard, and Mu'tazili accounts embed rational apprehension in a wise and just God whose nature excludes evil. [Interpretation] Neither gives secular reason a free-standing standard: the first makes obligation depend on recognized divine address, the second on theological premises about divine wisdom. Contractualist 'unjustifiability to the burdened' likewise depends on which burdens count as reasonable grounds for rejection.\n\n[Interpretation: new deepening] FOR thus shows reason powerfully organizes shared valuing of agency and suffering, and exposes hypocrisy within it. [Fact] That conditional, practice-internal achievement is real. [Interpretation] It is not yet independent establishment of categorical, objective obligation for someone who rejects or exploits the practice.",
+  "evidence": [
+    {
+      "id": "R03-AGAINST-01",
+      "round": 3,
+      "side": "AGAINST",
+      "claim": "Convergence on core prohibitions is predicted by shared aversion and socialization as well as by moral realism, so convergence alone underdetermines objective detection.",
+      "source": "",
+      "status": "inference",
+      "review": null
+    },
+    {
+      "id": "R03-AGAINST-02",
+      "round": 3,
+      "side": "AGAINST",
+      "claim": "A strategic participant or a consistent agent willing to universalize permission to harm could avoid practical inconsistency while rejecting reciprocal standing.",
+      "source": "",
+      "status": "hypothetical",
+      "review": null
+    }
+  ],
+  "request_end": false,
+  "improvements": [
+    "I have not supplied a positive account of objective obligation without revelation; my case is mainly deflationary and conditional.",
+    "The underdetermination argument does not prove core moral judgments false, only that FOR has not excluded non-realist explanations of convergence.",
+    "A consistent egoist counterexample may strike readers as morally implausible even if formally consistent, and I rely on that formal gap.",
+    "I did not open external sources this round, so the evidence entries are inference and hypothetical rather than cited support."
+  ],
+  "submitted_at": "2026-12-30T06:13:23Z"
+}

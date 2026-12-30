@@ -1,0 +1,33 @@
+{
+  "round": 4,
+  "side": "FOR",
+  "argument": "[Fact: concessions] AGAINST's round 3 is right on three remaining points: practical inconsistency only conditionally refutes a participant and does not coerce a strategic user of justification or someone willing to universalize permission to harm; reasonable rejection and relevant similarity involve moral judgment, not value-free derivation; and Mu'tazili husn/qubh was historically embedded in belief in a wise, just God. I also accept persistent disagreement on lying to prevent murder and duties to future persons.\n\n[Interpretation: rebuttal to the practice-of-justification objection] This conditionality is AGAINST's strongest point, but proves too much if treated as fatal. [Fact] Prudential reasoning binds only someone pursuing ends, and logic compels only someone accepting inference. [Interpretation] Establishment here is constitutive: anyone deliberating, including the egoist, counts frustration of his own agency as a reason against an act. Reason asks, by his own relevance standard, why identical suffering, lost agency, and relied-upon deception count when he is burdened but not when another is. The strategic participant still relies on others' sincerity and claim-standing; that is not formal contradiction, but selective counting exposed by standards he already uses.\n\n[Interpretation: rebuttal to convergence underdetermination and the selection problem] Shared aversion explains why we notice suffering, not whether judgments tracking it are warranted; such skepticism overreaches. My ex ante criterion: a core case imposes severe, position-independent burdens — pain, lost agency, betrayal of justified reliance — for which no justification could be addressed to the burdened person herself, rather than merely endorsed by surrounding consensus. [Fact] Victims may complain, and majority approval is no answer to that complaint; burdens must be comparable under feasible alternatives. [Interpretation] Torture to preserve order fails this victim-addressed test even when once permitted; retrospective identification is corrigible detection, not mere invention.\n\n[Interpretation: rebuttal to the Ash'ari/Mu'tazili embedding objection] Historical embedding does not settle epistemic dependence. [Fact] Ash'ari justice is predicated of God, and Mu'tazili reason apprehends injustice and lying as bad. [Interpretation] In neither case does scripture supply the evidence by which deception or gratuitous harm is assessed; Mu'tazili assessment preceded and tested appeals to command. That shows rational assessment doing work revelation did not do.\n\n[Interpretation: established case] Reason establishes, fallibly and incompletely, a core: gratuitous cruelty and torture are wrong; deception and promise-breaking destroying justified reliance are wrong; and persons relevantly similar in suffering and agency have standing to demand justification owed to them. The route is constitutive consistency about agency, victim-addressed justifiability, and reflection on observable consequences — with no scriptural premise. Independence holds because none of those steps treats revelation as evidence, even if they do not refute every amoralist or yield a complete code.",
+  "evidence": [
+    {
+      "id": "R04-FOR-01",
+      "round": 4,
+      "side": "FOR",
+      "claim": "Gratuitous severe harm cannot be justified to the burdened victim by majority consensus alone; victim-addressed justifiability distinguishes core moral cases ex ante from historically permitted torture.",
+      "source": "Inference from deliberative agency, generic suffering/agency burdens, and comparative feasible alternatives argued in this debate",
+      "status": "inference",
+      "review": null
+    },
+    {
+      "id": "R04-FOR-02",
+      "round": 4,
+      "side": "FOR",
+      "claim": "Mu'tazili rational assessment of husn/qubh preceded testing of revealed claims, showing assessment was not using scripture as evidence for that assessment, despite its theological embedding.",
+      "source": "Inference from opponents' and proponents' accurately stated Mu'tazili/Ash'ari accounts in the debate packet",
+      "status": "inference",
+      "review": null
+    }
+  ],
+  "request_end": true,
+  "improvements": [
+    "FOR never refuted the fully consistent egoist or strategic participant on pain of circularity if 'relevant similarity' is asserted without defense; its agency-based relevance criterion (suffering, lost agency, justified reliance) needs fuller defense against species, reciprocity, and capacity exclusions.",
+    "The ex ante core criterion is stated mainly through victim-addressed justifiability; FOR gave no complete decision procedure for weighting conflicting burdens, hard cases like lying to prevent murder, or duties to future persons.",
+    "FOR relied on Mu'tazili precedent whose rationalism was theologically embedded in divine wisdom and justice; that supports epistemic independence of the assessment from scripture as evidence, but does not by itself prove a free-standing secular standard.",
+    "Convergence was argued to be better explained as corrigible detection than mere stabilized aversion, but FOR offered no empirical study separating detection from evolved sociality and entrenched norms."
+  ],
+  "submitted_at": "2026-12-30T06:13:52Z"
+}

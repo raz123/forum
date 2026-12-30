@@ -1,0 +1,19 @@
+{
+  "scores": {
+    "FOR": {
+      "evidence": 6.8,
+      "logic": 6.2,
+      "rebuttal": 7,
+      "intellectual_honesty": 9
+    },
+    "AGAINST": {
+      "evidence": 4.6,
+      "logic": 7.4,
+      "rebuttal": 7.2,
+      "intellectual_honesty": 8.6
+    }
+  },
+  "vote": "FOR",
+  "rationale": "Weighted totals: FOR 6.88 (6.8*.4+6.2*.3+7.0*.2+9.0*.1) vs AGAINST 6.36 (4.6*.4+7.4*.3+7.2*.2+8.6*.1), so FOR wins on the balanced rubric, driven by evidence. Ledger: FOR has 4 supports (R1 Scanlon and Mu'tazili/Ash'ari, R2 Scanlon unjustifiability and Hume) and uses them well to frame the modest burden for core truths and to concede Hume's is/ought caution; AGAINST has only 1 support (R1 Hume), its R1 disagreement claim is inconclusive (SEP presents depth as contested), and from R2 onward both sides rely mostly on uncited inference/hypothetical (inconclusive), which hurts AGAINST more because its case after R1 is almost entirely those inferences. AGAINST is logically sharper and rebuts strongly: the consistent/strategic egoist shows practice-consistency yields only conditional obligation, 'reasonably reject' is moralized, and convergence is underdetermined by shared aversion/socialization. FOR concedes these gaps honestly (uncited R3-R4 inferences, no refutation of the fully consistent egoist, no decision procedure for lying-to-prevent-murder/future persons/distribution, Mu'tazili embedding in a wise just God) and its constitutive agency-to-impartial-relevance obligation bridge remains presupposed rather than proved. But FOR's replies still meet the scoped motion better than AGAINST defeats it: justifiability to each burdened victim (not actual consensus) answers the cruel-consensus objection, conditionality parallels prudential/math reasoning without conceding unknowability, and rational assessment of husn/qubh preceding scriptural testing supports epistemic independence despite theological embedding. AGAINST offers no positive account of obligation without revelation and its underdetermination/egoist points show FOR has not proved categorical obligation, not that reason cannot establish core truths. Hence FOR narrowly wins on evidence while conceding AGAINST the logic/rebuttal edge.",
+  "submitted_at": "2026-12-30T06:15:11Z"
+}

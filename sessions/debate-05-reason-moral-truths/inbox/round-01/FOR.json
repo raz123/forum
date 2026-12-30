@@ -1,0 +1,32 @@
+{
+  "round": 1,
+  "side": "FOR",
+  "argument": "Fact (what must be shown): The motion requires neither a complete moral code nor refuting revelation. It requires that unaided inquiry — logic, reflection on consequences, and shared observation, without scripture or prophecy as evidence — sufficiently justify knowing some objective moral truths, independent of mere opinion or convention.\n\nInterpretation (my claim): Reason meets that modest burden for core truths about what we owe one another, and that suffices for the motion.\n\nFirst, agency and consistency. Anyone who demands reasons, objects to harm, or holds another to a promise already treats persons as beings to whom justification is owed. Claiming that standing for oneself while arbitrarily denying it to relevantly similar others is inconsistent. Reason can therefore establish that gratuitous harm is wrong, relied-upon promises must generally be kept, and persons may not be used merely as tools, because principles licensing those acts cannot be justified to the person burdened.\n\nFact: Scanlonian contractualism captures this method: an act is wrong if disallowed by principles no one could reasonably reject as a basis for informed, unforced, general agreement [1]. Interpretation: we can test principles publicly, comparing individuals' reasons and observable burdens — pain, lost agency, broken trust — without appealing to revelation.\n\nSecond, consequences converge. Observation shows some practices reliably destroy agency and cooperation while others sustain them. Reason can know needlessly inflicting severe suffering, undermining trust by deception, and breaking relied-upon commitments are genuinely wrong, and protecting others from comparable harm is required. These harms are intersubjectively observable; denying them while demanding protection for oneself defeats one's own complaint.\n\nOpposing traditions, accurately stated: Mu'tazilites held reason can know moral right and wrong (al-husn wa-l-qubh) because goodness/badness are objective, tied to benefit/harm, independent of mere command [2]. Ash'arites denied inherent moral properties, held standards depend on God's command, objected that binding God limits omnipotence, and stressed cognitive limits [2]. Interpretation: I concede those limits in hard cases, but they do not show reason knows nothing. If commanded acts are good because they track benefit, harm, and justifiability, reason already tracks the standards; if goodness were bare command, praise and obligation lose rational content beyond power. Both traditions themselves argue rationally about benefit, harm, and justice.\n\nConclusion: Reason need not answer everything to establish something objective. Via agency, consistency, contractualist justifiability, and observable consequences, it establishes core moral truths without revelation. That satisfies the motion as scoped.",
+  "evidence": [
+    {
+      "id": "R01-FOR-01",
+      "round": 1,
+      "side": "FOR",
+      "claim": "Scanlon's contractualism defines wrongness by principles no one could reasonably reject as a basis for informed, unforced, general agreement.",
+      "source": "https://plato.stanford.edu/entries/contractualism/",
+      "status": "cited",
+      "review": null
+    },
+    {
+      "id": "R01-FOR-02",
+      "round": 1,
+      "side": "FOR",
+      "claim": "Mu'tazilites held reason can know husn/qubh as objective benefit/harm independent of mere command, while Ash'arites denied inherent moral properties, made standards depend on God's command, and worried this would limit omnipotence and that human cognition is limited.",
+      "source": "https://plato.stanford.edu/entries/arabic-islamic-religion/",
+      "status": "cited",
+      "review": null
+    }
+  ],
+  "request_end": false,
+  "improvements": [
+    "The contractualist move presupposes that justifiability to others matters; a determined amoralist who rejects that premise may press a circularity or is-ought challenge I have not fully answered here.",
+    "My case securely covers mainly core negative and cooperative duties (avoid gratuitous harm, keep relied-upon promises, do not merely use persons); it does not by itself settle contested positive duties, distributive questions, or hard cases where burdens conflict.",
+    "Persistent moral disagreement and cognitive bias show reason is fallible in application, so 'establish' must be read as sufficient justification for core truths, not infallibility or universal actual agreement."
+  ],
+  "submitted_at": "2026-12-30T06:12:25Z"
+}

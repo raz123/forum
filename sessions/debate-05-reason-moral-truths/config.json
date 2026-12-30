@@ -1,0 +1,15 @@
+{
+  "motion": "Reason can independently establish moral truths without divine revelation.",
+  "rounds": 4,
+  "rubric": "balanced",
+  "weights": {
+    "evidence": 0.4,
+    "logic": 0.3,
+    "rebuttal": 0.2,
+    "intellectual_honesty": 0.1
+  },
+  "scope": "Reason: unaided human rational inquiry (logic, reflection on consequences, shared empirical observation) that does not treat revealed scripture or prophecy as evidence. Moral truths: objective moral propositions (some acts genuinely right/wrong/obligatory independent of opinion or convention). Establish: provide sufficient justification to know such truths, not mere speculation. Out of scope: whether revelation exists; whether reason can refute revelation; political enforcement. Represent theological traditions accurately (e.g. Ash'ari divine-command vs Mu'tazili rationalist accounts of husn/qubh in Islamic theology; secular ethics likewise) — no caricatures.",
+  "instructions": "Substantive argument. Round 2+ directly rebut opponent's previous argument by name and concede valid points. Evidence max 2 entries/round, status enum exactly cited|hypothetical|inference|unsupported; cited only if URL actually opened this session and supports the specific claim. Distinguish fact/interpretation. request_end=false unless genuinely exhausted after round 2; round 4 is final so set true there. improvements[]: honest weaknesses of your case.",
+  "created_at": "2026-12-30T06:11:41Z",
+  "config_hash": "47f4d310c84d6c802acdb8876f1e01599eba3037b4ab53298e2c283fb62f9e34"
+}

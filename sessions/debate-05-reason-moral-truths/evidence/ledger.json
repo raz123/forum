@@ -1,0 +1,230 @@
+{
+  "entries": [
+    {
+      "id": "R01-FOR-01",
+      "round": 1,
+      "side": "FOR",
+      "claim": "Scanlon's contractualism defines wrongness by principles no one could reasonably reject as a basis for informed, unforced, general agreement.",
+      "source": "https://plato.stanford.edu/entries/contractualism/",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://plato.stanford.edu/entries/contractualism/",
+        "note": "SEP quotes Scanlon (1998, p.153): an act is wrong if disallowed by principles no one could reasonably reject as a basis for informed, unforced, general agreement, matching the claim wording.",
+        "reviewed_at": "2026-12-30T06:14:44Z"
+      }
+    },
+    {
+      "id": "R01-FOR-02",
+      "round": 1,
+      "side": "FOR",
+      "claim": "Mu'tazilites held reason can know husn/qubh as objective benefit/harm independent of mere command, while Ash'arites denied inherent moral properties, made standards depend on God's command, and worried this would limit omnipotence and that human cognition is limited.",
+      "source": "https://plato.stanford.edu/entries/arabic-islamic-religion/",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://plato.stanford.edu/entries/arabic-islamic-religion/",
+        "note": "SEP states Muʿtazilites held reason can know objectively good/bad tied to benefit/harm independent of mere divine command, while Ashʿarites denied inherent properties, made standards depend on God’s command, objected this would limit God’s omnipotence, and cited limits of human cognition.",
+        "reviewed_at": "2026-12-30T06:14:44Z"
+      }
+    },
+    {
+      "id": "R01-AGAINST-01",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "Hume argued moral distinctions are not derived from reason alone; reason discovers facts but moral judgment requires approbation/sentiment, while rationalists like Clarke held obligation grounded in requirements of reason.",
+      "source": "https://plato.stanford.edu/entries/hume-moral/",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://plato.stanford.edu/entries/hume-moral/",
+        "note": "SEP lists Hume’s theses that moral distinctions are not derived from reason and are derived from approbation/disapprobation sentiments of spectators, and states reason discovers facts but is insufficient without sentiment, against rationalists such as Clarke who grounded obligation in requirements of reason.",
+        "reviewed_at": "2026-12-30T06:14:44Z"
+      }
+    },
+    {
+      "id": "R01-AGAINST-02",
+      "round": 1,
+      "side": "AGAINST",
+      "claim": "Moral realists disagree among themselves about which moral claims are true and what makes them true, and moral disagreement is widespread and deep.",
+      "source": "https://plato.stanford.edu/entries/moral-realism/",
+      "status": "cited",
+      "review": {
+        "outcome": "inconclusive",
+        "source": "https://plato.stanford.edu/entries/moral-realism/",
+        "note": "SEP verbatim states moral realists disagree among themselves about which moral claims are true and what makes them true, and calls disagreement widespread, but presents depth as contested among realists (some say not very deep, others sometimes fundamental), so the full widespread-and-deep claim is only partially established.",
+        "reviewed_at": "2026-12-30T06:14:44Z"
+      }
+    },
+    {
+      "id": "R02-FOR-01",
+      "round": 2,
+      "side": "FOR",
+      "claim": "Scanlon's contractualism defines a wrong act as one disallowed by principles no one could reasonably reject as a basis for informed, unforced, general agreement, equating wrongness with unjustifiability to others.",
+      "source": "https://plato.stanford.edu/entries/contractualism/",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://plato.stanford.edu/entries/contractualism/",
+        "note": "SEP quotes Scanlon’s definition above and states wrongness is unjustifiability: wrong acts cannot be justified to others, matching both the definition and the unjustifiability-to-others gloss.",
+        "reviewed_at": "2026-12-30T06:14:44Z"
+      }
+    },
+    {
+      "id": "R02-FOR-02",
+      "round": 2,
+      "side": "FOR",
+      "claim": "Hume held reason alone cannot yield moral distinctions; facts must trigger approbation or disapprobation by moral sentiment in a spectator.",
+      "source": "https://plato.stanford.edu/entries/hume-moral/",
+      "status": "cited",
+      "review": {
+        "outcome": "supports",
+        "source": "https://plato.stanford.edu/entries/hume-moral/",
+        "note": "SEP states Hume held reason alone is insufficient to yield virtuous/vicious judgment and that known facts must trigger approbation/disapprobation by moral sentiment/taste in a spectator.",
+        "reviewed_at": "2026-12-30T06:14:44Z"
+      }
+    },
+    {
+      "id": "R02-AGAINST-01",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "A consistent agent who claims no justifiability standing for herself generates no performative contradiction while harming others, so agency-consistency alone does not entail objective wrongness without an added equal-standing premise.",
+      "source": "",
+      "status": "inference",
+      "review": {
+        "outcome": "inconclusive",
+        "source": "No external source cited (inference/hypothetical), so the claim is not independently verified.",
+        "note": "",
+        "reviewed_at": "2026-12-30T06:14:44Z"
+      }
+    },
+    {
+      "id": "R02-AGAINST-02",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "Mu'tazili grounding of husn/qubh in 'Abd al-Jabbar presupposes a wise and just God who must not command evil, rather than unaided secular reason independent of theological premises.",
+      "source": "",
+      "status": "inference",
+      "review": {
+        "outcome": "inconclusive",
+        "source": "No external source cited (inference/hypothetical), so the claim is not independently verified.",
+        "note": "",
+        "reviewed_at": "2026-12-30T06:14:44Z"
+      }
+    },
+    {
+      "id": "R03-FOR-01",
+      "round": 3,
+      "side": "FOR",
+      "claim": "Valuing one's own agency is presupposed in deliberation itself, so extending its relevance consistently is a constitutive bridge rather than an imported intuition, except against an agent who exits justification entirely.",
+      "source": "Conceptual argument developed in this round; no external citation claimed",
+      "status": "inference",
+      "review": {
+        "outcome": "inconclusive",
+        "source": "No external source cited (inference/hypothetical), so the claim is not independently verified.",
+        "note": "",
+        "reviewed_at": "2026-12-30T06:14:44Z"
+      }
+    },
+    {
+      "id": "R03-FOR-02",
+      "round": 3,
+      "side": "FOR",
+      "claim": "Justifiability to each burdened person, assessed by generic burdens such as severe pain, lost agency, and betrayed reliance, excludes principles endorsed by a cruel consensus or formed through adaptive preferences.",
+      "source": "Conceptual argument developed in this round; no external citation claimed",
+      "status": "inference",
+      "review": {
+        "outcome": "inconclusive",
+        "source": "No external source cited (inference/hypothetical), so the claim is not independently verified.",
+        "note": "",
+        "reviewed_at": "2026-12-30T06:14:44Z"
+      }
+    },
+    {
+      "id": "R03-AGAINST-01",
+      "round": 3,
+      "side": "AGAINST",
+      "claim": "Convergence on core prohibitions is predicted by shared aversion and socialization as well as by moral realism, so convergence alone underdetermines objective detection.",
+      "source": "",
+      "status": "inference",
+      "review": {
+        "outcome": "inconclusive",
+        "source": "No external source cited (inference/hypothetical), so the claim is not independently verified.",
+        "note": "",
+        "reviewed_at": "2026-12-30T06:14:44Z"
+      }
+    },
+    {
+      "id": "R03-AGAINST-02",
+      "round": 3,
+      "side": "AGAINST",
+      "claim": "A strategic participant or a consistent agent willing to universalize permission to harm could avoid practical inconsistency while rejecting reciprocal standing.",
+      "source": "",
+      "status": "hypothetical",
+      "review": {
+        "outcome": "inconclusive",
+        "source": "No external source cited (inference/hypothetical), so the claim is not independently verified.",
+        "note": "",
+        "reviewed_at": "2026-12-30T06:14:44Z"
+      }
+    },
+    {
+      "id": "R04-FOR-01",
+      "round": 4,
+      "side": "FOR",
+      "claim": "Gratuitous severe harm cannot be justified to the burdened victim by majority consensus alone; victim-addressed justifiability distinguishes core moral cases ex ante from historically permitted torture.",
+      "source": "Inference from deliberative agency, generic suffering/agency burdens, and comparative feasible alternatives argued in this debate",
+      "status": "inference",
+      "review": {
+        "outcome": "inconclusive",
+        "source": "No external source cited (inference/hypothetical), so the claim is not independently verified.",
+        "note": "",
+        "reviewed_at": "2026-12-30T06:14:44Z"
+      }
+    },
+    {
+      "id": "R04-FOR-02",
+      "round": 4,
+      "side": "FOR",
+      "claim": "Mu'tazili rational assessment of husn/qubh preceded testing of revealed claims, showing assessment was not using scripture as evidence for that assessment, despite its theological embedding.",
+      "source": "Inference from opponents' and proponents' accurately stated Mu'tazili/Ash'ari accounts in the debate packet",
+      "status": "inference",
+      "review": {
+        "outcome": "inconclusive",
+        "source": "No external source cited (inference/hypothetical), so the claim is not independently verified.",
+        "note": "",
+        "reviewed_at": "2026-12-30T06:14:44Z"
+      }
+    },
+    {
+      "id": "R04-AGAINST-01",
+      "round": 4,
+      "side": "AGAINST",
+      "claim": "[Interpretation] FOR's constitutive extension from valuing one's own agency presupposes impartial relevance; prudential reasons for the agent do not by themselves give the victim equal claim-standing.",
+      "source": "",
+      "status": "inference",
+      "review": {
+        "outcome": "inconclusive",
+        "source": "No external source cited (inference/hypothetical), so the claim is not independently verified.",
+        "note": "",
+        "reviewed_at": "2026-12-30T06:14:44Z"
+      }
+    },
+    {
+      "id": "R04-AGAINST-02",
+      "round": 4,
+      "side": "AGAINST",
+      "claim": "[Hypothetical] A consistent egoist or strategic participant who accepts being harmed under a universal permission, or uses justification instrumentally, illustrates practice-internal consistency without categorical obligation to others.",
+      "source": "",
+      "status": "hypothetical",
+      "review": {
+        "outcome": "inconclusive",
+        "source": "No external source cited (inference/hypothetical), so the claim is not independently verified.",
+        "note": "",
+        "reviewed_at": "2026-12-30T06:14:44Z"
+      }
+    }
+  ],
+  "frozen": true,
+  "frozen_at": "2026-12-30T06:14:44Z"
+}

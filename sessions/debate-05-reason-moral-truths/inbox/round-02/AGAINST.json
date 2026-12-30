@@ -1,0 +1,33 @@
+{
+  "round": 2,
+  "side": "AGAINST",
+  "argument": "[Fact] FOR's round 1 case has four named moves: (1) a modest burden — reason need establish only some core objective truths, not a complete code; (2) agency-and-consistency — demanding justification for oneself while denying it to similar others is inconsistent; (3) Scanlonian contractualism — wrongness is reasonable rejectability by informed, unforced equals; (4) convergent consequences — observable suffering, lost agency, and broken trust show gratuitous harm, deception, and promise-breaking are wrong. [Interpretation] I concede valid points: the Mu'tazili/Ash'ari summary is broadly accurate, hard-case incompleteness alone would not prove reason knows nothing, and observable harms are real facts.\n\n[Interpretation] Rebuttal to (2): performative inconsistency refutes only a complainant who claims standing for herself. A consistent egoist, or someone willing both to use and be used, commits no contradiction, yet the act does not become permissible. Consistency establishes wrongness only given the further normative premise that similar persons owe one another justifiability — the conclusion in disguise, not logic alone.\n\n[Interpretation] Rebuttal to (3): 'reasonably reject' is moralized. Whether a burden grounds reasonable rejection depends on prior judgments about which interests count equally and their weight. Unforced agreement also does not track truth: informed people can converge on cruelty or hierarchy, especially where adaptive preferences form. FOR needs objectivity to exclude principles victims could not reasonably accept but contractors might.\n\n[Interpretation] Rebuttal to (4) and FOR's dilemma about command: pain, destroyed cooperation, and benefit tracking give prudential reasons reason knows well. But 'this frustrates agency' becomes 'objectively obligatory not to do this, whatever anyone endorses' only with a bridge premise — suffering ought to be prevented, agency ought to be respected — that observation does not supply. This repairs my round 1 is/ought point against FOR's strongest examples. Likewise Mu'tazili husn/qubh was not secular reason floating free: 'Abd al-Jabbar embeds rational apprehension in a wise, just God who must not command evil. That presupposes theological premises about divine justice, not independence from revelation's framework.\n\n[Fact] Reflective disagreement persists among Scanlonians, consequentialists, and contractarians sharing these factual premises, over lying to prevent murder and duties to future persons. [Interpretation] That persistence suggests the bridge premises are intuitions formed by tradition and temperament, which reason systematizes. I do not claim the Ash'ari alternative is thereby proved; I claim FOR shows reason makes core judgments compelling from within shared valuing of agency and suffering, not that it establishes their objective obligatory status without importing those values.",
+  "evidence": [
+    {
+      "id": "R02-AGAINST-01",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "A consistent agent who claims no justifiability standing for herself generates no performative contradiction while harming others, so agency-consistency alone does not entail objective wrongness without an added equal-standing premise.",
+      "source": "",
+      "status": "inference",
+      "review": null
+    },
+    {
+      "id": "R02-AGAINST-02",
+      "round": 2,
+      "side": "AGAINST",
+      "claim": "Mu'tazili grounding of husn/qubh in 'Abd al-Jabbar presupposes a wise and just God who must not command evil, rather than unaided secular reason independent of theological premises.",
+      "source": "",
+      "status": "inference",
+      "review": null
+    }
+  ],
+  "request_end": false,
+  "improvements": [
+    "My is/ought bridge-premise argument risks proving too much: it applies equally to any naturalistic grounding, including appeals I might favor, and I have not shown the bridge premise could not itself be rationally warranted.",
+    "Persistent disagreement is symmetric and may reflect cognitive limits and bias rather than absence of moral truth; FOR is right that disagreement alone does not refute the modest-burden claim.",
+    "I rely on the Mu'tazili embedding in divine justice without fully showing that theological embedding defeats independence under the packet scope, since FOR can reply reason still does the moral knowing.",
+    "I have not answered a sophisticated constitutivist who argues agency itself constitutively commits participants to equal justifiability; my egoist counterexample needs more defense against that view."
+  ],
+  "submitted_at": "2026-12-30T06:12:51Z"
+}

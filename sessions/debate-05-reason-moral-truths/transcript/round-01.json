@@ -1,0 +1,70 @@
+{
+  "round": 1,
+  "submissions": [
+    {
+      "round": 1,
+      "side": "FOR",
+      "argument": "Fact (what must be shown): The motion requires neither a complete moral code nor refuting revelation. It requires that unaided inquiry — logic, reflection on consequences, and shared observation, without scripture or prophecy as evidence — sufficiently justify knowing some objective moral truths, independent of mere opinion or convention.\n\nInterpretation (my claim): Reason meets that modest burden for core truths about what we owe one another, and that suffices for the motion.\n\nFirst, agency and consistency. Anyone who demands reasons, objects to harm, or holds another to a promise already treats persons as beings to whom justification is owed. Claiming that standing for oneself while arbitrarily denying it to relevantly similar others is inconsistent. Reason can therefore establish that gratuitous harm is wrong, relied-upon promises must generally be kept, and persons may not be used merely as tools, because principles licensing those acts cannot be justified to the person burdened.\n\nFact: Scanlonian contractualism captures this method: an act is wrong if disallowed by principles no one could reasonably reject as a basis for informed, unforced, general agreement [1]. Interpretation: we can test principles publicly, comparing individuals' reasons and observable burdens — pain, lost agency, broken trust — without appealing to revelation.\n\nSecond, consequences converge. Observation shows some practices reliably destroy agency and cooperation while others sustain them. Reason can know needlessly inflicting severe suffering, undermining trust by deception, and breaking relied-upon commitments are genuinely wrong, and protecting others from comparable harm is required. These harms are intersubjectively observable; denying them while demanding protection for oneself defeats one's own complaint.\n\nOpposing traditions, accurately stated: Mu'tazilites held reason can know moral right and wrong (al-husn wa-l-qubh) because goodness/badness are objective, tied to benefit/harm, independent of mere command [2]. Ash'arites denied inherent moral properties, held standards depend on God's command, objected that binding God limits omnipotence, and stressed cognitive limits [2]. Interpretation: I concede those limits in hard cases, but they do not show reason knows nothing. If commanded acts are good because they track benefit, harm, and justifiability, reason already tracks the standards; if goodness were bare command, praise and obligation lose rational content beyond power. Both traditions themselves argue rationally about benefit, harm, and justice.\n\nConclusion: Reason need not answer everything to establish something objective. Via agency, consistency, contractualist justifiability, and observable consequences, it establishes core moral truths without revelation. That satisfies the motion as scoped.",
+      "evidence": [
+        {
+          "id": "R01-FOR-01",
+          "round": 1,
+          "side": "FOR",
+          "claim": "Scanlon's contractualism defines wrongness by principles no one could reasonably reject as a basis for informed, unforced, general agreement.",
+          "source": "https://plato.stanford.edu/entries/contractualism/",
+          "status": "cited",
+          "review": null
+        },
+        {
+          "id": "R01-FOR-02",
+          "round": 1,
+          "side": "FOR",
+          "claim": "Mu'tazilites held reason can know husn/qubh as objective benefit/harm independent of mere command, while Ash'arites denied inherent moral properties, made standards depend on God's command, and worried this would limit omnipotence and that human cognition is limited.",
+          "source": "https://plato.stanford.edu/entries/arabic-islamic-religion/",
+          "status": "cited",
+          "review": null
+        }
+      ],
+      "request_end": false,
+      "improvements": [
+        "The contractualist move presupposes that justifiability to others matters; a determined amoralist who rejects that premise may press a circularity or is-ought challenge I have not fully answered here.",
+        "My case securely covers mainly core negative and cooperative duties (avoid gratuitous harm, keep relied-upon promises, do not merely use persons); it does not by itself settle contested positive duties, distributive questions, or hard cases where burdens conflict.",
+        "Persistent moral disagreement and cognitive bias show reason is fallible in application, so 'establish' must be read as sufficient justification for core truths, not infallibility or universal actual agreement."
+      ],
+      "submitted_at": "2026-12-30T06:12:25Z"
+    },
+    {
+      "round": 1,
+      "side": "AGAINST",
+      "argument": "[Fact: framing] The motion claims unaided reason — logic, reflection on consequences, and shared empirical observation, without treating scripture or prophecy as evidence — can sufficiently justify objective moral truths. [Interpretation] In the packet scope, 'establish' means sufficient justification to know, not merely to speculate plausibly.\n\nThe rationalist case deserves its strongest form. [Fact] Al-Qadi 'Abd al-Jabbar and other Mu'tazilite theologians held that a person at the age of discernment is accountable for believing that God exists and is just, sends messengers, and calls for a morally good life; Mu'tazili accounts of husn and qubh (goodness and badness) treat injustice and lying as recognizably bad, so a wise and just God would not command evil. [Fact] Secular rationalists such as Clarke likewise held that moral standards are requirements of reason, and contemporary secular rationalists appeal to universalizability, rational agency, or basic human flourishing. [Interpretation] These views show reason can generate compelling moral hypotheses. They do not show it independently establishes them.\n\nFirst, the is/ought gap. [Fact] Hume argued moral distinctions are not derived from reason alone: reason discovers facts and means, but a judgment of virtue follows when those facts trigger approbation in a spectator. [Interpretation] From 'this causes suffering' or 'this maxim universalizes badly' one still needs a normative premise — suffering ought to be prevented, rational agents ought to be respected — that unaided description does not supply without importing an intuition about value or obligation.\n\nSecond, disagreement among reflective reasoners is deep, not merely verbal. [Fact] Moral realists disagree among themselves about which moral claims are true and what makes them true. [Interpretation] Persistent disagreement on lying to prevent murder, distributive duties, and the status of future persons, even after factual agreement, is symmetric: each side can blame the other's culture or bias, which undermines any claim that unaided reason, by itself, has settled the matter.\n\nThird, reason's starting intuitions are contingent. [Interpretation] Priors about harm, autonomy, purity, hierarchy, and desert vary with formation and culture, and reason is strongest at drawing consequences from premises it did not neutrally certify.\n\nFinally, obligation itself needs grounding. [Interpretation] Even if reason ranks acts as beneficial or fitting, 'bound to obey' requires more than usefulness. Ash'ari accounts locate obligation in divine command; Mu'tazili accounts locate it in rational apprehension of divine justice, yet move on to testing an alleged prophet. [Interpretation] That trajectory concedes my point: to specify, promulgate, and bind a moral law for most people requires tradition or revelation, not isolated reason. Reason assists moral judgment; alone it does not establish objective moral truth.",
+      "evidence": [
+        {
+          "id": "R01-AGAINST-01",
+          "round": 1,
+          "side": "AGAINST",
+          "claim": "Hume argued moral distinctions are not derived from reason alone; reason discovers facts but moral judgment requires approbation/sentiment, while rationalists like Clarke held obligation grounded in requirements of reason.",
+          "source": "https://plato.stanford.edu/entries/hume-moral/",
+          "status": "cited",
+          "review": null
+        },
+        {
+          "id": "R01-AGAINST-02",
+          "round": 1,
+          "side": "AGAINST",
+          "claim": "Moral realists disagree among themselves about which moral claims are true and what makes them true, and moral disagreement is widespread and deep.",
+          "source": "https://plato.stanford.edu/entries/moral-realism/",
+          "status": "cited",
+          "review": null
+        }
+      ],
+      "request_end": false,
+      "improvements": [
+        "The is/ought argument does not by itself refute constructivist rationalists (e.g. Kantian or contractarian) who claim normative premises are constitutive of rational agency rather than derived from facts.",
+        "Deep disagreement also occurs in science, law, and philosophy, so disagreement shows difficulty and lack of settlement, not strictly impossibility of rational establishment in principle.",
+        "Appealing to revelation/tradition to ground obligation leaves unresolved which tradition and how its authority is verified without circularity, a problem the scope excludes resolving here.",
+        "Core Mu'tazili examples such as the badness of injustice may be more widely and stably knowable than my contingent-intuition argument admits, allowing a modest rationalist core."
+      ],
+      "submitted_at": "2026-12-30T06:12:25Z"
+    }
+  ]
+}

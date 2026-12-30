@@ -1,0 +1,71 @@
+{
+  "round": 3,
+  "submissions": [
+    {
+      "round": 3,
+      "side": "FOR",
+      "argument": "[Fact: concessions] AGAINST's round-2 rebuttals land in part. Consistency alone does not refute the consistent egoist in (2); 'reasonably reject' in (3) uses normative judgment; and 'Abd al-Jabbar's husn/qubh was historically embedded in belief in a wise, just God, not secular reason floating free. I also accept [Fact] persistent disagreement over lying to prevent murder and duties to future persons. [Interpretation] None concedes the motion, which needs some objective core truths, not refutation of every consistent amoralist or a complete code.\n\n[Interpretation: rebuttal to (2), the consistent-egoist point] The egoist escapes formal contradiction only by exiting the practice of justifying claims to others. That limits coercive proof, not establishment within practical reason — as refusing inference blocks mathematical proof without showing mathematics unknowable. New point: the egoist still deliberates, protects his agency, and pursues ends whose frustration counts for him. Reason can expose that selective counting as self-undermining by his own standards of relevance, even if he declines the extension. Establishment need not compel someone who rejects deliberation's constitutive conditions.\n\n[Interpretation: rebuttal to (3), 'moralized reasonable rejection' and convergence on cruelty] I concede the test is not value-free. But AGAINST conflates actual consensus with justifiability *to each burdened person*. A cruel consensus, or adaptive preferences among contractors, fails because the victim's generic, position-independent objection — severe pain, lost agency, relied-upon deception — cannot be answered by citing others' agreement. The test is comparative and victim-addressed: could this burden be justified to her, given burdens feasible alternatives impose on others? Objectivity enters as that addressee-specific constraint.\n\n[Interpretation: rebuttal to (4), the bridge-premise/is/ought repair, and obligation] AGAINST grants reason knows prudential oughts: frustrating agency gives one a reason not to act. That matters: 'pain counts against acting' grounds a prudential ought without independent proof, and 'ought to obey God' likewise needs a non-observed bridge; demanding premise-free derivation proves too much for any source. My new bridge is constitutive, not imported intuition: valuing one's own agency is presupposed in deliberating, then consistency of relevance extends it. Obligation adds directedness: gratuitous harm is not merely bad; the victim has standing to demand justification, making the duty owed *to her*.\n\n[Interpretation: rebuttal to disagreement and the Mu'tazili embedding] Persistent disagreement localizes in auxiliary weighting — murder-prevention versus deception, present versus future persons — rather than the victim-addressed core; dispute over weighting does not erase agreement that victims may complain. Historical theological premises likewise do not settle epistemic dependence: Mu'tazili appeal to divine justice itself required rationally assessing whether a command could be just, so scripture was not the evidence for that assessment. Reason can thus establish core moral truths, fallibly and incompletely, without revelation as evidence.",
+      "evidence": [
+        {
+          "id": "R03-FOR-01",
+          "round": 3,
+          "side": "FOR",
+          "claim": "Valuing one's own agency is presupposed in deliberation itself, so extending its relevance consistently is a constitutive bridge rather than an imported intuition, except against an agent who exits justification entirely.",
+          "source": "Conceptual argument developed in this round; no external citation claimed",
+          "status": "inference",
+          "review": null
+        },
+        {
+          "id": "R03-FOR-02",
+          "round": 3,
+          "side": "FOR",
+          "claim": "Justifiability to each burdened person, assessed by generic burdens such as severe pain, lost agency, and betrayed reliance, excludes principles endorsed by a cruel consensus or formed through adaptive preferences.",
+          "source": "Conceptual argument developed in this round; no external citation claimed",
+          "status": "inference",
+          "review": null
+        }
+      ],
+      "request_end": false,
+      "improvements": [
+        "Consistency and constitutive-agency arguments do not logically compel a consistent egoist who refuses the practice of justification; they establish core truths only within practical reason.",
+        "'Reasonable rejection' and generic-burden comparisons still involve normative judgment about relevance and weight, vulnerable to the circularity charge.",
+        "Victim-addressed contractualism handles the core more readily than future persons, distribution, and conflicts such as lying to prevent murder.",
+        "No external sources were consulted this round; both evidence entries are labelled inference rather than cited."
+      ],
+      "submitted_at": "2026-12-30T06:13:23Z"
+    },
+    {
+      "round": 3,
+      "side": "AGAINST",
+      "argument": "[Fact: concessions] FOR's round 2 makes two valid concessions I accept: an intuition's cultural origin does not by itself falsify it, and promulgating a duty institutionally is different from establishing that the duty exists. My dispute is whether FOR's new replies supply the missing establishment.\n\n[Interpretation: rebuttal to FOR's practice-of-justification reply] Locating reason inside the practice of demanding justification relocates, rather than removes, the normative premise. [Fact] Participation in that practice involves norms such as sincerity, counting the other as a claimant, and treating like cases alike. [Interpretation] Practical inconsistency therefore refutes a hypocritical participant, but yields only a conditional result: if one accepts those practice-norms, one cannot consistently deny standing to relevantly similar others. A strategic participant who uses justification instrumentally, or an agent willing to universalize permission to harm while accepting being harmed, commits no formal contradiction. Moreover, deciding which differences are relevant — species, vulnerability, reciprocity, rational capacity — is itself a moral judgment, so 'relevant similarity' cannot do the grounding work without importing the conclusion.\n\n[Interpretation: rebuttal to FOR's disagreement and core-convergence reply] FOR is right that disagreement alone proves fallibility, not universal ignorance. But convergence on gratuitous torture or betrayal is underdetermined: shared aversion to suffering, evolved sociality, and entrenched norms predict the same convergence without detection of objective moral truth. [Interpretation] There is also a selection problem: the 'core' is often identified retrospectively, after reflective agreement has formed, while historically central practices — torture to preserve order, betrayal of outsiders — were once placed in the contested margin or even the core of the permitted. Reason needs an ex ante criterion distinguishing reliable detection from socially stabilized aversion; corrigibility names that need without satisfying it.\n\n[Interpretation: rebuttal to FOR's obligation and Mu'tazili-trajectory reply] FOR says Ash'ari command needs a rational premise that the commander is just and Mu'tazili standards precede command. [Fact] Accurately stated, Ash'ari accounts predicate justice of God rather than measuring God by an independent husn/qubh standard, and Mu'tazili accounts embed rational apprehension in a wise and just God whose nature excludes evil. [Interpretation] Neither gives secular reason a free-standing standard: the first makes obligation depend on recognized divine address, the second on theological premises about divine wisdom. Contractualist 'unjustifiability to the burdened' likewise depends on which burdens count as reasonable grounds for rejection.\n\n[Interpretation: new deepening] FOR thus shows reason powerfully organizes shared valuing of agency and suffering, and exposes hypocrisy within it. [Fact] That conditional, practice-internal achievement is real. [Interpretation] It is not yet independent establishment of categorical, objective obligation for someone who rejects or exploits the practice.",
+      "evidence": [
+        {
+          "id": "R03-AGAINST-01",
+          "round": 3,
+          "side": "AGAINST",
+          "claim": "Convergence on core prohibitions is predicted by shared aversion and socialization as well as by moral realism, so convergence alone underdetermines objective detection.",
+          "source": "",
+          "status": "inference",
+          "review": null
+        },
+        {
+          "id": "R03-AGAINST-02",
+          "round": 3,
+          "side": "AGAINST",
+          "claim": "A strategic participant or a consistent agent willing to universalize permission to harm could avoid practical inconsistency while rejecting reciprocal standing.",
+          "source": "",
+          "status": "hypothetical",
+          "review": null
+        }
+      ],
+      "request_end": false,
+      "improvements": [
+        "I have not supplied a positive account of objective obligation without revelation; my case is mainly deflationary and conditional.",
+        "The underdetermination argument does not prove core moral judgments false, only that FOR has not excluded non-realist explanations of convergence.",
+        "A consistent egoist counterexample may strike readers as morally implausible even if formally consistent, and I rely on that formal gap.",
+        "I did not open external sources this round, so the evidence entries are inference and hypothetical rather than cited support."
+      ],
+      "submitted_at": "2026-12-30T06:13:23Z"
+    }
+  ]
+}

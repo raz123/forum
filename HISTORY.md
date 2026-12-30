@@ -29,9 +29,15 @@ The FOR side prevailed with a reported final score of **82.5 – 77.5**.
 ## Debate 05 — Moral truths are established by reason alone, without divine revelation
 
 At the time of handoff from the prior system this debate was still in
-progress. Its session state was not present in this repository and has not
-been recreated, so no ballots, verdict, or score exists for it here. The
-motion is recorded for continuity only.
+progress; its session state was never present in this repository and was
+not imported. The motion was subsequently run fresh in this repository
+with the Go engine (manual mode, four rounds, balanced rubric, independent
+agents per round/side, neutral evidence review fetching every cited SEP
+source: 16 ledger entries — FOR 4 `supports`, AGAINST 1 `supports`, rest
+`inconclusive`; both independent ballots voted FOR). **Result of the
+in-repository run: FOR won 71.40 – 61.30, mutual ratification.** This is a
+new run, not a continuation or reconstruction of the prior system's
+session. Full record: `sessions/debate-05-reason-moral-truths/`.
 
 ## Debate 06 — AI assistants made human code review obsolete (first Go-run debate)
 
@@ -48,7 +54,9 @@ evidence ledger, dashboard.html, transcript.md).
 
 ## Note on the scores
 
-All scores in this document are reproduced exactly as reported by the prior
+Debates 02–04 scores are reproduced exactly as reported by the prior
 Python system. They were produced under that system's rubric and review
 process; because no transcripts were preserved in this repository, the
 per-criterion breakdowns behind these totals are not available here.
+Debates 05 (in-repository run) and 06 were run with the Go engine; their
+full records, including per-criterion ballots, are in `sessions/`.
